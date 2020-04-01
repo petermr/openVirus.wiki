@@ -29,4 +29,15 @@ You need your own machine with install permissions, and understand commandlines.
 * and lots more...
 
 
+## what sites do you extract from?
+We only use openly visible sites. 
 
+* https://europepmc.org is the flagship and the default in `getpapers`. There are millions of papers, mainly biomedical but a surprising number of maths, phys, materials, chemistry. 
+* https://biorxiv.org Daily preprints in bio. @petermr has developed a scraper but it needs refining
+* https://medrxiv.org As for bio, but medical. Uses same tech as bio.
+* https://www.redalyc.org/ Latin America. @petermr in close contact with site and we may get a volunteer. 
+* https://royalsociety.org who have made all their content openly accessible
+
+also
+* https://crossref.org metadata and search for all publications including closed. Will normally give URLs and abstracts (if available). No fulltext.
+* https://doaj.org Directory of OA journals. Large dumps of metadata and text. Should use this more!
