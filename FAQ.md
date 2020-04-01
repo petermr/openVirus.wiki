@@ -2,19 +2,23 @@ Please leave your questions and answers here....
 *We can only answer questions about software and the scientific literature on viruses, epidemics, etc.* If you want general knowledge go to Wikipedia (I do!).
 
 ## what's the software?
+
 * getpapers queries scientific repositories
 * quickscrape scrapes publisher and other sites
 * ami is a novel toolkit for collecting, transforming, indexing, sectioning, searching, and re-using scientific documents.
 
 ## where can I get the software?
+
 * https://github.com/contentmine/getpapers
 * https://github.com/contentmine/quickscrape
 * https://github.com/petermr/ami3
 
 ## how can we run it?
+
 You need your own machine with install permissions, and understand commandlines. `getpapers` and `quickscrape` need Node.js and have installation instructions. `ami3` is a Java toolkit. At present you download a JAR file (https://github.com/petermr/tigr2ess gives instructions on installation and running. ) We will have later JAR files.
 
 ## what help do you want?
+
 * scraping, web stuff (Javascript, Node, REST)
 * Academic and scholarly publishing, publisher sites, repositories.
 * document transformation. HTML, XML/XSLT, JATS, PDF, Pandoc, etc.
@@ -30,6 +34,7 @@ You need your own machine with install permissions, and understand commandlines.
 
 
 ## what sites do you extract from?
+
 We only use openly visible sites. 
 
 * https://europepmc.org is the flagship and the default in `getpapers`. There are millions of papers, mainly biomedical but a surprising number of maths, phys, materials, chemistry. 
@@ -41,3 +46,18 @@ We only use openly visible sites.
 also
 * https://crossref.org metadata and search for all publications including closed. Will normally give URLs and abstracts (if available). No fulltext.
 * https://doaj.org Directory of OA journals. Large dumps of metadata and text. Should use this more!
+
+## should I wear a face mask?
+
+We can't answer medical and personal questions! But we *can* help search the literature for peer-reviewed Open Access papers to help organisations make policies and protocols. 
+
+## Do you support languages other than English?
+
+We try to index everything to Wikidata.org (the data extracted from Wikipedia with a lot more added). Here's "coronavirus" in 96 languages (bottom of page https://www.wikidata.org/wiki/Q82069695) and here's "cough" with 99 languages. So when we annotate pages with Wikidata there's a good chance that yours will be linked.
+
+We also expect to download and extract ES and PT shortly when we start indexing Redalyc. For that we'll need native language speakers. Tasks include: processing of diacritics, creation of stopwords and vocabularies (probably open available), knowledge of phrases, sentence structure, punctuation, synonymy, etc.
+
+## What about copyright?
+
+It's a major friction in the system. We take a liberal view - that science is facts (not copyrightable), and that copying has widespread fair use permissions, especially for non-commercial or educational purposes. However it's the law in most countries, and we don't knowingly break it. We're happy to find collaborators whose legal systems are permissive.  In the UK it's legal to textmine documents you have legal access to , for non-commercial research purposes (which is what we are).
+
