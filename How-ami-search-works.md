@@ -28,4 +28,6 @@ see https://github.com/petermr/openVirus/tree/master/examples/n95
  
 ...Rough statement of how the process is implemented, where it has scaling/performance consequences?...
 
+See https://github.com/petermr/ami3/blob/235cf550111d8bdaa5d8e50d6f1e8c0142bd9f35/src/main/java/org/contentmine/ami/tools/AbstractAMISearchTool.java#L208-L212
+
 Implemented in Java, `AMISearchTool` , BUT, unfortunately, uses an old pre-piucocli commandline for message-passing. This needs to be rewritten but it works. Scaling: There may be memory leaks for thousands of files (I think we create a `CTreeList` of the hits and this is not completely flushed` . Otherwise should be O(n) for times and O(1) for space.
