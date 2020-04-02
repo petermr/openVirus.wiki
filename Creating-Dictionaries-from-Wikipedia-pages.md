@@ -120,17 +120,19 @@ Opiate replacementtherapy; Phagetherapy; Phototerapy; Stooltest; Transcutaneouse
 
 ## generated dictionary
 The output in `/Users/pm286/dictionaries/medproc.xml` is
+
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <dictionary title="https://en.wikipedia.org/wiki/Medical_procedure">
  <entry term="Ablation" url="/wiki/Ablation" wikidata="Q1806547" name="‎laser ablation‎" description="process that removes material from an object by heating it with a laser" id="CM.medproc.0" wikipedia="Ablation"/>
  <entry term="Acupuncture" url="/wiki/Acupuncture" wikidata="Q121713" name="‎acupuncture‎" description="an alternative medicine practice involving insertion of fine needles" id="CM.medproc.1" wikipedia="Acupuncture"/>
  <entry term="Amputation" url="/wiki/Amputation" wikidata="Q477415" name="‎amputation‎" description="removal of a body extremity by trauma, prolonged constriction, or surgery" id="CM.medproc.2" wikipedia="Amputation"/>
-  ... snip ...
 
 </dictionary>
+
 ```
 I now hand-edit to remove noise. These are removed because they aren't procedures, or because they contain punctuation.
+
 ```
  <entry term="blood pressure" url="/wiki/Blood_pressure" wikidata="Q82642" name="‎blood pressure‎" description="pressure exerted by circulating blood upon the walls of blood vessels" id="CM.medproc.11" wikipedia="Blood_pressure"/>
  
