@@ -10,7 +10,7 @@ https://htmlpreview.github.io/?https://github.com/petermr/openVirus/blob/master/
 
 ### details
 
-[
+![top of table][../../assets/n95tables.png]
 
 This is a 5 * 352 table. The rows are articles (Hits) from the search. There are 7 columns:
 
