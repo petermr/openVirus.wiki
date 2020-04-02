@@ -18,7 +18,7 @@ https://htmlpreview.github.io/?https://github.com/petermr/openVirus/blob/master/
 ![top of table](../tree/master/assets/n95tables.png)
 
 
-[xxx][../../assets/]
+[xxx](../../assets/)
 
 This is a 5 * 352 table. The rows are articles (Hits) from the search. There are 7 columns:
 
