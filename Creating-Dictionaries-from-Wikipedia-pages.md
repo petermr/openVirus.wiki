@@ -118,5 +118,32 @@ Immunosuppressivetherapy; Insulin potentiationtherapy; Knee cartilagereplacement
 Opiate replacementtherapy; Phagetherapy; Phototerapy; Stooltest; Transcutaneouselectrical nerve stimulation; Unsealed sourceradiotherapy; Visiontherapy; pm286macbook:~ 
 ```
 
+## generated dictionary
+The output in `/Users/pm286/dictionaries/medproc.xml` is
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<dictionary title="https://en.wikipedia.org/wiki/Medical_procedure">
+ <entry term="Ablation" url="/wiki/Ablation" wikidata="Q1806547" name="‎laser ablation‎" description="process that removes material from an object by heating it with a laser" id="CM.medproc.0" wikipedia="Ablation"/>
+ <entry term="Acupuncture" url="/wiki/Acupuncture" wikidata="Q121713" name="‎acupuncture‎" description="an alternative medicine practice involving insertion of fine needles" id="CM.medproc.1" wikipedia="Acupuncture"/>
+ <entry term="Amputation" url="/wiki/Amputation" wikidata="Q477415" name="‎amputation‎" description="removal of a body extremity by trauma, prolonged constriction, or surgery" id="CM.medproc.2" wikipedia="Amputation"/>
+...
+</dictionary>
+```
+I now hand-edit to remove noise. These are removed because they aren't procedures, or because they contain punctuation.
+```
+ <entry term="blood pressure" url="/wiki/Blood_pressure" wikidata="Q82642" name="‎blood pressure‎" description="pressure exerted by circulating blood upon the walls of blood vessels" id="CM.medproc.11" wikipedia="Blood_pressure"/>
+ 
+ 
+ <entry term="Physical therapy/Physiotherapy" url="/wiki/Physical_therapy" wikidata="Q186005" name="‎physiotherapy‎" description="a health profession that aims to address the illnesses or injuries that limit a person's abilities to function in everyday lives" id="CM.medproc.125" wikipedia="Physical_therapy"/>
+ 
+ <entry term="Screening (medicine)" url="/wiki/Screening_(medicine)" wikidata="Q68422575" name="‎[Screening medicine]‎" description="scientific article published on 01 January 1988" id="CM.medproc.140" wikipedia="Screening_(medicine)"/>
+ 
+ <entry term="Targeted therapy" url="/wiki/Targeted_therapy" wikidata="Q492646" name="‎targeted therapy‎" description="drug treatment which interacts with or blocks synthesis of specific cellular components, to impede the biochemical dysfunction involved in progression of the disease" id="CM.medproc.150" wikipedia="Targeted_therapy"/>
+ 
+ <entry term="Vital signs" url="/wiki/Vital_signs" wikidata="Q1067560" name="‎vital signs‎" description="group of the 4-6 important medical signs that indicate the status of the body’s vital functions" id="CM.medproc.166" wikipedia="Vital_signs"/>
+
+```
+Many entries were wrongly looked up in Wikidata as "scientific article" These fields but not the entry were removed.
+
 
 
