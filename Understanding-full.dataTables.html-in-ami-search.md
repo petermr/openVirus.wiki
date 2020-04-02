@@ -12,7 +12,7 @@ https://htmlpreview.github.io/?https://github.com/petermr/openVirus/blob/master/
 
 ![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
 
-![top of table][../../../assets/n95tables.png]
+![top of table][../../tree/master/assets/n95tables.png]
 
 
 [xxx][../../assets/]
