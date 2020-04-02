@@ -143,7 +143,17 @@ I now hand-edit to remove noise. These are removed because they aren't procedure
  <entry term="Vital signs" url="/wiki/Vital_signs" wikidata="Q1067560" name="‎vital signs‎" description="group of the 4-6 important medical signs that indicate the status of the body’s vital functions" id="CM.medproc.166" wikipedia="Vital_signs"/>
 
 ```
+
 Many entries were wrongly looked up in Wikidata as "scientific article" These fields but not the entry were removed.
+
+## BUGS
+
+### Wikidata is NOT properly looked up. 
+We should use  the "WikidataItem" on the page. This means we have a number of false hits.
+
+### The dictionary needs correct title
+ with is the SAME as the filename (without ".xml"). If this isn't there it fails to search at all - silently.
+
 
 
 
