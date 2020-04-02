@@ -126,7 +126,8 @@ The output in `/Users/pm286/dictionaries/medproc.xml` is
  <entry term="Ablation" url="/wiki/Ablation" wikidata="Q1806547" name="‎laser ablation‎" description="process that removes material from an object by heating it with a laser" id="CM.medproc.0" wikipedia="Ablation"/>
  <entry term="Acupuncture" url="/wiki/Acupuncture" wikidata="Q121713" name="‎acupuncture‎" description="an alternative medicine practice involving insertion of fine needles" id="CM.medproc.1" wikipedia="Acupuncture"/>
  <entry term="Amputation" url="/wiki/Amputation" wikidata="Q477415" name="‎amputation‎" description="removal of a body extremity by trauma, prolonged constriction, or surgery" id="CM.medproc.2" wikipedia="Amputation"/>
-...
+  ... snip ...
+
 </dictionary>
 ```
 I now hand-edit to remove noise. These are removed because they aren't procedures, or because they contain punctuation.
