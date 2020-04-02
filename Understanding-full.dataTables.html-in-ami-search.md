@@ -2,7 +2,7 @@
 
 The results of `ami-search` are collected in `full.dataTables.html`.
 
-## raw display
+## raw tables
 
 Here's a typical example from a search for "N95" (a type of face mask) (note the URL prefix to make the file display). The table has over 352 rows so a long way to scroll down.
 
