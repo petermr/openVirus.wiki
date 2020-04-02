@@ -31,10 +31,14 @@ translate,
 
 we use `create`. There are several mandatory and optional flags. It can be put on 1 lines but we insert `\` to make it clearer here.
 The complete command on one line
+
 ```
 ami-dictionary create --informat wikipage --input https://en.wikipedia.org/wiki/Medical_procedure --dictionary medproc --directory /Users/pm286/dictionaries --outformats xml
+
 ```
+
 or more readably with line breaks and comments
+
 ```
 ami-dictionary \                         # command
         create \                         # subcommand
@@ -47,10 +51,13 @@ ami-dictionary \                         # command
 
 ## output 
 The command
+
 ```
 $ ami-dictionary create --informat wikipage --input https://en.wikipedia.org/wiki/Medical_procedure --dictionary medproc --directory /Users/pm286/dictionaries --outformats xml
 ```
+
 The input parameters are echoed
+
 ```
 Generic values (AMIDictionaryTool)
 ================================
@@ -87,19 +94,23 @@ title         null
 urlref        null
 wikiLinks     [wikipedia, wikidata]
 wptype        null
-```
+
 ignore
 0    [main] DEBUG org.contentmine.ami.tools.AMIDictionaryTool  - extracting hyperlinks
 0 [main] DEBUG org.contentmine.ami.tools.AMIDictionaryTool  - extracting hyperlinks
+
 ```
 diagnostics for retrieving each wikidata item. Takes a second or sso for each character, i.e. a few minutes
+
 ```
 N 171; T 171
 .!........!!.........!..........!..!..........!....!!!....!!.!............!.!...!.!....!.!...!..!.!.!!!!.!.!.!.....!........!!!.....!...!!....!...!!..!............!.......++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++>> medproc
 >> dict medproc
 writing dictionary to /Users/pm286/dictionaries/medproc.xml
+
 ```
 I think this is a bug
+
 ```
 Missing wikipedia: :
 
