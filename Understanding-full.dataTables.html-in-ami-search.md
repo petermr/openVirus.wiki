@@ -18,8 +18,7 @@ https://htmlpreview.github.io/?https://github.com/petermr/openVirus/blob/master/
 ![top of table](../tree/master/assets/n95tables.png)
 
 
-[assets](../../tree/assets/)
-
+[assets](../)
 This is a 5 * 352 table. The rows are articles (Hits) from the search. There are 7 columns:
 
 1. **Unique Id** (`CTree` name) and links to remote (EuropePMC) and local (`scholarly.html`) copies of the article. (always present).
