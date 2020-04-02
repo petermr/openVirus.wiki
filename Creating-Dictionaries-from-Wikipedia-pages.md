@@ -45,5 +45,78 @@ ami-dictionary \                         # command
         --outformats xml                 # output format 
 ``` 
 
+## output 
+The command
+```
+$ ami-dictionary create --informat wikipage --input https://en.wikipedia.org/wiki/Medical_procedure --dictionary medproc --directory /Users/pm286/dictionaries --outformats xml
+```
+The input parameters are echoed
+```
+Generic values (AMIDictionaryTool)
+================================
+-v to see generic values
+oldstyle            true
+
+Specific values (AMIDictionaryTool)
+================================
+baseUrl       https://en.wikipedia.org/wiki
+booleanQuery  false
+descriptions  null
+dataCols      null
+dictionary    [[medproc]]
+dictionaryTop     /Users/pm286/dictionaries
+hrefCols      null
+inputs        null
+input         https://en.wikipedia.org/wiki/Medical_procedure
+informat      wikipage
+dictInformat  null
+linkCol       null
+log4j         null
+nameCol       null
+operation     create
+outformats    [xml]
+query         10
+search        null
+searchfile    null
+splitCol      ,
+templatea     null
+termCol       null
+terms         null
+termfile      null
+title         null
+urlref        null
+wikiLinks     [wikipedia, wikidata]
+wptype        null
+```
+ignore
+0    [main] DEBUG org.contentmine.ami.tools.AMIDictionaryTool  - extracting hyperlinks
+0 [main] DEBUG org.contentmine.ami.tools.AMIDictionaryTool  - extracting hyperlinks
+```
+diagnostics for retrieving each wikidata item. Takes a second or sso for each character, i.e. a few minutes
+```
+N 171; T 171
+.!........!!.........!..........!..!..........!....!!!....!!.!............!.!...!.!....!.!...!..!.!.!!!!.!.!.!.....!........!!!.....!...!!....!...!!..!............!.......++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++>> medproc
+>> dict medproc
+writing dictionary to /Users/pm286/dictionaries/medproc.xml
+```
+I think this is a bug
+```
+Missing wikipedia: :
+
+Bloodtest; Cancervaccine; Cardiopulmonaryresuscitation; Celltherapy; Contrast-enhancedultrasound; Diffusion-weightedimaging; Electrical impedancetomography; Electroconvulsivetherapy; 
+Endoluminal capsulemonitoring; Enzyme replacementtherapy; Esophageal motilitystudy; Extracorporeal membraneoxygenation; Fluid replacementtherapy; Functional magneticresonance imaging; Generalsurgery; Genetherapy; 
+Gynecologicultrasonography; Handsurgery; Heattherapy; Hormone replacementtherapy; Hyperbaric oxygentherapy; Immunosuppressivetherapy; Insulin potentiationtherapy; Knee cartilagereplacement therapy; 
+Localanesthesia; Medicalimaging; Monoclonal antibodytherapy; Negative Pressure WoundTherapy; Nicotine replacementtherapy; Obstetricultrasonography; Opiate replacementtherapy; Oxygentherapy; 
+Phagetherapy; Physical therapy/Physiotherapy; Positron emissiontomography; Protontherapy; Stooltest; Transcutaneouselectrical nerve stimulation; Unsealed sourceradiotherapy; Visiontherapy; 
+diagnosing; 
+
+Missing wikidata: :
+
+; Cancervaccine; Cardiopulmonaryresuscitation; Contrast-enhancedultrasound; Diffusion-weightedimaging; Electrical impedancetomography; Electroconvulsivetherapy; Endoluminal capsulemonitoring; 
+Enzyme replacementtherapy; Esophageal motilitystudy; Extracorporeal membraneoxygenation; Fluid replacementtherapy; Functional magneticresonance imaging; Gynecologicultrasonography; Heattherapy; Hormone replacementtherapy; 
+Immunosuppressivetherapy; Insulin potentiationtherapy; Knee cartilagereplacement therapy; Localanesthesia; Medicalimaging; Monoclonal antibodytherapy; Nicotine replacementtherapy; Obstetricultrasonography; 
+Opiate replacementtherapy; Phagetherapy; Phototerapy; Stooltest; Transcutaneouselectrical nerve stimulation; Unsealed sourceradiotherapy; Visiontherapy; pm286macbook:~ 
+```
+
 
 
