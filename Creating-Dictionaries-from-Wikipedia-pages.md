@@ -30,17 +30,16 @@ translate,
 ```
 
 we use `create`. There are several mandatory and optional flags. It can be put on 1 lines but we insert `\` to make it clearer here.
-The complete command 
-```
-(Or on one line)
+The complete command on one line
 ```
 ami-dictionary create --informat wikipage --input https://en.wikipedia.org/wiki/Medical_procedure --dictionary medproc --directory /Users/pm286/dictionaries --outformats xml
 ```
 or more readably with line breaks and comments
-ami-dictionary \.                        # command
+```
+ami-dictionary \                         # command
         create \                         # subcommand
         --informat wikipage \            # read from WikiPedia page
-	--input https://en.wikipedia.org/wiki/Medical_procedure \. # full URL of page (notw `_` and NOT space
+	--input https://en.wikipedia.org/wiki/Medical_procedure \       # full URL of page (note `_` and NOT space
         --dictionary medproc \           # name of dictionary (should be unique, more later)
         --directory /users/pm286/dictionaries \.  # where it goes. Again, more later
         --outformats xml                 # output format 
