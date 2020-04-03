@@ -8,6 +8,6 @@ This project aims to use modern tools, especially Wikidata (and Wikipedia), R, J
 
 # How Can I Help?
 
-Take a look at the [project README](https://github.com/petermr/openVirus/blob/master/README.md).
+Take a look at the [project README](https://github.com/petermr/openVirus/blob/master/README.md) and the [How Can I Help](https://github.com/petermr/openVirus/wiki/FAQ#what-help-do-you-want) section of the FAQ, and jump in!
 
 Feel free to raise issues or ask questions on the project [issue tracker](https://github.com/petermr/openVirus/issues).
