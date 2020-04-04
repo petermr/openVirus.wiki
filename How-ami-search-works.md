@@ -26,7 +26,7 @@ _FIXME: @petermr, please review and update the below._
 
 A dictionary is a ??? used by the AMI toolset to do ???. Dictionaries are stored in XML or JSON format. Here is an [example](https://github.com/petermr/tigr2ess/blob/master/dictionaries/misc/minidictionary.md).
 
-The AMI toolset contains many [built-in dictionaries](https://github.com/petermr/tigr2ess/blob/master/dictionaries/builtindictionaries.md), but you may need to create custom dictionaries to do ??? because ???. Also, ContentMine has dictionaries here: http://github.com/ContentMine/dictionaries
+The AMI toolset contains many [built-in dictionaries](https://github.com/petermr/tigr2ess/blob/master/dictionaries/builtindictionaries.md), and ContentMine has [dictionaries](http://github.com/ContentMine/dictionaries), but you may need to create custom dictionaries to do ??? because ???.
 
 Use the `ami-dictionary create` to create a new dictionary. See https://github.com/petermr/openVirus/wiki/Creating-Dictionaries-from-Wikipedia-pages for details.
 
