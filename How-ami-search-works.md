@@ -3,7 +3,7 @@
 # Getting Started
 
 ## Software Installation
-This document assumes you have AMI installed. If you haven't, please refer to https://github.com/petermr/ami3/blob/master/INSTALL.md
+This document assumes you have AMI installed. If you haven't, please refer to https://github.com/petermr/ami3/blob/master/INSTALL.md or [AMI installation](https://github.com/petermr/tigr2ess/tree/master/installation).
 
 ## Concepts In a Nutshell
 
