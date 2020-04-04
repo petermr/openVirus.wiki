@@ -38,12 +38,28 @@ TODO: any Any pitfalls, things to be careful about?
 
 
 # Workflow
-(See also tigr3ess [quick overview](https://github.com/petermr/tigr2ess/blob/master/search/ami.md).)
-Steps:
 
-* `getpapers` (to search EuropePMC) and download hundreds/thousands of articles. See the example [getpapers](https://github.com/petermr/tigr2ess/blob/master/getpapers/TUTORIAL.md) page from the Tigr3ess workshop.
-* `ami-search` to analyze the downloaded papers in detail.
+See the [Overview](https://github.com/petermr/openVirus/blob/master/examples/n95/OVERVIEW.md) page for an example that walks through the steps for "Search for N95 (masks) on EuropePMC".
 
+It details some commonly used commands and their output.
+
+_Would it be an idea to have a diagram with common workflows?_
+
+```
+makeproject
+    |
+    V
+getpapers
+    |
+    V
+dictionary create
+    |
+    V
+ search
+    |
+    V
+   pdf
+```
 ## ami-search
 Given we have a valid CProject folder, with text or HTML versions of each item, `ami-search` can be used to analyse all the items and aggregate the results. The overall data flow is:
 
