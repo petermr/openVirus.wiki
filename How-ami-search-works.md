@@ -1,8 +1,48 @@
 **Work In Progress!**
 
-# Overall Data Flow
+# Getting Started
 
-Given we have a valid CProject folder, with text or HTML versions of each item, `ami-search`can be used to analyse all the items and aggregate the results. The overall data flow is:
+## Software Installation
+This document assumes you have AMI installed. If you haven't, please refer to https://github.com/petermr/ami3/blob/master/INSTALL.md
+
+## Concepts In a Nutshell
+
+### CProject and CTrees
+_FIXME: @petermr, please review and update the below._
+
+A CProject is a directory structure that the AMI toolset uses to gather and process data. 
+You would usually create a new CProject for each new question you want to answer (like "How effective are masks to protect against COVID-19?")
+
+_Question: do I need to create a project before running `getpapers`?_
+
+A CTree is a subdirectory of a CProject that deals with a single paper. It contains the original paper (for example, a PDF), and the files created by the AMI toolset to analyse and transform the paper into other formats.
+
+Use `ami-makeproject` tool to create a project. Run the tool with `--help` for details.
+
+WARN: A CProject can contain hundreds of CTrees and become very large. Be careful about committing a CProject to git!
+
+### Dictionaries
+_FIXME: @petermr, please review and update the below._
+
+A dictionary is a ??? used by the AMI toolset to do ???. Dictionaries are stored in XML or JSON format. Here is an [example](https://github.com/petermr/tigr2ess/blob/master/dictionaries/misc/minidictionary.md).
+
+The AMI toolset contains many [built-in dictionaries](https://github.com/petermr/tigr2ess/blob/master/dictionaries/builtindictionaries.md), but you may need to create custom dictionaries to do ??? because ???. Also, ContentMine has dictionaries here: http://github.com/ContentMine/dictionaries
+
+Use the `ami-dictionary create` to create a new dictionary.
+
+TODO: any Any pitfalls, things to be careful about?
+
+
+
+# Overall Data Flow
+(See also tigr3ess [quick overview](https://github.com/petermr/tigr2ess/blob/master/search/ami.md).)
+Steps:
+
+* `getpapers` (to search EuropePMC) and download hundreds/thousands of articles. See the example [getpapers](https://github.com/petermr/tigr2ess/blob/master/getpapers/TUTORIAL.md) page from the Tigr3ess workshop.
+* `ami-search` to analyze the downloaded papers in detail.
+
+## ami-search
+Given we have a valid CProject folder, with text or HTML versions of each item, `ami-search` can be used to analyse all the items and aggregate the results. The overall data flow is:
 
 1. Make sure there is a `scholarly.html` . 
  If not, convert `fulltext.xml` to `scholarly.html` using `ami-transform` and a stylesheet (`nlm2html.xsl` , I think) .(uses a `make`-like strategy, i.e. only converts once)
@@ -35,3 +75,15 @@ Implemented in Java, `AMISearchTool` , BUT, unfortunately, uses an old pre-picoc
 
 ## interpreting output
 (more later)
+
+# More Information
+
+The documentation that resulted from Peter's Tigr3ess workshop in Delhi may be useful. For example:
+
+* [Quick overview](https://github.com/petermr/tigr2ess/blob/master/search/ami.md)
+* [AMI installation](https://github.com/petermr/tigr2ess/tree/master/installation) - for Windows, Unix, MacOS. Detailed steps with screenshots.
+* [AMI getpapers tutorial](https://github.com/petermr/tigr2ess/blob/master/getpapers/TUTORIAL.md)
+* [AMI search tutorial](https://github.com/petermr/tigr2ess/blob/master/search/TUTORIAL.md)
+* [AMI dictionaries tutorial](https://github.com/petermr/tigr2ess/blob/master/dictionaries/TUTORIAL.md)
+* [AMI clean](https://github.com/petermr/tigr2ess/blob/master/installation/WORKING.md) to clean an AMI corpus and start again, without deleting the files you downloaded
+* [Trouble-shooting](https://github.com/petermr/tigr2ess/blob/master/dictionaries/PROBLEMS.md) - just in case ;-)
