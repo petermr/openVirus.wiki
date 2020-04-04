@@ -1,5 +1,8 @@
 **Work In Progress!**
 
+# Overview
+AMI is a toolset for querying and analyzing a small-to-medium (up to 10,000) collection of documents, normally on local storage. It includes tools for downloading scientific papers, processing documents into sections and XML, analyzing components (text, tables, diagrams), creating dictionaries, and searching.
+
 # Getting Started
 
 ## Software Installation
@@ -34,7 +37,7 @@ TODO: any Any pitfalls, things to be careful about?
 
 
 
-# Overall Data Flow
+# Workflow
 (See also tigr3ess [quick overview](https://github.com/petermr/tigr2ess/blob/master/search/ami.md).)
 Steps:
 
