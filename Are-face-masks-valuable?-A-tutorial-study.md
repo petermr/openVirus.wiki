@@ -1,5 +1,7 @@
 # mask search
 
+*Objective: find peer-reviewed scientific and medical articles on face masks and disease*.
+
 This is a typical example of how to use ContentMine software for searching the medical literature in bulk and extracting articles.
 
 *We believe that anyone with a Desktop ("PC") can do this* . You'll need:
