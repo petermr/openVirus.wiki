@@ -1,5 +1,7 @@
 # installation
 
+There are two methods. If you are developing `ami3` you should use the first. If you are doing production runs and not Maven-savvy then use the second JAR-file route
+
 ## maven / IDE
 
 If you can compile and run under `maven` and/or Eclipse/IntelliJ/Netbeans that's the most powerful way. 
@@ -18,3 +20,14 @@ My path includes:
 /Users/pm286/workspace/cmdev/ami3/target/appassembler/bin/
 ```
 (Note that if you rebuild with `maven` or `maven clean` this dir gets wiped and overwritten by a new version.)
+
+## Single JAR method
+
+Download the latest JAR from https://github.com/petermr/ami-jars2 . They are in dated directories, probably every few days. Use new ones if bugs are fixed or new features are added that you need.
+
+### General instructions.
+see https://github.com/petermr/tigr2ess/installation/INSTALLATION.md
+This is a year old. It should be roughly accurate. 
+**PLEASE copy to `openVirus` and update if necessary**
+
+
