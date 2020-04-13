@@ -15,3 +15,6 @@ To test type the `ferret` command
     Welcome to Ferret REPL 0.10.1
     Please use `exit` or `Ctrl-D` to exit this program.
     >  
+
+
+Further information and tutorials about ferret can be found [here](https://github.com/MontFerret/ferret/)
