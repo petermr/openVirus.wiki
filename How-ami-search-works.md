@@ -22,12 +22,14 @@ A CTree is a subdirectory of a CProject that deals with a single paper. It conta
 
 Use `ami-makeproject` tool to create a project. Run the tool with `--help` for details.
 
+_FIXME: *** but you no longer need to do this - getpapers creates the output directory you specify if it doesn't already exist. Remove? ***
+
 WARN: A CProject can contain hundreds of CTrees and become very large. Be careful about committing a CProject to git!
 
 ### Dictionaries
 _FIXME: @petermr, please review and update the below._
 
-A dictionary is a ??? used by the AMI toolset to do ???. Dictionaries are stored in XML or JSON format. Here is an [example](https://github.com/petermr/tigr2ess/blob/master/dictionaries/misc/minidictionary.md).
+A dictionary is a structured set of terms used by the AMI toolset to create a set of in-context snippets and occurrence counts for each term in each document in a result set. Dictionaries are stored in XML or JSON format. Here is an [example](https://github.com/petermr/tigr2ess/blob/master/dictionaries/misc/minidictionary.md).
 
 The AMI toolset contains many [built-in dictionaries](https://github.com/petermr/tigr2ess/blob/master/dictionaries/builtindictionaries.md), and ContentMine has [dictionaries](http://github.com/ContentMine/dictionaries), but you may need to create custom dictionaries to do ??? because ???.
 
