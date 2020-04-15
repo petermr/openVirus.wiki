@@ -1,8 +1,8 @@
-# Tasks People and Roles
+# Tasks, People and Roles
 
-**Most importantly we realise that this is a volunteer project, where most people have "day activities" which take precedence. You give what you can, when you can and we and the world are very grateful.**
+**This is a volunteer project, where most people have "day activities" which take precedence. It is understood that contributors give what they can, when they can and this project and the world are very grateful.**
 
-Timescales are unpredictable. I've run projects like this (http://en.wikipedia.org/Blue_Obelisk) purely with volunteers
+Timescales are unpredictable. We are aiming to duplicate our experience with volunteer-based projects like https://en.wikipedia.org/wiki/Blue_Obelisk.
 
 # Vision
 
@@ -33,46 +33,49 @@ We have common goals:
 
 We have managed to identify important areas which are self-contained and continuous (i.e. every contribution matters and enhances the project, but where none are blocking. This is mainly because we have multiple inputs (e.g. corpora, sites), multiple dictionaries (knowledge facets), and multiple outputs, and multiple distribution routes. There are general tasks (documentation, tutorials, outreach) which are continuous. There is no blame, and we do not rely too heavily on other colleagues' contributions.
 
-## Current Tasks and People
+
+
+## Current Tasks and People
 
 *This section is highly mutable!*
 
-### workflow
+
+### Workflow
 
 The workflow is basically:
 * **inputs** crawl and read sources, and normalize them
 * **transform** search them with dictionaries, possibly including transforms
 * **outputs** display the results
 
-These are largely separable as information flows downwards and at each stage is captured in filestore. That means that a dev "only" needs to be able to read from a standard file type, and output to another filetype. 
+These are largely separable as information flows downwards and at each stage is captured in filestore. That means that a developer "only" needs to be able to read from a standard file type, and output to another filetype. 
 
-Infrastructure **RP**, **PMR**
+Infrastructure: **RP**, **PMR**
 
-### inputs
+### Inputs
 
-* EuropePMC. Our main workhorse. Works. 
-* `biorxiv` and `medrxiv` . Prototype. **PMR**
-* theses **AJ**
-* journals / scrapers **LH**
-* DOAJ abstracts **CD**
+* EuropePMC, our main workhorse (works): **no one**  
+* `biorxiv` and `medrxiv` (prototype): **PMR**
+* theses: **AJ**
+* journals / scrapers: **LH**
+* DOAJ abstracts: **CD**
 
-### transforms and searches
+### Transforms and searches
 
-* AMI **RP** , **PMR**
-* Solr **CD**, **AJ**
+* AMI: **RP** , **PMR**
+* Solr: **CD**, **AJ**
 
-### outputs 
+### Outputs 
 
-* [R]. **TS**
-* display **CD**
+* [R]: **TS**
+* display: **CD**
 
-### dictionaries
+### Dictionaries
 
-* creation , maintenance, documentation **RL**, **PMR**
-* wikimedia **TS**
+* creation , maintenance, documentation: **RL**, **PMR**
+* wikimedia: **TS**
 
-## testing
+## Testing
 
-**tutti** :)
+**Everyone** :)
 
 
