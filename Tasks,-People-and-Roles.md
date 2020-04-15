@@ -1,6 +1,6 @@
 # Tasks People and Roles
 
-** Most importantly we realise that this is a volunteer project, where most people have "day activities" which take precedence. You give what you can, when you can and we and the world are very grateful. **
+**Most importantly we realise that this is a volunteer project, where most people have "day activities" which take precedence. You give what you can, when you can and we and the world are very grateful.**
 
 Timescales are unpredictable. I've run projects like this (http://en.wikipedia.org/Blue_Obelisk) purely with volunteers
 
