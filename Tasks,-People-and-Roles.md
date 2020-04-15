@@ -46,32 +46,33 @@ The workflow is basically:
 
 These are largely separable as information flows downwards and at each stage is captured in filestore. That means that a dev "only" needs to be able to read from a standard file type, and output to another filetype. 
 
-Infrastructure RP, PMR
+Infrastructure **RP**, **PMR**
 
 ### inputs
 
 * EuropePMC. Our main workhorse. Works. 
-* `biorxiv` and `medrxiv` . Prototype. PMR
-* theses AJ
-* journals / scrapers LH
-* DOAJ abstracts CD
+* `biorxiv` and `medrxiv` . Prototype. **PMR**
+* theses **AJ**
+* journals / scrapers **LH**
+* DOAJ abstracts **CD**
 
 ### transforms and searches
 
-* AMI RP , PMR
-* Solr CD, AJ
+* AMI **RP** , **PMR**
+* Solr **CD**, **AJ**
 
 ### outputs 
 
-* [R]. TS
+* [R]. **TS**
 * display ...
 
 ### dictionaries
 
-* creation , maintenance, documentation RL, PMR
+* creation , maintenance, documentation **RL**, **PMR**
+* wikimedia **TS**
 
 ## testing
 
-tutti :)
+**tutti** :)
 
 
