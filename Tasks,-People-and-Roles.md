@@ -64,7 +64,7 @@ Infrastructure **RP**, **PMR**
 ### outputs 
 
 * [R]. **TS**
-* display ...
+* display **CD**
 
 ### dictionaries
 
