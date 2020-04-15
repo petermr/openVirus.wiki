@@ -34,3 +34,44 @@ We have common goals:
 We have managed to identify important areas which are self-contained and continuous (i.e. every contribution matters and enhances the project, but where none are blocking. This is mainly because we have multiple inputs (e.g. corpora, sites), multiple dictionaries (knowledge facets), and multiple outputs, and multiple distribution routes. There are general tasks (documentation, tutorials, outreach) which are continuous. There is no blame, and we do not rely too heavily on other colleagues' contributions.
 
 ## Current Tasks and People
+
+*This section is highly mutable!*
+
+### workflow
+
+The workflow is basically:
+* **inputs** crawl and read sources, and normalize them
+* **transform** search them with dictionaries, possibly including transforms
+* **outputs** display the results
+
+These are largely separable as information flows downwards and at each stage is captured in filestore. That means that a dev "only" needs to be able to read from a standard file type, and output to another filetype. 
+
+Infrastructure RP, PMR
+
+### inputs
+
+* EuropePMC. Our main workhorse. Works. 
+* `biorxiv` and `medrxiv` . Prototype. PMR
+* theses AJ
+* journals / scrapers LH
+* DOAJ abstracts CD
+
+### transforms and searches
+
+* AMI RP , PMR
+* Solr CD, AJ
+
+### outputs 
+
+* [R]. TS
+* display ...
+
+### dictionaries
+
+* creation , maintenance, documentation RL, PMR
+
+## testing
+
+tutti :)
+
+
