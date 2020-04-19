@@ -67,7 +67,7 @@ Infrastructure: **RP**, **PMR**
 ### Outputs 
 
 * R: **TS**
-* display: **CD**
+* display: **CD** & **TS**
 
 ### Dictionaries
 
