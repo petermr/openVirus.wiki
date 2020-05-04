@@ -47,19 +47,16 @@ Ferret Command:
 `ferret --param=url:\"https://www.biorxiv.org/content/10.1101/2020.02.02.931162v2.full\" get_data.fql`
 
 # Installing Ferret on Ubuntu
-Refresh the packages and install Go
+Refresh the packages
 ```bash
 sudo apt-get update
-sudo go get github.com/MontFerret/ferret #don't know if we really need this but install for safety
 ```
-Make a folder to hold Ferret and download it
+Make a folder to hold Ferret and download it, then make it executable
 ```bash
 mkdir ~/ferret
 cd ferret/
-wget https://github.com/MontFerret/ferret/releases/ferret_linux_x86_64.tar.gz
 wget https://github.com/MontFerret/ferret/releases/download/v0.10.2/ferret_linux_x86_64.tar.gz
 tar -zxvf ferret_linux_x86_64.tar.gz
-dir
 chmod 777 ferret
 ```
 
