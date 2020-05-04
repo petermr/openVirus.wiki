@@ -45,3 +45,39 @@ Sample Ferret Code for Scraping a Biorxiv page:
 Ferret Command:
 
 `ferret --param=url:\"https://www.biorxiv.org/content/10.1101/2020.02.02.931162v2.full\" get_data.fql`
+
+# Installing Ferret on Ubuntu
+Refresh the packages and install Go
+```bash
+sudo apt-get update
+sudo go get github.com/MontFerret/ferret #don't know if we really need this but install for safety
+```
+Make a folder to hold Ferret and download it
+```bash
+mkdir ~/ferret
+cd ferret/
+wget https://github.com/MontFerret/ferret/releases/ferret_linux_x86_64.tar.gz
+wget https://github.com/MontFerret/ferret/releases/download/v0.10.2/ferret_linux_x86_64.tar.gz
+tar -zxvf ferret_linux_x86_64.tar.gz
+dir
+chmod 777 ferret
+```
+
+Now install Docker and then install Chrome to run headlessly
+```bash
+sudo apt install docker.io
+sudo docker pull alpeware/chrome-headless-stable
+sudo docker run -d -p=0.0.0.0:9222:9222 --name=chrome-headless -v /tmp/chromedata/:/data alpeware/chrome-headless
+-stable
+```
+Set up an alias to point to Ferret
+```bash
+alias ferret="~/ferret/ferret"
+```
+
+Create a `get_data.fql` file as above, by running `nano` and cutting and pasting. 
+
+And then run the retrieval
+```bash
+ferret --param=url:\"https://www.biorxiv.org/content/10.1101/2020.02.02.931162v2.full\" getdata.fql >getdata.json
+```
