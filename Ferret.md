@@ -78,3 +78,5 @@ And then run the retrieval
 ```bash
 ferret --param=url:\"https://www.biorxiv.org/content/10.1101/2020.02.02.931162v2.full\" getdata.fql >getdata.json
 ```
+
+***PLEASE SHOW THE OUTPUT***
