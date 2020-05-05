@@ -28,23 +28,54 @@ should generate a directory of `myproject` containing
 * downloading can be slow. Especially if loading each resources separately, but there may be no option.
 
 ## `ami download`
-On running `ami download` it has successfully carried out tasks 1-3. It's possible that the "hang" earlier was due to overload on `medrxiv` . Here's the output for the complete process:
+`ami download` run in `org.contentmine.ami.tools.AMIDownloadTest.testMedrxivDownload()`
+The code is:
+```
+	@Test
+	public void testMedrxivDownload() {
+		String args;
+		String biorxiv = "target/medrxiv/ebola";
+        args = "-p " + "target"
+				+ " clean"
+				+ " medrxiv/";
+		AMI.execute(args);
+		args = 
+				"-p " + biorxiv +""
+				+ " download"
+				+ " --site medrxiv"
+				+ " --query \"ebola AND n95\""
+				+ " --pagesize 20"
+				+ " --pages 1 4"        
+				+ " --fulltext pdf"
+				+ " --limit 2000"
+			;
+		AMIDownloadTool amiDownload = AMI.execute(AMIDownloadTool.class, args);
+	}
+```
+on the commandline this would be:
+```
+cd ami3
+ami -p target/medrxiv/ebola clean medrxiv
+```
+followed by
+```
+ami -p target/medrxiv/ebola download --site medrxiv --query "ebola AND n95" \
+    --pagesize 20 --pages 1 4 --fulltext pdf --limit 2000
+```
+The flags limit it to 4 pages of 20 hits each (80 fulltexts) and the limit is there in case of goofs.
 
+On running `ami download` it has successfully carried out tasks 1-3. It's possible that the "hang" earlier was due to overload on `medrxiv` . Here's the output (with debugs clipped) for the complete process:
+
+summary of input
 ```
 Specific values (AMICleanTool)
 ================================
 fileGlobs     [medrxiv/]
-0    [main] DEBUG org.contentmine.ami.tools.AMICleanTool  - GLOB: medrxiv/(0) ==> []
-0 [main] DEBUG org.contentmine.ami.tools.AMICleanTool  - GLOB: medrxiv/(0) ==> []
 
 Generic values (AMIDownloadTool)
 ================================
 -v to see generic values
-40   [main] INFO  org.contentmine.ami.tools.AMIDownloadTool  - set output to: scraped/
-40 [main] INFO org.contentmine.ami.tools.AMIDownloadTool  - set output to: scraped/
-40 [main] INFO org.contentmine.ami.tools.AMIDownloadTool  - set output to: scraped/
 project         target/medrxiv/ebola
-
 
 Specific values (AMIDownloadTool)
 ================================
@@ -57,7 +88,10 @@ query              ["ebola, AND, n95"]
 hitListList      []
 site               medrxiv
 file types          []
-
+```
+main output:
+1) running the query
+```
 Query: "ebola%252BAND%252Bn95"%20sort%3Arelevance-rank%20numresults%3A20
 URL https://www.medrxiv.org/search/"ebola%252BAND%252Bn95"%20sort%3Arelevance-rank%20numresults%3A20
 running curl :https://www.medrxiv.org/search/"ebola%252BAND%252Bn95"%20sort%3Arelevance-rank%20numresults%3A20?page=0 to target/medrxiv/ebola/__metadata/hitList1.html
@@ -66,18 +100,21 @@ metadataEntries 11
 page hits (11) less than page size (20) ; assumed termination
 Results 11
 [target/medrxiv/ebola/__metadata/hitList1.clean.html]
+```
+gets a hitlist with 11 links to landing pages
+```
   ========
 HitList: 1
  creates hitList[1..1][.clean].html
  and <per-ctree>/scrapedMetadata.html
 ========
+```
+downloads landing pages
+```
 download files in hitList target/medrxiv/ebola/__metadata/hitList1.clean.html
 result set: target/medrxiv/ebola/__metadata/hitList1.clean.html
 metadataEntries 11
 download with curl to <tree>scrapedMetadata.html[/content/10.1101/2020.04.24.20073973v1, /content/10.1101/2020.04.22.20076117v1, /content/10.1101/2020.04.23.20077230v1, /content/10.1101/2020.04.24.20078907v1, /content/10.1101/2020.03.05.20032003v1, /content/10.1101/2020.03.31.20047126v1, /content/10.1101/2020.04.06.20054197v1, /content/10.1101/2020.03.20.20039644v2, /content/10.1101/2020.04.11.20062356v1, /content/10.1101/2020.03.23.20039446v2, /content/10.1101/2020.04.15.20066480v2]
-2744 [main] DEBUG org.contentmine.ami.tools.download.LandingPageManager  - target/medrxiv/ebola
-2744 [main] DEBUG org.contentmine.ami.tools.download.LandingPageManager  - target/medrxiv/ebola
-2744 [main] DEBUG org.contentmine.ami.tools.download.LandingPageManager  - target/medrxiv/ebola
 running batched up curlDownloader for 11 landingPages, takes ca 1-5 sec/page 
 ran curlDownloader for 11 landingPages 
 --------
@@ -86,6 +123,9 @@ ran curlDownloader for 11 landingPages
 ========
 adds LandingPages: 11
 ========
+```
+downloads PDFs from links in landing pages
+```
 ========
  CTrees 11
 ========
