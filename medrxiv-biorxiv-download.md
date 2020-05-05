@@ -3,7 +3,7 @@ These `*rxiv`s have no API but can be accessed by a restful query. The process o
 
 ## overview
 These `rxiv` s work in 3 or 4 steps when run by a human:
-1 **search/query** generates a paged **hitlist** (e.g. 25 hits per page).
-2 foreach **hitlist** link create a **landingpage**.
-3 foreach **landingpage** retrieve (a) `fulltext.html` (b) `fulltext.pdf`
-4 (optional) foreach **fulltext.html** retrieve **supplemental files**
+1. **search/query** generates a paged **hitlist** (e.g. 25 hits per page).
+2. foreach **hitlist** link create a **landingpage**.
+3. foreach **landingpage** retrieve (a) `fulltext.html` (b) `fulltext.pdf`
+4. (optional) foreach **fulltext.html** retrieve **supplemental files**
