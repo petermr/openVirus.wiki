@@ -116,3 +116,60 @@ content 118888
 Fulltext: finished
 ========|
 ```
+
+### `ami download` output
+
+```
+$ tree ebola/
+ebola/
+├── 10_1101_2020_03_05_20032003v1
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+├── 10_1101_2020_03_20_20039644v2
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+├── 10_1101_2020_03_23_20039446v2
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+├── 10_1101_2020_03_31_20047126v1
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+├── 10_1101_2020_04_06_20054197v1
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+├── 10_1101_2020_04_11_20062356v1
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+├── 10_1101_2020_04_15_20066480v2
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+├── 10_1101_2020_04_22_20076117v1
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+├── 10_1101_2020_04_23_20077230v1
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+├── 10_1101_2020_04_24_20073973v1
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+├── 10_1101_2020_04_24_20078907v1
+│   ├── fulltext.pdf
+│   ├── landingPage.html
+│   └── scrapedMetadata.html
+└── __metadata
+    ├── hitList1.clean.html
+    └── hitList1.html
+
+12 directories, 35 files
+
+
