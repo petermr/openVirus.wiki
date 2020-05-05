@@ -20,3 +20,9 @@ should generate a directory of `myproject` containing
     1. `fulltext.pdf` if it exists, 
     2. `metadata.json` if it exists
 
+## problems
+* HTML is created in all stages. This may sometimes be lazyloaded, requiring code that needs a headless browser.
+`getpapers` uses a headless browser (`phantom.js`) but neither are now supported.
+* a true API will support most of 1-3. Many sites do not do this.
+* there are problems of command-options,  directory-creation and others that are somehwat independent of downloading
+* downloading can be slow. Especially if loading each resources separately, but there may be no option.
