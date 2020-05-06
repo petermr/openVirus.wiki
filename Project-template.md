@@ -1,5 +1,7 @@
 We're getting an exciting amount of activity, so we need to have some idea what is going on and what state it's at. Otherwise we bloat and drift and end up with unrealistic or half-formed projects. Here I propose a simple template to tel us the who/what/when of a subproject.
 
+So we can find them, please name the wiki pages consistently, e.g. `Project: <my project name>`
+
 I'll fill it in with a real subproject, `medrxivDownloader`
 
 ## Name
