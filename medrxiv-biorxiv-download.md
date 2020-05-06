@@ -1,4 +1,4 @@
-# medrxiv and biroxiv
+# medrxiv and biorxiv
 These `*rxiv`s have no API but can be accessed by a restful query. The process of download is shown in `AMIDownloadTool` and `AMIDownloadTest`. These examples can be seen as PoC; our current strategy is to use `Ferret` if possible.
 
 ## overview
