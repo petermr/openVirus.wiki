@@ -2,28 +2,32 @@ We're getting an exciting amount of activity, so we need to have some idea what 
 
 I'll fill it in with a real subproject, `medrxivDownloader`
 
-## Name:
+## Name
 `medrxivDownloader`
 
-## Why needed
+## Why needed
+
 Because there is no Open source tool to automatically scrape and download medrxiv.org.
 
 ## Similar/previous work
+
 * http://github.com/contentMine/getpapers. API-based and no longer maintained. 
 * `ami3` `AMIDownloadTool`. Works until the PDF download, but then stalls. May be a candidate, but probably slow.
 
+
 ## Proposed work
 
-### develop `Ferret` as a universal tool
- for downloading from non-API-base sites
+### Develop `Ferret` as a universal tool for downloading from non-API-base sites
 
-### developers
+### Developers
+
 * Lezan Hawizy
 * Tim Voronov
 
-## project page
+## Project page
 ???
 
-## current state
+## Current state
+
 Works in principle but not fully documented or displayed
 
