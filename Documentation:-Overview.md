@@ -2,7 +2,7 @@
 
 The `Documentation` Wiki entries are brief 1-page introductions to each of the major components of our `openVirus` system. Each will contain the rationale, how to install/ use and interpret. 
 
-## software supported
+# software supported
 
 * `getpapers`
 * `Ferret`
@@ -11,16 +11,16 @@ The `Documentation` Wiki entries are brief 1-page introductions to each of the m
 * ContentMine dictionaries (`ami dictionary`)
 * data display (`R`)
 
-### software docs
+## software docs
 
 where appropriate record your experience.
-* name, primary URL
-* purpose
-* documentation. Link to docs (record: ease of use)
-* installation (note platform: `Unix`, `MacOSX`, `Windows (version`, `any`) (record: ease of installation, problems, preconditions). languages? libraries?
-* example of use (link to Github page with full details: input, console log, major files)
-* comments (readiness for use, stability)
-* usefulness 
+### name, primary URL
+### purpose
+### documentation. Link to docs (record: ease of use)
+### installation (note platform: `Unix`, `MacOSX`, `Windows (version`, `any`) (record: ease of installation, problems, preconditions). languages? libraries?
+### example of use (link to Github page with full details: input, console log, major files)
+### comments (readiness for use, stability)
+### usefulness 
 
 ## sources supported
 
