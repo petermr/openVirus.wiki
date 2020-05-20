@@ -42,27 +42,36 @@ Link to docs (record: ease of use)
 ### `BL Ethos`
 ### `DOAJ`
 
-## source Template
+## ==== source Template ====
 
 ### name
  primary URL, contact address?
+
 ### primary content
+
 ### documentation,
  tutorials (links), mailing lists? Wiki? Github
+
 ### access
  (download? server? )
+
 ### update
  policy.
+
 ### restrictions
+
 ### tool/s for access
+
 ### content type
  (format, encoding)
+
 ### integration with `CProject`?
+
 ### cleaning/transformation required?
 
 <hr/>
 
-# Frameworks/infrastructure
+# ==== Frameworks/infrastructure ----
 
 ### commandline
 ### `Docker`
