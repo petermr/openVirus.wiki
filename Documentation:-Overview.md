@@ -2,9 +2,9 @@
 
 The `Documentation` Wiki entries are brief 1-page introductions to each of the major components of our `openVirus` system. Each will contain the rationale, how to install/ use and interpret. 
 
-# Software Template
 
-## software supported
+
+## software template
 
 ### `getpapers`
 ### `Ferret`
@@ -13,7 +13,7 @@ The `Documentation` Wiki entries are brief 1-page introductions to each of the m
 ### ContentMine dictionaries (`ami dictionary`)
 ### data display (`R`)
 
-## software docs
+## ==== software template ====
 
 where appropriate record your experience.
 
