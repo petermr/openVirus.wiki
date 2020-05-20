@@ -16,32 +16,41 @@ The `Documentation` Wiki entries are brief 1-page introductions to each of the m
 where appropriate record your experience.
 ### name, primary URL
 ### purpose
-### documentation. Link to docs (record: ease of use)
-### installation (note platform: `Unix`, `MacOSX`, `Windows (version`, `any`) (record: ease of installation, problems, preconditions). languages? libraries?
-### example of use (link to Github page with full details: input, console log, major files)
-### comments (readiness for use, stability)
+### documentation. 
+Link to docs (record: ease of use)
+### installation 
+(note platform: `Unix`, `MacOSX`, `Windows (version`, `any`) (record: ease of installation, problems, preconditions). languages? libraries?
+### example of use
+ (link to Github page with full details: input, console log, major files)
+### comments
+ (readiness for use, stability)
 ### usefulness 
 
-## sources supported
+# sources supported
 
-* EuropePMC (via `getpapers`)
-* `biorxiv` and `medrxiv` via `Ferret` or `ami download`
-* `Wikidata` (via `ami dictionary`)
-* `BL Ethos`
-* `DOAJ`
+### EuropePMC (via `getpapers`)
+### `biorxiv` and `medrxiv` via `Ferret` or `ami download`
+### `Wikidata` (via `ami dictionary`)
+### `BL Ethos`
+### `DOAJ`
 
-### sources doc
+## sources doc
 
-* name, primary URL, contact address?
-* primary content
-* documentation, tutorials (links), mailing lists? Wiki? Github
-* access (download? server? )
-* update policy.
-* restrictions
-* `openVirus` tool for access
-* content type (format, encoding)
-* integration with `CProject`?
-* cleaning/transformation required?
+### name
+ primary URL, contact address?
+### primary content
+### documentation,
+ tutorials (links), mailing lists? Wiki? Github
+### access
+ (download? server? )
+### update
+ policy.
+### restrictions
+### tool/s for access
+### content type
+ (format, encoding)
+### integration with `CProject`?
+### cleaning/transformation required?
 
 ### Frameworks/infrastructure
 
