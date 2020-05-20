@@ -4,10 +4,12 @@ The `Documentation` Wiki entries are brief 1-page introductions to each of the m
 
 ## systems supported
 
-* getpapers
-* Ferret
-* ami makeproject pdfbox search section
-* 
+* `getpapers`
+* `Ferret`
+* `ami makeproject pdfbox search section`
+* indexing (`Solr`)
+* ContentMine dictionaries (`ami dictionary`)
+* data display (`R`)
 
  
 
