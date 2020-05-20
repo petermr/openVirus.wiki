@@ -2,14 +2,16 @@
 
 The `Documentation` Wiki entries are brief 1-page introductions to each of the major components of our `openVirus` system. Each will contain the rationale, how to install/ use and interpret. 
 
-# software supported
+# Software
 
-* `getpapers`
-* `Ferret`
-* `ami makeproject pdfbox search section`
-* indexing (`Solr`)
-* ContentMine dictionaries (`ami dictionary`)
-* data display (`R`)
+## software supported
+
+### `getpapers`
+### `Ferret`
+### `ami makeproject pdfbox search section`
+### indexing (`Solr`)
+### ContentMine dictionaries (`ami dictionary`)
+### data display (`R`)
 
 ## software docs
 
@@ -52,11 +54,11 @@ Link to docs (record: ease of use)
 ### integration with `CProject`?
 ### cleaning/transformation required?
 
-### Frameworks/infrastructure
+# Frameworks/infrastructure
 
-* commandline
-* `Docker`
-* `KN1ME`
+### commandline
+### `Docker`
+### `KN1ME`
 
 
  
