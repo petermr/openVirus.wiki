@@ -43,6 +43,11 @@ where appropriate record your experience.
 * integration with `CProject`?
 * cleaning/transformation required?
 
+### Frameworks/infrastructure
+
+* commandline
+* `Docker`
+* `KN1ME`
 
 
  
