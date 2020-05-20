@@ -2,7 +2,7 @@
 
 The `Documentation` Wiki entries are brief 1-page introductions to each of the major components of our `openVirus` system. Each will contain the rationale, how to install/ use and interpret. 
 
-# Software
+# Software Template
 
 ## software supported
 
@@ -16,17 +16,23 @@ The `Documentation` Wiki entries are brief 1-page introductions to each of the m
 ## software docs
 
 where appropriate record your experience.
-### name, primary URL
+
+### name
+name, primary URL
 ### purpose
+
 ### documentation. 
 Link to docs (record: ease of use)
+
 ### installation 
 (note platform: `Unix`, `MacOSX`, `Windows (version`, `any`) (record: ease of installation, problems, preconditions). languages? libraries?
+
 ### example of use
  (link to Github page with full details: input, console log, major files)
+
 ### comments
  (readiness for use, stability)
-### usefulness 
+<hr/>
 
 # sources supported
 
@@ -36,7 +42,7 @@ Link to docs (record: ease of use)
 ### `BL Ethos`
 ### `DOAJ`
 
-## sources doc
+## source Template
 
 ### name
  primary URL, contact address?
@@ -53,6 +59,8 @@ Link to docs (record: ease of use)
  (format, encoding)
 ### integration with `CProject`?
 ### cleaning/transformation required?
+
+<hr/>
 
 # Frameworks/infrastructure
 
