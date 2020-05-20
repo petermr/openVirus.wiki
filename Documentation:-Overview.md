@@ -2,7 +2,7 @@
 
 The `Documentation` Wiki entries are brief 1-page introductions to each of the major components of our `openVirus` system. Each will contain the rationale, how to install/ use and interpret. 
 
-## systems supported
+## software supported
 
 * `getpapers`
 * `Ferret`
@@ -10,6 +10,40 @@ The `Documentation` Wiki entries are brief 1-page introductions to each of the m
 * indexing (`Solr`)
 * ContentMine dictionaries (`ami dictionary`)
 * data display (`R`)
+
+### software docs
+
+where appropriate record your experience.
+* name, primary URL
+* purpose
+* documentation. Link to docs (record: ease of use)
+* installation (note platform: `Unix`, `MacOSX`, `Windows (version`, `any`) (record: ease of installation, problems, preconditions). languages? libraries?
+* example of use (link to Github page with full details: input, console log, major files)
+* comments (readiness for use, stability)
+* usefulness 
+
+## sources supported
+
+* EuropePMC (via `getpapers`)
+* `biorxiv` and `medrxiv` via `Ferret` or `ami download`
+* `Wikidata` (via `ami dictionary`)
+* `BL Ethos`
+* `DOAJ`
+
+### sources doc
+
+* name, primary URL, contact address?
+* primary content
+* documentation, tutorials (links), mailing lists? Wiki? Github
+* access (download? server? )
+* update policy.
+* restrictions
+* `openVirus` tool for access
+* content type (format, encoding)
+* integration with `CProject`?
+* cleaning/transformation required?
+
+
 
  
 
