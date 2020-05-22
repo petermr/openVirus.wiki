@@ -42,3 +42,31 @@ We have 2 alternatives.
 
 #### Some EPMC queries
 (please add some queries involving DATE, OR, AND, NOT)
+
+## tester experiences:
+
+### testers
+KS and LP
+### operating system
+Windows10
+### installation of node
+#### source of instructions
+(URL of the pages you used)
+#### installation of node
+"installed successfully" OR
+#### installation problems
+* Error messages:
+....
+* reason
+ insufficent privileges to install (requires "root")
+* solution
+ - URL of solution
+ - commands issued
+#### test of installation
+```
+node --version
+<the output>
+```
+### installationof getpapers
+ etc.
+
