@@ -46,19 +46,24 @@ We have 2 alternatives.
 ## tester experiences:
 
 ### testers
-KS and LP
+KS (separate report for LP)
+
 ### operating system
 Windows10
+
 ### installation of node
+
 #### source of instructions
 (URL of the pages you used)
+
 #### installation of node
 "installed successfully" OR
+
 #### installation problems
 * Error messages:
 ....
 * reason
- insufficent privileges to install (requires "root")
+ insufficient privileges to install (requires "root")
 * solution
  - URL of solution
  - commands issued
@@ -67,6 +72,6 @@ Windows10
 node --version
 <the output>
 ```
-### installationof getpapers
+### installation of getpapers
  etc.
 
