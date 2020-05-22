@@ -63,27 +63,42 @@ Windows 10
 
 #### source of instructions
 Instructions followed: https://github.com/ContentMine/getpapers/blob/master/README.md
-
+*KS: suggest you give the commands and a small amount of output* 
 
 #### installation of node
-"installed successfully"
+successful
 
 #### installation problems
-* Error: Acess to the registry path is denied
+* (KS, please give the precise message, Thx)
+```
+Error: Access to the registry path is denied
+```
 ....
 * reason
  insufficient privileges to install (requires "root")
 
 * solution
  - https://medium.com/@github.gkarthiks/how-to-install-nodejs-and-npm-in-non-admin-access-windows-machines-102fd461b54c
+KS - explain what has to be done and what you did
 
  - commands issued : 'npm install --global getpapers'
-#### test of installation
-``` successful
+KS these should be backticks `...`
 
+#### test of installation
+ *successful*
+```
 node --version
 version 11.11.0
 ```
+
 ### installation of getpapers
  etc.
+*KS - need to fill this in*
 
+#### source of instructions
+
+#### installation steps
+
+#### installation problems
+
+#### test of installation
