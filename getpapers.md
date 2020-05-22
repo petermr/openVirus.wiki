@@ -11,8 +11,10 @@ overview and installation https://github.com/ContentMine/getpapers/blob/master/R
 Includes one example
 
 ### installation 
-Uses `Node.js` This used to be a problem but is no longer??
-Instructions: https://github.com/ContentMine/getpapers/blob/master/README.md
+While installation of  `Node.js` Outcome after command was Error: Access to the registry path is denied.
+Issue resolved after running 'nvm use 7' and changing permission controls in windows.
+
+Instructions followed: https://github.com/ContentMine/getpapers/blob/master/README.md
 
 See also:
 https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
@@ -28,15 +30,21 @@ https://github.com/petermr/tigr2ess/tree/master/getpapers
 
 * `getpapers` uses a headless browser (`Phantom.js`) which still works but is no longer maintained. It is customised for `EPMC`, `IEEE`, `Crossref` and ?`arXiv`. It needs a RESTful API.
 * the query syntax is different on different sites. Also escape characters (`"` or `'`)
+* default query format is EPMC
 
 
 We have 2 alternatives.
 
 ### usefulness 
+help in downloading large files with full text content in bulk at a short time duration.
 
 ### Installation problems
-#### Windows
+Error: access to the registry path is denied
 
+### Usage problems
+Error: the syntax of the command is incorrect
+
+#### Windows
 
 ### More examples
 
@@ -46,31 +54,35 @@ We have 2 alternatives.
 ## tester experiences:
 
 ### testers
-KS (separate report for LP)
+Kareena Singh
 
 ### operating system
-Windows10
+Windows 10
 
 ### installation of node
 
 #### source of instructions
-(URL of the pages you used)
+Instructions followed: https://github.com/ContentMine/getpapers/blob/master/README.md
+
 
 #### installation of node
-"installed successfully" OR
+"installed successfully"
 
 #### installation problems
-* Error messages:
+* Error: Acess to the registry path is denied
 ....
 * reason
  insufficient privileges to install (requires "root")
+
 * solution
- - URL of solution
- - commands issued
+ - https://medium.com/@github.gkarthiks/how-to-install-nodejs-and-npm-in-non-admin-access-windows-machines-102fd461b54c
+
+ - commands issued : 'npm install --global getpapers'
 #### test of installation
-```
+``` successful
+
 node --version
-<the output>
+version 11.11.0
 ```
 ### installation of getpapers
  etc.
