@@ -27,6 +27,8 @@ Download the latest JAR from https://github.com/petermr/ami-jars2 . They are in 
 
 ### General instructions.
 see https://github.com/petermr/tigr2ess/installation/INSTALLATION.md
+
+(OOPS, missing... will repost)
 This is a year old. It should be roughly accurate. 
 **PLEASE copy to `openVirus` and update if necessary**
 
