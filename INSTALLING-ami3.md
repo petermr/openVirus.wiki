@@ -26,9 +26,9 @@ My path includes:
 Download the latest JAR from https://github.com/petermr/ami-jars2 . They are in dated directories, probably every few days. Use new ones if bugs are fixed or new features are added that you need.
 
 ### General instructions.
-see https://github.com/petermr/tigr2ess/installation/INSTALLATION.md
+see 
+https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
 
-(OOPS, missing... will repost)
 This is a year old. It should be roughly accurate. 
 **PLEASE copy to `openVirus` and update if necessary**
 
