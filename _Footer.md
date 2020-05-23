@@ -1,12 +1,12 @@
-[Tester](https://github.com/petermr/openVirus/wiki/getpapers#tester)**Tester 2**
+**Tester 2**
 
 Lakshmi Devi Priya
 
-[OS](https://github.com/petermr/openVirus/wiki/getpapers#OS)**Operating System**
+**Operating System**
 
 Windows 10
 
-[Node installation](https://github.com/petermr/openVirus/wiki/getpapers#node-installation)**Installation of node**
+**Installation of node**
 
 _source of instruction_
 
@@ -25,7 +25,7 @@ Successful
 
 `v12.16.3`
 
-[getpapers installation](https://github.com/petermr/openVirus/wiki/getpapers#installation-of-getpapers)**Installation of getpapers**
+**Installation of getpapers**
 
 _source of instruction_
 
