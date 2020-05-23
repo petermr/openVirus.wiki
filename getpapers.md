@@ -8,11 +8,10 @@ queries a repository with RESTful API and downloads content in bulk
 
 ### documentation. 
 overview and installation https://github.com/ContentMine/getpapers/blob/master/README.md
-Includes one example
+For example https://github.com/petermr/tigr2ess/blob/master/getpapers/OVERVIEW.md
 
 ### installation 
-While installation of  `Node.js` Outcome after command was Error: Access to the registry path is denied.
-Issue resolved after running 'nvm use 7' and changing permission controls in windows.
+Installation of `getpapers`involves steps for every operation system.
 
 Instructions followed: https://github.com/ContentMine/getpapers/blob/master/README.md
 
@@ -39,10 +38,11 @@ We have 2 alternatives.
 help in downloading large files with full text content in bulk at a short time duration.
 
 ### Installation problems
-Error: access to the registry path is denied
+Users can face various problems during the installation process of `getpapers`. They may encounter errors in their process. Follow the instructions and in case of any installation problem, post an issue about the same in the issue section, or refer to an existing issue if it matches the problem.
+
 
 ### Usage problems
-Error: the syntax of the command is incorrect
+For users facing any usage problems in `getpapers` they can create an issue regarding the same or may refer the existing ones.
 
 #### Windows
 
@@ -59,30 +59,52 @@ Kareena Singh
 ### operating system
 Windows 10
 
-### installation of node
+#### INSTALLATION
+
+### Installation of nvm-windows
+### source of instructions
+https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
+
+### steps of installation
+
+Go to the downloads page and download latest version of nvm-setup.zip.
+
+Unzip the downloaded file and run the included installer.
+
+### installation
+successfully installed and run
+
+### Installation of node
 
 #### source of instructions
-Instructions followed: https://github.com/ContentMine/getpapers/blob/master/README.md
-*KS: suggest you give the commands and a small amount of output* 
+https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
+
+#### steps of installation
+Open your command prompt, and run the following commands one after the other.
+
+nvm install 7
+nvm use 7.10.1
 
 #### installation of node
 successful
 
 #### installation problems
-* (KS, please give the precise message, Thx)
+The following installation problem occured when I put node installation command in command line 
+
 ```
 Error: Access to the registry path is denied
 ```
 ....
 * reason
- insufficient privileges to install (requires "root")
+ insufficient privileges to install (requires "root" permission in windows)
 
 * solution
  - https://medium.com/@github.gkarthiks/how-to-install-nodejs-and-npm-in-non-admin-access-windows-machines-102fd461b54c
-KS - explain what has to be done and what you did
+The problem occurred because i required "root" or "superuser". If this is your own machine you can probably get this permission.
+Using the link provided, I was able to find solution to my problem and the issue was resolved after following the instructions given.
 
- - commands issued : 'npm install --global getpapers'
-KS these should be backticks `...`
+ - commands issued : `npm install --global getpapers`
+
 
 #### test of installation
  *successful*
@@ -91,14 +113,25 @@ node --version
 version 11.11.0
 ```
 
-### installation of getpapers
- etc.
-*KS - need to fill this in*
+### Installation of `getpapers`
 
 #### source of instructions
+https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
 
 #### installation steps
+Run the following command at command prompt:
+
+npm install --global getpapers
+Now run the command getpapers at the command prompt, and you should see something as below:
+
+![](https://user-images.githubusercontent.com/65625564/82546656-15a80300-9b76-11ea-8da6-1ad307dd3125.png)
 
 #### installation problems
 
+none reported
+
 #### test of installation
+
+You can run the test of installation by putting the command getpapers --version
+If you get the following, then installation is succesful.
+0.4.17
