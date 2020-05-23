@@ -32,8 +32,6 @@ https://github.com/petermr/tigr2ess/tree/master/getpapers
 * default query format is EPMC
 
 
-We have 2 alternatives.
-
 ### usefulness 
 help in downloading large files with full text content in bulk at a short time duration.
 
@@ -53,28 +51,28 @@ For users facing any usage problems in `getpapers` they can create an issue rega
 
 ## tester experiences:
 
-### testers
+### tester 1
 Kareena Singh
 
 ### operating system
 Windows 10
 
-#### INSTALLATION
+#### INSTALLATION PROCESS
 
-### Installation of nvm-windows
+### (1) Installation of `nvm-windows`
 ### source of instructions
 https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
 
 ### steps of installation
 
-Go to the downloads page and download latest version of nvm-setup.zip.
+Go to the downloads page and download latest version of `nvm-setup.zip.`
 
 Unzip the downloaded file and run the included installer.
 
 ### installation
 successfully installed and run
 
-### Installation of node
+### (2) Installation of node
 
 #### source of instructions
 https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
@@ -94,7 +92,7 @@ The following installation problem occured when I put node installation command 
 ```
 Error: Access to the registry path is denied
 ```
-....
+
 * reason
  insufficient privileges to install (requires "root" permission in windows)
 
@@ -113,7 +111,7 @@ node --version
 version 11.11.0
 ```
 
-### Installation of `getpapers`
+### (3) Installation of `getpapers`
 
 #### source of instructions
 https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
