@@ -135,63 +135,130 @@ If you get the following, then installation is succesful.
 0.4.17
 
 
-**Tester 2**
+### Tester 2
 
 Lakshmi Devi Priya
 
-**Operating System**
+### Operating System
 
 Windows 10
 
-**Installation of node**
+### Installation of node
 
-_source of instruction_
+#### source of instruction
 
 Instructions from:
 https://github.com/ContentMine/blob/master/README.md
 
-_installation of node_
+#### installation of node
 Successful
 
-_test of installation_
+#### test of installation
 Successful
 
 `C:\Users>node -v`
 `v12.16.3`
 
-**Installation of getpapers**
+### Installation of getpapers
 
-_source of instruction_
+#### source of instruction
 
 Instructions from:
 https://github.com/ContentMine/blob/master/README.md
 
-_installtion of getpapers_
+#### installtion of getpapers
 
 Successful
 
-_installation problems_
+#### installation problems
 
-`C:\Users>$ npm install --global getpapers`
+```
+C:\Users>$ npm install --global getpapers
 
-`$ is not recognized as an internal or external command,`
-
-`operable program or batch file.`
+`$` is not recognized as an internal or external command,
+operable program or batch file.
+```
 
 * '$' is not a part of the command(it's UNIX prompt).
 
 * So just try as
 
-`npm install --global getpapers`
+```
+npm install --global getpapers
+```
 
 * getpapers is installed.
 
-_test of installation_
+#### test of installation
 
 Use
 
-`C:\Users>getpapers --help`
+```
+C:\Users>getpapers --help
+```
 
-* The options used for getpapers are viewed.
+* The command option used for getpapers are viewed.
 
 * Installed getpapers.
+
+
+# Use of getpapers
+
+Followed example from:
+
+https://github.com/petermr/tigr2ess/tree/master/getpapers
+
+To search query on a *specified task* 
+##### use the following syntax
+
+```
+getpapers -q <query> -n -k 100
+```
+
+*-q, --query <query> : search query(required)*
+
+*-n, --noexecute     : only reports how many queries match the query, but don't actually download anything*
+
+For eg: for the query of `COVID-19`
+
+Use as
+
+```
+getpapers -q COVID-19 -n -k <int>
+```
+
+The results will be shown as below:
+
+https://drive.google.com/file/d/1DP0_xcjC5GMQ2CflM7TQUoyIO3J3MyCW/view?usp=drivesdk
+
+Output - Founds 46887 open acesss results. This much result cannot be downloaded, so the number of downloads should be limited.
+
+*-k, --limit <int> : limits the number of hits and downloads*
+
+`<int>` refers to an integer. Hence, the number of files to be downloaded should be represented.
+
+##### To download the files, use the following syntax
+
+```
+getpapers -q <query> -k <int> -o <path> -x -p
+```
+
+*-o, --outdir <path> : output directory(required - will be created if not found).*
+
+This command gives the path to the directory created in the system for the downloaded files.
+
+*-p, --pdf : downloads fulltext PDFs if available.*
+
+*-x, --xml : downloads fulltext XMLs if available.*
+
+Thus, for the query *COVID-19* the syntax
+
+```
+getpapers -q COVID-19 -k 100 -o covid -x -p
+```
+
+gives the result as follows.
+
+https://drive.google.com/file/d/1H5k8ZooTFD1dHnMOK6-eTxckc95iJ6lG/view?usp=drivesdk
+
+`.xml` files in the resultant folder are both machine-readable and human-readable.
