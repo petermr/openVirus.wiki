@@ -262,3 +262,6 @@ gives the result as follows.
 https://drive.google.com/file/d/1H5k8ZooTFD1dHnMOK6-eTxckc95iJ6lG/view?usp=drivesdk
 
 `.xml` files in the resultant folder are both machine-readable and human-readable.
+
+Expected 100 `.xml` files were downloaded.
+But only 76 `.pdf` files were downloaded.
