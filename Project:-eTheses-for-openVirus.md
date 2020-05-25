@@ -48,11 +48,14 @@ Step 2 needs to be implemented, but it's not clear how best to proceed.  Andy Ja
 
 One idea I keep coming back to is that the core of the work done by `ami search` is very similar to the core of Apache Solr itself. The upshot of this is that rather than adding this Solr index as a data source, the initial part of the `ami search` process could be done directly in Solr. 
 
+(PMR comment). Yes, I am working to replace the engines in `ami search` and `ami words` by `Solr`. 
+
 Specifically, for each query term in each dictionary, we could:
 
 - Search for that term using the Solr API
 - Export the full result set, including the text surrounding each hit.
 - THEN: Generate the `snippets` XML from that, and pass to the rest of the `ami search` chain.
-- OR: Generate the results tables and co-occurances plots etc. directly from Solr.
+- OR: Generate the results tables and co-occurrences plots etc. directly from Solr.
 
+(PMR comment). Agreed. 
 
