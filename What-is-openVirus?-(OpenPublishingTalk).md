@@ -2,7 +2,7 @@
 *an 8-minute presentation for https://openpublishingfest.org/calendar.html#event-178 on 2020-05-27*
 
 # Origins and motivation
-Sparked by realisation around 2020-02 that there was no simple way for *citizens* to find scientific information on the COVID-19 epidemic. A group of activists released about 5000 papers from SciHub [1]. Possibly in response a number of closed access publishers released a few thousand articles into the "CORD-19" database. (https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge) this was restricted to viruses or COVID. (It's since developed into a large user community). content was largely JSON.
+Sparked by realisation around 2020-02 that there was no simple way for *citizens* to find scientific information on the COVID-19 epidemic. A group of activists released about 5000 papers from SciHub [1]. Possibly in response a number of closed access publishers released a few thousand articles into the "CORD-19" database.  this was restricted to viruses or COVID. (It's since developed into a larger user community). content was largely JSON.
 
 We felt that the selection of a very narrow section of the scientific literature , selected by commercial publishers, was a minimal response. With simple searches we found that 60-90% of the literature was still closed for topics such as *aerosols, masks, ventilators, social distances, legal issues* and many others. Citizens are confined to information on:
 * topics selected by publishers
@@ -11,6 +11,7 @@ We felt that the selection of a very narrow section of the scientific literature
 `openVirus` was created as a citizen volunteer community to create tools and sources for citizens to ask their own questions of their own sources.
 
 # Principles
+
 * to welcome Open (free to use, re-use and re-distribute)
 * to create a single point of entry for searching the Open Literature
 * to provide a toolset that citizens could download, modify and use
@@ -19,8 +20,22 @@ We felt that the selection of a very narrow section of the scientific literature
 * to emphasize globalness such as multilinguality and GlobalSouth publications.
 * to use the most appropriate Open solutions. Collaborate not compete.
 
+# Strategy
+*largely carried out by users on their own machines*.
+
+Many resources are server-centric and offer limited chance of systematic download.
+* build *scrapers* or API query tools for Openly readable sources.
+* *query* or scrape user questions
+* *download* raw content (PDF, HTML, images) - 10 - 10,000 articles
+* *clean* and semantify
+* search with *dictionaries*
+* expose , analyze, display.
 
 # Toolkit
+***any tool can be included as long as it can communicate through files on local storage in our `CProject` format.***. This is not an exclusive list.
+
+* scrapers: `getpapers`, `Ferret`, `curl`, `scrapy`
+* cleaners: PDFBox, Tidy/Jsoup, etc. `Grobid` 
 
 
 
@@ -29,3 +44,5 @@ We felt that the selection of a very narrow section of the scientific literature
 
 
 [1]  Bender, Maddie (3 February 2020). "'It's a Moral Imperative:' Archivists Made a Directory of 5,000 Coronavirus Studies to Bypass Paywalls". Vice. https://www.vice.com/en_us/article/z3b3v5/archivists-are-bypassing-paywalls-to-share-studies-about-coronaviruses
+
+[CORD-19] (https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
