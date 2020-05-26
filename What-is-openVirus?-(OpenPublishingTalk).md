@@ -63,6 +63,9 @@ The central philosophy is a defined *semantic universal data structure, `CProjec
 * Simon Worthington, 
 (check omissions)
 
+
+====
+
 [1]  Bender, Maddie (3 February 2020). "'It's a Moral Imperative:' Archivists Made a Directory of 5,000 Coronavirus Studies to Bypass Paywalls". Vice. https://www.vice.com/en_us/article/z3b3v5/archivists-are-bypassing-paywalls-to-share-studies-about-coronaviruses
 
 [CORD-19] (https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
