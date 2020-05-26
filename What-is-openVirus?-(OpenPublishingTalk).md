@@ -32,6 +32,11 @@ Many resources are server-centric and offer limited chance of systematic downloa
 * expose , analyze, display.
 
 # Sources
+* EuropePMC
+* biorxiv and medrxiv
+* DOAJ
+* EThOS
+* Redalyc (MX)
 
 # Toolkit
 ***any tool can be included as long as it can communicate through files on local storage in our `CProject` format.***. This is not an exclusive list.
@@ -49,14 +54,14 @@ The central philosophy is a defined *semantic universal data structure, `CProjec
 
 
 # Contributors
-* Remko Popma:
+* Remko Popma,
 * Lezan Hawizy, Tim Voronov, 
 * Andy Jackson,
-* Clyde Davies
-* Thomas Shafee
-* Priya , Kareena
- 
-
+* Clyde Davies,
+* Thomas Shafee,
+* Priya JK , Kareena Singh,
+* Simon Worthington, 
+(check omissions)
 
 [1]  Bender, Maddie (3 February 2020). "'It's a Moral Imperative:' Archivists Made a Directory of 5,000 Coronavirus Studies to Bypass Paywalls". Vice. https://www.vice.com/en_us/article/z3b3v5/archivists-are-bypassing-paywalls-to-share-studies-about-coronaviruses
 
