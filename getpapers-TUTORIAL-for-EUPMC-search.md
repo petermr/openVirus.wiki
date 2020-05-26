@@ -43,7 +43,23 @@ The -p downloads PDF copies. These have the same text but in a different format
 
 It will look something like this:
 
-![](C:\Users\Kareena\Desktop\Screenshots\Capture.1 PNG.PNG)
+                                                                                                   
+C:\Users\Kareena\Desktop\openVirus\cmder                                                           
+λ getpapers --query "viral epidemics" -k -10 --outdir test                                         
+info: Searching using eupmc API                                                                    
+info: Found 16918 open access results                                                              
+warn: This version of getpapers wasn't built with this version of the EuPMC api in mind            
+warn: getpapers EuPMCVersion: 5.3.2 vs. 6.2 reported by api                                        
+info: Limiting to -10 hits                                                                         
+Retrieving results [------------------------------] 0% (eta 0.0s)                                  
+info: Done collecting results                                                                      
+info: limiting hits                                                                                
+info: Saving result metadata                                                                       
+info: Full EUPMC result metadata written to eupmc_results.json                                     
+info: Individual EUPMC result metadata records written                                             
+info: Extracting fulltext HTML URL list (may not be available for all articles)                    
+info: Fulltext HTML URL list written to eupmc_fulltext_html_urls.txt                               
+                                                                                                   
 
 
 
