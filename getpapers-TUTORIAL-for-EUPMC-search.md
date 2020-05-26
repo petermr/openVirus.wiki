@@ -43,65 +43,16 @@ The -p downloads PDF copies. These have the same text but in a different format
 
 It will look something like this:
 
+![](C:\Users\Kareena\Desktop\Screenshots\Capture.1 PNG.PNG)
 
-:~/Desktop/AMI$ getpapers -q viral epidemics -x -k 100 --outdir test
-info: Searching using eupmc API
-info: Found 1667 open access results
-warn: This version of getpapers wasn't built with this version of the EuPMC api in mind
-warn: getpapers EuPMCVersion: 5.3.2 vs. 6.0.3 reported by api
-info: Limiting to 100 hits
-Retrieving results [==============================] 100% (eta 0.0s)
-info: Done collecting results
-info: limiting hits
-info: Saving result metadata
-info: Full EUPMC result metadata written to eupmc_results.json
-info: Individual EUPMC result metadata records written
-info: Extracting fulltext HTML URL list (may not be available for all articles)
-info: Fulltext HTML URL list written to eupmc_fulltext_html_urls.txt
-warn: Article with pmcid "PMC6335655" was not Open Access (therefore no XML)
-info: Got XML URLs for 99 out of 100 results
-info: Downloading fulltext XML files
-Downloading files [==============================] 100% (99/99) [10.6s elapsed, eta 0.0]
-info: All downloads succeeded!
 
 
 ### Step 2
 Here we only get xml_full_text files having HTML url links of eupmc.
 
-** Time taken for above query: ~10.6sec
-
 Let's download the pdf format of the above 100 papers by giving the command getpapers -q 'viral epidemics' -p -k 100 --outdir test_pdf
 
-Then you will see something like:
 
-:~/Desktop/AMI$ getpapers -q 'viral epidemics' -p -k 100 --outdir test
-info: Searching using eupmc API
-info: Found 1667 open access results
-warn: This version of getpapers wasn't built with this version of the EuPMC api in mind
-warn: getpapers EuPMCVersion: 5.3.2 vs. 6.0.3 reported by api
-info: Limiting to 100 hits
-Retrieving results [==============================] 100% (eta 0.0s)
-info: Done collecting results
-info: limiting hits
-info: Saving result metadata
-info: Full EUPMC result metadata written to eupmc_results.json
-info: Individual EUPMC result metadata records written
-info: Extracting fulltext HTML URL list (may not be available for all articles)
-info: Fulltext HTML URL list written to eupmc_fulltext_html_urls.txt
-warn: Article with pmcid "PMC6335655" had no fulltext PDF url
-warn: Article with pmcid "PMC6006897" had no fulltext PDF url
-warn: Article with pmcid "PMC5874591" had no fulltext PDF url
-warn: Article with pmcid "PMC5620597" had no fulltext PDF url
-warn: Article with pmcid "PMC5838907" had no fulltext PDF url
-warn: Article with pmcid "PMC5946529" had no fulltext PDF url
-warn: Article with pmcid "PMC5070040" had no fulltext PDF url
-warn: Article with pmcid "PMC4753755" had no fulltext PDF url
-info: Downloading fulltext PDF files
-Downloading files [==============================] 100% (92/92) [44.8s elapsed, eta 0.0]
-info: All downloads succeeded!
-
-** Time taken for above query:~44.8sec
-
-*Above results are all in pdf formats and stored in viral_epidemics folder 
-*Now we have files in Two formats in pdf as well as in xml formats.
+Above results will all be in pdf formats and stored in viral_epidemics folder 
+Now we have files in Two formats in pdf as well as in xml formats.
 
