@@ -4,6 +4,8 @@
 # Origins and motivation
 Sparked by realisation around 2020-02 that there was no simple way for *citizens* to find scientific information on the COVID-19 epidemic. A group of activists released about 5000 papers from SciHub [1]. Possibly in response a number of closed access publishers released a few thousand articles into the "CORD-19" database.  this was restricted to viruses or COVID. (It's since developed into a larger user community). content was largely JSON.
 
+We were working on ***OpenClimateKnowledge*** (OCK), for citizens to extract knowledge from the distributed scientific literature. When COVID-19 hit, we decided to use the *same technology* to tackle viral epidemics.
+
 We felt that the selection of a very narrow section of the scientific literature , selected by commercial publishers, was a minimal response. With simple searches we found that 60-90% of the literature was still closed for topics such as *aerosols, masks, ventilators, social distances, legal issues* and many others. Citizens are confined to information on:
 * topics selected by publishers
 * sources of content restricted by current systems
