@@ -31,15 +31,30 @@ Many resources are server-centric and offer limited chance of systematic downloa
 * search with *dictionaries*
 * expose , analyze, display.
 
+# Sources
+
 # Toolkit
 ***any tool can be included as long as it can communicate through files on local storage in our `CProject` format.***. This is not an exclusive list.
 
-* scrapers: `getpapers`, `Ferret`, `curl`, `scrapy`
-* cleaners: PDFBox, Tidy/Jsoup, etc. `Grobid` 
+* *framework*: `ami` + `CProject` data 
+* *scrapers*: `getpapers`, `Ferret`, `curl`, `scrapy`
+* *cleaners*: PDFBox, Tidy/Jsoup, etc. `Grobid` 
+* *transformers*: xml2html, `ami ocr`, `KN1ME`
+* *dictionaries*: `ami dictionary`
+* *indexing and searching*: `Solr`, `ami`
+* *Analysis and display*: R
+
+The central philosophy is a defined *semantic universal data structure, `CProject`. The tools can be varied or swapped.
 
 
 
-
+# Contributors
+* Remko Popma:
+* Lezan Hawizy, Tim Voronov, 
+* Andy Jackson,
+* Clyde Davies
+* Thomas Shafee
+* Priya , Kareena
  
 
 
