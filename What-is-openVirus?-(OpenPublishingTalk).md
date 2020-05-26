@@ -30,7 +30,7 @@ Many resources are server-centric and offer limited chance of systematic downloa
 * *query* or scrape user questions
 * *download* raw content (PDF, HTML, images) - 10 - 10,000 articles
 * *clean* and semantify
-* search with *dictionaries*
+* annotate with *dictionaries*
 * expose , analyze, display.
 
 # Sources
@@ -46,14 +46,12 @@ Many resources are server-centric and offer limited chance of systematic downloa
 * *framework*: `ami` + `CProject` data 
 * *scrapers*: `getpapers`, `Ferret`, `curl`, `scrapy`
 * *cleaners*: PDFBox, Tidy/Jsoup, etc. `Grobid` 
-* *transformers*: xml2html, `ami ocr`, `KN1ME`
+* *transformers*: xml2html, `ami ocr`, `KNIME`
 * *dictionaries*: `ami dictionary`
-* *indexing and searching*: `Solr`, `ami`
-* *Analysis and display*: R
+* *indexing and annotation*: `Solr`, `ami`
+* *Analysis and display*: R, KNIME
 
 The central philosophy is a defined *semantic universal data structure, `CProject`. The tools can be varied or swapped.
-
-
 
 # Contributors
 * Remko Popma,
@@ -64,6 +62,12 @@ The central philosophy is a defined *semantic universal data structure, `CProjec
 * Priya JK , Kareena Singh,
 * Simon Worthington, 
 (check omissions)
+
+# Endproduct
+* toolkit
+* dictionaries
+* tutorials
+* citizen `openVirus` downloadable or boxed 
 
 
 ====
