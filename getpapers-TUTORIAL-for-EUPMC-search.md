@@ -43,7 +43,7 @@ The -p downloads PDF copies. These have the same text but in a different format
 
 It will look something like this:
 
-                                                                                                   
+                                                                                                  
 C:\Users\Kareena\Desktop\openVirus\cmder                                                           
 λ getpapers --query "viral epidemics" -k -10 --outdir test                                         
 info: Searching using eupmc API                                                                    
@@ -59,7 +59,7 @@ info: Full EUPMC result metadata written to eupmc_results.json
 info: Individual EUPMC result metadata records written                                             
 info: Extracting fulltext HTML URL list (may not be available for all articles)                    
 info: Fulltext HTML URL list written to eupmc_fulltext_html_urls.txt                               
-                                                                                                   
+                                                                                                 
 
 
 
@@ -72,3 +72,89 @@ Let's download the pdf format of the above 100 papers by giving the command getp
 Above results will all be in pdf formats and stored in viral_epidemics folder 
 Now we have files in Two formats in pdf as well as in xml formats.
 
+
+## let us see another query on _n95 face masks_
+
+### Step 1
+
+let us first see the open access results found on the query `n95 face masks`
+
+type  
+
+```
+getpapers -q "n95 face masks" -n
+```
+
+always use query in between *double-quotes* or else it takes as two words.
+
+The result will be like this:
+
+```
+info : Searching using eupmc API
+
+info : Running in no-execute mode, so nothing will be downloaded.
+
+info : Found 869 open access results.
+
+warn : This versin of getpapers wasn't built wit this version of the EuPMC api in mind.
+
+warn : getpapers EuPMCVersion: 5.3.2 vs. 6.2 reported by api.
+```
+
+## Step 2
+
+In order to gain all papers regarding `n95 face masks` use
+
+```
+-a, --all : search all papers, not only open access
+```
+
+to download the papers 
+
+```
+getpapers -q "n95 face masks" -a -k 100 -o n95
+```
+
+the result will be ike this:
+
+
+```
+info : Searching using eupmc API
+
+info : Found 1074 results
+
+warn : This version of getpapers wasn't built with version of the EuPMC api in mind
+
+warn : getpapers EuPMCVersion: 5.3.2 vs. 6.2 reported by api
+
+info : limiting to 100 hits
+
+Retrieving results [=====================] 100% (eta 0.05)
+
+info : Done collecting results
+
+info : limiting hits
+
+info : Saving result metadata
+
+info : Full EuPMC result metadata return to eupmc_results.json
+
+info : Individual EUPMC result metadata records written
+
+info : Extracting fulltext HTML URL list (may not be available for all articles)
+
+info : Fulltext HTML URL list written to eupmc_fultext_html_urls.txt
+```
+
+This gives only the `.xml` fies to the directory n95, as mentioned.
+
+To download the `pdf` open access files use
+
+
+```
+getpapers -q "n95 face masks" -p -k 100 -o n95
+```
+
+the result will be gained as like this:
+
+https://drive.google.com/file/d/1JMNgzJTajFqNg1XWWgpX3HLIh4ruZkrm/view?usp=sharing
