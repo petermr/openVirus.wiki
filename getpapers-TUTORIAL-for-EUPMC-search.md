@@ -9,7 +9,7 @@ Our first search query would be 'Viral Epidemics'
 
 when we type 'getpapers' on terminal we get following informations
 
-
+```
 Usage: getpapers [options]
 
   Options:
@@ -30,6 +30,7 @@ Usage: getpapers [options]
     -k, --limit <int>         limit the number of hits and downloads
     --filter <filter object>  filter by key value pair, passed straight to the crossref api only
     -r, --restart             restart file downloads after failure
+```
 
 
 Use command getpapers -q viral epidemics -n  for the results.
@@ -73,7 +74,7 @@ Above results will all be in pdf formats and stored in viral_epidemics folder
 Now we have files in Two formats in pdf as well as in xml formats.
 
 
-## let us see another query on _n95 face masks_
+### let us see another query on _n95 face masks_
 
 ### Step 1
 
@@ -101,7 +102,7 @@ warn : This versin of getpapers wasn't built wit this version of the EuPMC api i
 warn : getpapers EuPMCVersion: 5.3.2 vs. 6.2 reported by api.
 ```
 
-## Step 2
+### Step 2
 
 In order to gain all papers regarding `n95 face masks` use
 
@@ -158,3 +159,22 @@ getpapers -q "n95 face masks" -p -k 100 -o n95
 the result will be gained as like this:
 
 https://drive.google.com/file/d/1JMNgzJTajFqNg1XWWgpX3HLIh4ruZkrm/view?usp=sharing
+
+
+## To search query on _ particular dates_
+
+such as for example let's say on `viral epidemics`
+
+#### use the following syntax
+
+```
+getpapers -q ("viral epidemics PUB_YEAR:[2018 TO 2019]") -k 100 -p -x -o viral_epidemics
+```
+
+```
+PUB_YEAR : will give the open access results that were published on the years represented.
+```
+ 
+the results will be like below:
+
+https://drive.google.com/file/d/1Nc3UtBkIUTmG6VB2N4UaALpHQnC7ya3F/view?usp=sharing
