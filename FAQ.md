@@ -1,6 +1,16 @@
 Please leave your questions and answers here....
 *We can only answer questions about software and the scientific literature on viruses, epidemics, etc.* If you want general knowledge go to Wikipedia (I do!).
 
+## what does `openVirus` do?
+It's a collection of tolls and resources to help generate knowledge from the public scientific literature. The tools are generic but we concentrate on viral epidemics (not just COVID-19) and tools to manage them.
+
+## where is the introductory material?
+
+* 5-min slide show: https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses
+* 2-min video: https://www.youtube.com/watch?v=gBFpiOs7wZI
+* Call for hack: https://genr.eu/wp/volunteer-for-openvirus-euvsvirus-hack/
+* 
+
 ## what's the software?
 
 * getpapers queries scientific repositories
