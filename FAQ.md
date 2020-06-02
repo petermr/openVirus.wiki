@@ -9,7 +9,8 @@ It's a collection of tolls and resources to help generate knowledge from the pub
 * 5-min slide show: https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses
 * 2-min video: https://www.youtube.com/watch?v=gBFpiOs7wZI
 * Call for hack: https://genr.eu/wp/volunteer-for-openvirus-euvsvirus-hack/
-* 
+* Andy Jackson BL blog: https://blogs.bl.uk/digital-scholarship/2020/05/searching-etheses-for-the-openvirus-project.html 
+* Andy Jackson: https://blogs.bl.uk/digital-scholarship/2020/05/bringing-metadata-full-text-together.html
 
 ## what's the software?
 
