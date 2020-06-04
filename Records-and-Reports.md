@@ -18,7 +18,8 @@ P+K+PMR
 * record of last meeting (June 1 Monday) 
 * "standup" (2 mins each, P and K). See https://en.wikipedia.org/wiki/Stand-up_meeting#Software_development 
   This is a *no-blame* experiment. Let's see how it goes. The current "goal" is to get Ferret running against `medrxiv`
-II 
+
+### II
 
 * use of Github pages:
      1. wiki
