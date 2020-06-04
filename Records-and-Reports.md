@@ -12,3 +12,14 @@ P+K+PMR
 - Installation of `ferret` to retrieve papers from `medrxiv` 
 - To document a wiki about 'how to get started with `ferret` '
 - To create a 'hello mask' program for `ferret` 
+
+#### Agenda 
+* welcome to Pruthivrajan and brief overview of his role in project
+* record of last meeting (June 1 Monday) Kareena?
+* "standup" (2 mins each, P and K). See https://en.wikipedia.org/wiki/Stand-up_meeting#Software_development 
+  This is a *no-blame* experiment. Let's see how it goes. The current "goal" is to get Ferret running against `medrxiv`
+
+* use of Github pages:
+     1. wiki
+      2. main pages
+      3. Issues
