@@ -265,3 +265,116 @@ https://drive.google.com/file/d/1H5k8ZooTFD1dHnMOK6-eTxckc95iJ6lG/view?usp=drive
 
 Expected 100 `.xml` files were downloaded.
 But only 76 `.pdf` files were downloaded.
+
+### Tester 3
+
+Pruthiv rajan
+
+### Operating System
+
+Windows 10
+
+### Installation of node
+
+#### source of instruction
+
+Instructions from:
+https://github.com/ContentMine/blob/master/README.md
+
+#### installation of node
+Successful
+
+#### test of installation
+Successful
+
+`C:\Users>node -v`
+`v12.16.3`
+
+### Installation of getpapers
+
+#### source of instruction
+
+Instructions from:
+https://github.com/ContentMine/blob/master/README.md
+
+#### installtion of getpapers
+
+Successful
+
+#### installation problems
+
+No problems.
+
+#### test of installation
+
+Use
+
+```
+C:\Users>getpapers --help
+```
+
+* The command option used for getpapers are viewed.
+
+* Installed getpapers.
+
+
+# Use of getpapers
+
+Followed example from:
+
+https://github.com/petermr/tigr2ess/tree/master/getpapers
+
+To search query on a *specified task* 
+##### use the following syntax
+
+```
+getpapers -q <query> -n -k 100
+```
+
+*-q, --query <query> : search query(required)*
+
+*-n, --noexecute     : only reports how many queries match the query, but don't actually download anything*
+
+For eg: for the query of `COVID-19`
+
+Use as
+
+```
+getpapers -q COVID-19 -n -k <int>
+```
+
+The results will be shown as below:
+
+https://drive.google.com/file/d/1DP0_xcjC5GMQ2CflM7TQUoyIO3J3MyCW/view?usp=drivesdk
+
+Output - Founds 46887 open acesss results. This much result cannot be downloaded, so the number of downloads should be limited.
+
+*-k, --limit <int> : limits the number of hits and downloads*
+
+`<int>` refers to an integer. Hence, the number of files to be downloaded should be represented.
+
+##### To download the files, use the following syntax
+
+```
+getpapers -q <query> -k <int> -o <path> -x -p
+```
+
+*-o, --outdir <path> : output directory(required - will be created if not found).*
+
+This command gives the path to the directory created in the system for the downloaded files.
+
+*-p, --pdf : downloads fulltext PDFs if available.*
+
+*-x, --xml : downloads fulltext XMLs if available.*
+
+Thus, for the query *Human genome project* the syntax
+
+```
+getpapers -q “human genome project  ” -k 100 -o covid -x -hgp
+```
+
+gives the result as follows.
+
+
+Expected 100 `.xml` files were downloaded.
+But only 84 `.pdf` files were downloaded.
