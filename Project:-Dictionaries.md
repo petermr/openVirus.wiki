@@ -44,7 +44,7 @@ Main use is in-jar resources. The distributed syntax works in `ami search` but i
 * `disease`
 * `virus` (vertebrate)
 * `drugs`
-* `funders`
+* `funders` (PMR)
 
 
  
