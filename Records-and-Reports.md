@@ -58,8 +58,8 @@ what are you going to do in the next 3 days that helped the team?
 are you blocked on anything?
 4. Record of last meeting
 5. Priorities:
-- installing and running ami
+- installing and running `ami`
 - management of dictionaries (one per member)
 - documenting
 - potential miniprojects
-6. Testing medrxiv on getpapers and comparing with ami download
+6. Testing `medrxiv` on `getpapers` and comparing with `ami download`
