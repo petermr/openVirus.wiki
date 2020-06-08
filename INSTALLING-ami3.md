@@ -23,7 +23,8 @@ My path includes:
 
 ## Single JAR method
 
-Download the latest JAR from https://github.com/petermr/ami-jars2 . They are in dated directories, probably every few days. Use new ones if bugs are fixed or new features are added that you need.
+Download the latest JAR from https://github.com/petermr/ami-jars3 *NOTE CHANGED REPO*. They are in dated directories, probably every few days. Use new ones if bugs are fixed or new features are added that you need.
+
 
 ### General instructions.
 see 
