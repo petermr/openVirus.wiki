@@ -38,4 +38,13 @@ It's fun and a mess, just as the 1994 web was!
 ## Current state
 
 Main use is in-jar resources. The distributed syntax works in `ami search` but is probably out-of-date. The dictionaries are not all Wikidata-ified.
+
+## Priority Dictionaries
+* `country`
+* `disease`
+* `virus` (vertebrate)
+* `drugs`
+* `funders`
+
+
  
