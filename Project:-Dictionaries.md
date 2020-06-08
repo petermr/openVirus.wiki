@@ -41,7 +41,7 @@ Main use is in-jar resources. The distributed syntax works in `ami search` but i
 
 ## Priority Dictionaries
 * `country`
-* `disease`
+* `disease` (Priya)
 * `virus` (vertebrate)
 * `drugs` (Rajan)
 * `funders` (PMR)
