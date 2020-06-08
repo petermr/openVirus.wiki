@@ -43,7 +43,7 @@ Main use is in-jar resources. The distributed syntax works in `ami search` but i
 * `country`
 * `disease`
 * `virus` (vertebrate)
-* `drugs`
+* `drugs` (Rajan)
 * `funders` (PMR)
 
 
