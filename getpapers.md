@@ -378,3 +378,30 @@ gives the result as follows.
 
 Expected 100 `.xml` files were downloaded.
 But only 84 `.pdf` files were downloaded.
+
+
+
+***
+
+## Tester 4: 
+Ambreen Hamadani 
+
+**Operating System:** Windows 10
+
+## INSTALLATION PROCESS
+### Installation of Node.Js
+Preinstalled on the System
+
+### Installation of `getpapers`
+
+**Source of Instruction:** [ContentMine / getpapers](https://github.com/ContentMine/getpapers)
+
+**Steps in the Installation:**
+1. Open **Comand Prompt**
+2. Run the command `https://github.com/ContentMine/getpapers`
+
+**Installation:** Successful
+
+
+
+
