@@ -70,10 +70,10 @@ are you blocked on anything?
 - Standup by P+K+Pruthiv and introduction by Ambreen
 - We are going to have Hello Mask program for `getpapers` and `ami` of 100 papers 
 - Work assigned to each intern
-   Kareena- Meeting record and documentation
-   Ambreen- beta testing
-   Rajan- Technical support for organising biweekly meetings
-   Priya- ????
+   * Kareena- Meeting record and documentation
+   * Ambreen- beta testing
+   * Rajan- Technical support for organising biweekly meetings
+   * Priya- ????
 - All interns should documents their 100 papers on viral epidemics on wiki in a paragraph
 - Current goal is to install and run `ami` 
 Followed by allocation of different project dictionaries to all. One per member.
@@ -83,11 +83,11 @@ Followed by allocation of different project dictionaries to all. One per member.
 Install `ami` using `git` 
 - Clone the new `ami` repository 
 - Dictionaries assigned: Create a Wiki of your dictionary.
-`countries` (Ambreen)
-`diseases` (Priya)
-`viruses` (Kareena)
-`drugs` (Rajan)
-`funders` (PMR) 
+* `countries` (Ambreen)
+* `diseases` (Priya)
+* `viruses` (Kareena)
+* `drugs` (Rajan)
+* `funders` (PMR) 
 
 
 
