@@ -33,4 +33,17 @@ https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
 This is a year old. It should be roughly accurate. 
 **PLEASE copy to `openVirus` and update if necessary**
 
+## Apha Tester: 
+Name: Ambreen Hamadani
+
+## Installation
+1. Downloaded  and installed JDK from Oracle(https://www.oracle.com/java/technologies/javase-jdk14-downloads.html) 
+2. Downloaded and installed `maven` (https://maven.apache.org/install.html)
+3. Cloned the ami3 from Github and added it to path as suggested above.
+4. Tested its installation by running `ami --help`
+5. Installation successful (0 errors, 0 warnings)
+
+
+
+
 
