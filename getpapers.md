@@ -409,7 +409,7 @@ Preinstalled on the System
 ![Successful installation](https://user-images.githubusercontent.com/60133925/84160501-dfcab000-aa8b-11ea-80a5-382c1a19e892.jpg)
 
 
-### Usage of `getpapers`
+### Usage of `getpapers`: Test 1
 The tool was used to retrieve 100 papers on the topic, 'masks' with the output directory specified as 'test2' 
 **Command used:** 
 `getpapers --query 'masks ' --limit 100 --outdir test1`
@@ -420,10 +420,27 @@ The tool was used to retrieve 100 papers on the topic, 'masks' with the output d
 3. 1 text file (eupmc_fulltext_html_urls) containing the URLs of all downloaded documents 
 4. 1 JSON file (eupmc_results) created
 **Command line output **
-1. No error messages
+1. **0 error messages**
 2. No warnings
 
 ![Query results for getting papers on masks (limit 100)](https://user-images.githubusercontent.com/60133925/84164106-c9265800-aa8f-11ea-8ef2-53ecff9ae467.jpg)
+
+### Usage of `getpapers`: Test 2
+The tool was used to retrieve 100 papers on the topic, 'masks' with the output directory specified as 'test2' 
+**Command used:** 
+`getpapers --query 'viral epidemics' --limit 200 --outdir test3`
+
+**Results**
+1. A new directory (test3) created within the home directory
+2. 200 folders (PMC###) created within 'test1' each containing a JSON file (eupmc_result)
+3. 1 text file (eupmc_fulltext_html_urls) containing the URLs of all downloaded documents 
+4. 1 JSON file (eupmc_results) created
+**Command line output **
+1. **0 error messages**
+2. 2 warnings (`warn: This version of getpapers wasn't built with this version of the EuPMC api in mind; warn: getpapers EuPMCVersion: 5.3.2 vs. 6.3 reported by api)`
+
+![Query results for getting papers on viral epidemics (limit 200)](https://user-images.githubusercontent.com/60133925/84166945-34255e00-aa93-11ea-88cb-3c41ac05c280.jpg)
+
 
 
  
