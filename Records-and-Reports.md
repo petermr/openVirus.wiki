@@ -46,7 +46,7 @@ PMR+G+P+K+Pruthiv
 8th June 2020 Monday
 
 #### Participants
-P+K+PMR+PR
+P+K+PMR+PR+G+Ambreen
 
 
 #### Agenda
@@ -63,3 +63,31 @@ are you blocked on anything?
 - documenting
 - potential miniprojects
 6. Testing `medrxiv` on `getpapers` and comparing with `ami download`
+
+#### Key Points
+- General instructions given to all about Gitanjali maam being the Personal and Academic Manager for the interns. And PMR being the Project Manager of openVirus.
+- Welcome new intern Ambreen 
+- Standup by P+K+Pruthiv and introduction by Ambreen
+-We are going to have Hello Mask program for `getpapers` and `ami` of 100 papers 
+- Work assigned to each intern
+   Kareena- Meeting record and documentation
+   Ambreen- beta testing
+   Rajan- Technical support for organising biweekly meetings
+   Priya- ????
+- All interns should documents their 100 papers on viral epidemics on wiki in a paragraph
+-Current goal is to install and run `ami` 
+Followed by allocation of different project dictionaries to all. One per member.
+-Aim to start "miniprojects" - where different viral epidemics will be given to all of us for documentation , process called "SCOPING"
+-Retrieve papers from `medrxiv` using `getpapers` by creating a query on PMC so that only `medrxiv` papers are downloaded.
+-Everyone must run `git` . Required for running `ami` 
+Install `ami` using `git` 
+- Clone the new `ami` repository 
+- Dictionaries assigned: Create a Wiki of your dictionary.
+`countries` (Ambreen)
+`diseases` (Priya)
+`viruses` (Kareena)
+`drugs` (Rajan)
+`funders` (PMR) 
+
+
+
