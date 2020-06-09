@@ -410,7 +410,7 @@ Preinstalled on the System
 
 
 ### Usage of `getpapers`: Test 1
-The tool was used to retrieve 100 papers on the topic, 'masks' with the output directory specified as 'test2' 
+The tool was used to retrieve 100 papers on the topic, 'masks' with the output directory specified as 'test1' 
 **Command used:** 
 `getpapers --query 'masks ' --limit 100 --outdir test1`
 
@@ -426,13 +426,13 @@ The tool was used to retrieve 100 papers on the topic, 'masks' with the output d
 ![Query results for getting papers on masks (limit 100)](https://user-images.githubusercontent.com/60133925/84164106-c9265800-aa8f-11ea-8ef2-53ecff9ae467.jpg)
 
 ### Usage of `getpapers`: Test 2
-The tool was used to retrieve 100 papers on the topic, 'masks' with the output directory specified as 'test2' 
+The tool was used to retrieve 200 papers on the topic, 'viral epidemics' with the output directory specified as 'test3' 
 **Command used:** 
 `getpapers --query 'viral epidemics' --limit 200 --outdir test3`
 
 **Results**
 1. A new directory (test3) created within the home directory
-2. 200 folders (PMC###) created within 'test1' each containing a JSON file (eupmc_result)
+2. 200 folders (PMC###) created within 'test3' each containing a JSON file (eupmc_result)
 3. 1 text file (eupmc_fulltext_html_urls) containing the URLs of all downloaded documents 
 4. 1 JSON file (eupmc_results) created
 **Command line output **
