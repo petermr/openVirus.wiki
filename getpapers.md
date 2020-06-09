@@ -384,7 +384,7 @@ But only 84 `.pdf` files were downloaded.
 ***
 
 ## Tester 4: 
-Ambreen Hamadani 
+**Name:** Ambreen Hamadani 
 
 **Operating System:** Windows 10
 
@@ -401,6 +401,34 @@ Preinstalled on the System
 2. Run the command `https://github.com/ContentMine/getpapers`
 
 **Installation:** Successful
+
+**Test of the Installation:** 
+1. Type `getpapers` in Command Prompt
+2. Usage and options displayed 
+
+![Successful installation](https://user-images.githubusercontent.com/60133925/84160501-dfcab000-aa8b-11ea-80a5-382c1a19e892.jpg)
+
+
+### Usage of `getpapers`
+The tool was used to retrieve 100 papers on the topic, 'masks' with the output directory specified as 'test2' 
+**Command used:** 
+`getpapers --query 'masks ' --limit 100 --outdir test1`
+
+**Results**
+1. A new directory (test1) created within the home directory
+2. 100 folders (PMC###) created within 'test1' each containing a JSON file (eupmc_result)
+3. 1 text file (eupmc_fulltext_html_urls) containing the URLs of all downloaded documents 
+4. 1 JSON file (eupmc_results) created
+**Command line output **
+1. No error messages
+2. No warnings
+
+![Query results for getting papers on masks (limit 100)](https://user-images.githubusercontent.com/60133925/84164106-c9265800-aa8f-11ea-8ef2-53ecff9ae467.jpg)
+
+
+ 
+
+
 
 
 
