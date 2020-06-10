@@ -33,4 +33,32 @@ docker run -it -v $PWD:/host anjackson/ami3 ami -p /host/testproject makeproject
 
 The first command just makes a directory.  The second adds the `.json` file needed for it to be a proper `ami3` project.
 
-...MORE TBA...
+## Downloading PDFs from Medrxiv
+
+```
+docker pull anjackson/scrapy-cm
+```
+
+```
+docker run -ti -v $PWD/testproject:/CProject -e HTTPS_PROXY=${HTTPS_PROXY} anjackson/scrapy-cm scrapy crawl medrxiv -a "query=monte-carlo AND Tom"
+```
+
+```
+docker run -ti -v $PWD/testproject:/CProject -e HTTPS_PROXY=${HTTPS_PROXY} anjackson/scrapy-cm scrapy crawl ethosapi -a "query=\"climate change\" AND refugees"
+```
+
+## Convert PDFs to HTML
+
+```
+docker run -ti -v $PWD:/host anjackson/ami3 ami -p /host/testproject pdfbox --pdf2html
+```
+
+This can be rather slow.
+
+## Search the set of documents using dictionaries
+
+```
+docker run -ti -v $PWD:/host anjackson/ami3 ami -p /host/testproject search --dictionary country --dictionary funders
+```
+
+Output will be in `testproject`, 
