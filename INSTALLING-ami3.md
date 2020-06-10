@@ -43,7 +43,12 @@ Name: Ambreen Hamadani
 4. Tested its installation by running `ami --help`
 5. Installation successful (0 errors, 0 warnings)
 
+## Usage
+Reference Tutorial](https://github.com/petermr/openVirus/blob/master/examples/n95/OVERVIEW.md)
 
-
-
-
+1. An attempt was made to run ami3 on 100 viral epidemic papers using country disease funders dictionaries.
+2. getpapers was used to create directory and the respository of papers: `getpapers -q "viral epidemics" -o ami_test_1 -f v_epid/log.txt -x -p -k 100`
+3. The directory, ami_test_1 was used as CProject directory for ami3: `ami -p ami_test_1 search --dictionary country disease funders`
+4. 17 new files got created within ami_test_1 ( 12 XML, 1 folder, 4 HTML) 
+5. 0 Errors, multiple warnings like: `Warning at procedure xsl:unnamed on line 0
+  XTDE0540  Ambiguous rule match for /article/front[1]/journal-meta[1]`
