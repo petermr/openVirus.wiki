@@ -24,41 +24,69 @@ However, to do anything useful, we need to use a [Docker volume](https://docs.do
 docker run -it -v $PWD:/host anjackson/ami3 ami --help
 ```
 
-The `-v $PWD:/host` bit takes your current working directory and makes it available inside the container as `/host`.  For example, to run the `makeproject` command to set up a new empty `ami3` project called `testproject`, you can use:
+The `-v $PWD:/host` bit takes your current working directory and makes it available inside the container as `/host`.  
+
+## Setting up an AMI CProject:
+
+For example, to run the `makeproject` command to set up a new empty `ami3` project called `testproject`, you can use:
 
 ```
 mkdir testproject
 docker run -it -v $PWD:/host anjackson/ami3 ami -p /host/testproject makeproject --rawfiletypes pdf
 ```
+The first command just makes a directory.  The second sets up the project itself, and if there where PDFs in that folder, it would arrange them into the [CProject](https://github.com/ContentMine/workshop-resources/blob/master/software-tutorials/cproject/README.md#what-is-a-cproject) layout.
 
-The first command just makes a directory.  The second adds the `.json` file needed for it to be a proper `ami3` project.
+## Downloading PDFs to analyse
 
-## Downloading PDFs from Medrxiv
+### Using Scrapy
+
+At [anjackson/scrapy-cm](https://github.com/anjackson/scrapy-cm/) there is a Python [Scrapy](https://scrapy.org/) crawler that can download PDFs based on queries to Medrxiv and the EThOS API.
+
+First, make sure you have the up-to-date container:
 
 ```
 docker pull anjackson/scrapy-cm
 ```
 
-```
-docker run -ti -v $PWD/testproject:/CProject -e HTTPS_PROXY=${HTTPS_PROXY} anjackson/scrapy-cm scrapy crawl medrxiv -a "query=monte-carlo AND Tom"
-```
+Then you can run a query like this (querying Medrxiv for a query 'monte-carlo AND Tom', which has been chosen here simply because it means the result set is fairly small and manageable):
 
 ```
-docker run -ti -v $PWD/testproject:/CProject -e HTTPS_PROXY=${HTTPS_PROXY} anjackson/scrapy-cm scrapy crawl ethosapi -a "query=\"climate change\" AND refugees"
+docker run -ti -v $PWD/testproject:/CProject anjackson/scrapy-cm scrapy crawl medrxiv -a "query=monte-carlo AND Tom"
 ```
 
-## Convert PDFs to HTML
+(Note that if you are behind a web proxy, you might have to do something like this:
+```
+docker run -ti -v $PWD/testproject:/CProject -e HTTPS_PROXY=${HTTPS_PROXY} -e HTTP_PROXY=${HTTP_PROXY} anjackson/scrapy-cm scrapy crawl medrxiv -a "query=monte-carlo AND Tom"
+```
+)
+
+Or you can use the EThOS API, like this:
+
+```
+docker run -ti -v $PWD/testproject:/CProject anjackson/scrapy-cm scrapy crawl ethosapi -a "query=\"climate change\" AND refugees"
+```
+
+This might take a while to run, but should log progress and output a list it items and the PDFs into the `testproject` folder, in the CProject layout.
+
+## Ferret
+
+TODO Add Ferret example?
+
+## Convert PDFs to text
+
+The tools need access to the text, so we can use this command to generate a text version of each item:
 
 ```
 docker run -ti -v $PWD:/host anjackson/ami3 ami -p /host/testproject pdfbox --pdf2html
 ```
 
-This can be rather slow.
+Note that this can be rather slow.
 
 ## Search the set of documents using dictionaries
+
+Once there are text versions available, the `ami search` dictionary search can be run like this:
 
 ```
 docker run -ti -v $PWD:/host anjackson/ami3 ami -p /host/testproject search --dictionary country --dictionary funders
 ```
-
-Output will be in `testproject`, 
+Output will be in `testproject`, with summary information in HTML at the top-level, and with co-occurence data in the `__cooccurance` folder.
