@@ -90,4 +90,26 @@ Install `ami` using `git`
 * `funders` (PMR) 
 
 
+#### Meeting Record IV
+
+#### Date
+11th June 2020 Thursday
+
+#### Participants
+PMR+P+K+Pruthiv+Ambreen
+
+#### Agenda
+
+1. Allocation of regular responsibilities
+2. Standup (for those present last meeting)
+what did you do in the last 4 days that helped the team ?
+what are you going to do in the next 3 days that helped the team?
+are you blocked on anything?
+3. Record of last meeting
+4. Priorities:
+- everyone able to install  and run `getpapers`
+- installing and running `amisearch` with builtin dictionaries
+- running `amisearch` with local dictionaries
+- creating dictionaries with `amidict` from lists, wikipedia categories
+
 
