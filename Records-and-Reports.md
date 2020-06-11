@@ -113,8 +113,25 @@ are you blocked on anything?
 - creating dictionaries with `amidict` from lists, wikipedia categories
 
 
+
+#### Key Points
+- Welcome new intern- Vaishali 
+- Work assigned to Priya- Support for new interns
+- Discussion on running `getpapers` to retrive papers from `medrxiv` 
+- Running `maven` to build `ami` 
+- Issues faced by interns while running `ami` after building it succesfully , documentation error
+" How to run `ami` on output of `getpapers` ?" 
+Report your issues well so that you can receive accurate guidance.
 How to report problems;
 * what were you trying to do?
 * what did you do?
 * what happened? 
 * your assessment of the problem
+
+- Document your installation steps followed by usage and also issues, if any on the Wiki
+- CProject directory and its relation with `getpapers` FAQ taken up by Ambreen
+- Explanation of a dictionary given by PMR , "Ocimum sanctum" in reference to TIGR2ESS. Introducton to 'xml' markup language and other components such as 'elements', 'attributes' and Q number for wikidata
+- Next task
+1. Go to the TIGR2ESS tutorials and read about dictionaries. "What do dictionaries do?"
+2. Try and bring the tutorials across to viral epidemics in openVirus. Search briefly about your particular dictionary. Write your own idea about your dictionary. "What does your dictionary do?" "How do you use it?" 
+3. Install and run `ami` and search about your dictionary through it.
