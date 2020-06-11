@@ -113,3 +113,8 @@ are you blocked on anything?
 - creating dictionaries with `amidict` from lists, wikipedia categories
 
 
+How to report problems;
+* what were you trying to do?
+* what did you do?
+* what happened? 
+* your assessment of the problem
