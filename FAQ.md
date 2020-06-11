@@ -72,8 +72,10 @@ We also expect to download and extract ES and PT shortly when we start indexing 
 
 It's a major friction in the system. We take a liberal view - that science is facts (not copyrightable), and that copying has widespread fair use permissions, especially for non-commercial or educational purposes. However it's the law in most countries, and we don't knowingly break it. We're happy to find collaborators whose legal systems are permissive.  In the UK it's legal to textmine documents you have legal access to , for non-commercial research purposes (which is what we are).
 
-##How to import `getpapers` output to run `ami` searches
+## How to import `getpapers` output to run `ami` searches
 
 The directory that is created when running `getpapers` to download papers can be used as the **CProject Directory** for `ami`
-eg `getpapers -q "masks" -o masks -f n95/log.txt -x -p`
-Here output directory **masks** will be used for ami: `ami -p masks/ search --dictionary country disease funders`
+> For example: 
+> `getpapers -q "masks" -o masks -f n95/log.txt -x -p`
+> Here output directory **masks** will be used for ami
+> `ami -p masks/ search --dictionary country disease funders`> 
