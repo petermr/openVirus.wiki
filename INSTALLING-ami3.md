@@ -33,7 +33,7 @@ https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
 This is a year old. It should be roughly accurate. 
 **PLEASE copy to `openVirus` and update if necessary**
 
-## Apha Tester: 
+## Alpha Tester: 
 Name: Ambreen Hamadani
 
 ## Installation
@@ -52,6 +52,67 @@ Reference Tutorial](https://github.com/petermr/openVirus/blob/master/examples/n9
 4. 17 new files got created within ami_test_1 ( 12 XML, 1 folder, 4 HTML) 
 5. 0 Errors, multiple warnings like: `Warning at procedure xsl:unnamed on line 0
   XTDE0540  Ambiguous rule match for /article/front[1]/journal-meta[1]`
+
+
+#### Tester 2 
+Name: Kareena Singh
+
+Steps of installation
+1. Install Java 
+- You can download and install java using https://java.com/en/download/
+- Make sure you have the latest version, in my case version 1.8 
+- Test the installation by giving the command `java -version` in your command prompt and you will get `java version "1.8.0_251"` 
+
+2. Install latest JDK
+- Download and install the latest jdk for your OS from https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html
+- Set path of contentmine directory and jdk using the following link 
+https://github.com/petermr/tigr2ess/blob/master/installation/windows/set_path/set_path.md
+
+3. Install git
+- Download and install latest git using https://git-scm.com/downloads
+- Launch git bash 
+- Test the installation by giving the command `git -version` in your command prompt and you will get `git version 2.27.0.windows.1` 
+
+4. Install maven
+- Download and install maven using https://maven.apache.org/install.html
+- Extract all files
+- Set path variable 
+- Test installation using `mvn -version` and you will get `apache maven version 3.6.3` 
+
+5. Open your command prompt and enter the following commands
+
+```
+git clone https://github.com/petermr/ami3.git
+cd ami3
+mvn install -Dmaven.test.skip=true 
+```
+This will let you install and build `ami`
+
+- Test your installation using `ami-pdf`
+
+#### Issues faced during installation 
+1. Error: `'ami' is not recognized as an internal or external command,
+operable program or batch file.`
+- Make sure you have set path variables for jdk, maven and contentmine using the above links.
+
+#### Usage of `ami` 
+1. `getpapers` was used to create directory/folder and the repository of papers
+ `getpapers -q "viral epidemics" -o ami_test_2 -f v_epid/log.txt -x -p -k 100`
+- This will create a CProject directory named as "ami_test_2" 
+2. Now to search about your dictionary you can enter  `ami-pdf -p ami_test_2 search --dictionary viruses`
+3. Output- 82 files created under the directory "ami_test_2" containing pdf, xml and images about my dictionary search
+All downloads succeeded.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
