@@ -54,10 +54,11 @@ Reference Tutorial](https://github.com/petermr/openVirus/blob/master/examples/n9
   XTDE0540  Ambiguous rule match for /article/front[1]/journal-meta[1]`
 
 
-#### Tester 2 
+## Tester 2 
 Name: Kareena Singh
 
-Steps of installation
+### Steps of installation
+
 1. Install Java 
 - You can download and install java using https://java.com/en/download/
 - Make sure you have the latest version, in my case version 1.8 
@@ -95,7 +96,7 @@ This will let you install and build `ami`
 operable program or batch file.`
 - Make sure you have set path variables for jdk, maven and contentmine using the above links.
 
-#### Usage of `ami` 
+### Usage of `ami` 
 1. `getpapers` was used to create directory/folder and the repository of papers
  `getpapers -q "viral epidemics" -o ami_test_2 -f v_epid/log.txt -x -p -k 100`
 - This will create a CProject directory named as "ami_test_2" 
