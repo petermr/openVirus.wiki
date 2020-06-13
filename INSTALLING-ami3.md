@@ -105,15 +105,108 @@ operable program or batch file.`
 All downloads succeeded.
 
 
+## Tester 3
+NAME             : LAKSHMI DEVI PRIYA
 
+OPERATING SYSTEM : Windows 10 PRO
 
+## INSTALLATION OF AMI
 
+* JAVA 
+> Download and install from https://java.com/en/download/
+> Check its installtion using ``java -version`` in command prompt. In my case ``version 1.8``
 
+* JDK
+> Download and install the latest version of JDK for your OS from https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html . In my case version 14.0.1.
+> Set the path in the system variable for JDK, appropriate to the directory that is stored in your system.
+In my case ```c:\Program Files\Java\jdk-14.0.1\bin```
 
+* Maven
+>Download and install from https://maven.apache.org/install.html
+> Set the path variable for maven appropriate to the directory that is stored in your system.
+In my case ```c:\Program Files\apache-maven-3.6.3\bin```
+> Check its installation using ``mvn -v`` in the command prompt.
 
+* git
+> Download and install git from https://git-scm.com/downloads and launch dit bash.
+> Check its installation using ``git -version`` in the command prompt.
+In my case ```git 2.27.0 Windows.1```
 
+* Now open your command prompt and give the commands step by step
+```
+git clone https://github.com/petermr/ami3.git
+cd ami3
+mvn install -Dmaven.test.skip=true
+```
+After the final command, I got
 
+```
+[...]
+[INFO] Installing C:\Users\Desktop\ami3\pom.xml to C:\Users\.m2\repository\org\contentmine\ami3\0.1-SNAPSHOT\ami3-0.1-SNAPSHOT.pom
+[INFO] Installing C:\Users\Desktop\ami3\target\ami3-0.1-SNAPSHOT-jar-with-dependencies.jar to C:\Users\.m2\repository\org\contentmine\ami3\0.1-SNAPSHOT\ami3-0.1-SNAPSHOT-jar-with-dependencies.jar
+[INFO] -------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] -------------------------------------------------------------
+[INFO] Total time: 03:21 min
+[INFO] Finished at: 2020-06-13T36+05:30
+[INFO] -------------------------------------------------------------
+```
 
+The `ami` system is installed. Check its installation using the command in new command prmpt ``ami --help`` and if `ami` is installed the commands to be used for `ami` are listed.
 
+### ERROR (issues faced)
+While using ```git clone https://github.com/petermr/ami3.git```
 
+```
+Cloning into ami3...
+remote : Enumerate objects: 1936, done
+remote : Counting objects: 100% (1936/1936), done.
+remote : Compressing objects: 100% (1155/1155), done.
+error: RPC failed; curl 18 transfer closed with outstanding read data
+fatal: the remote end hung up unexpectedly
+fatal: early EOF
+fatal: index-pack failed
+```
 
+This is due to **low network connectivity** on large repo cloning. So use step by step the following commands:
+
+```
+git clone https://github.com/petermr/ami3 --depth 1
+cd ami3
+git fetch --unshallow
+```
+
+## USING AMI
+
+> getpapers is used to create the CProject directory, Ctree folders and download the files with respect to the query. I used the query "face mask"
+```
+getpapers -q "face mask" -o ami_test_3 -f fm/log.txt -k 100 -x -p
+```
+CProject- ami_test_3 ; Ctree- the folders created inside CProject naming such as PMC7254130, PMC7255150,etc.
+
+Found 18785 Open Access Results. Limited to 100 folders.
+All the Ctree folders contained .xml files. `100 XML Files` downloaded. Elapsed time- `35.4s`. 
+But not all Ctree folders contain .pdf files. Only `78 PDF Files` downloaded. Elapsed time- `535.3s`
+
+> ami manages and searches the documents using the builtin dictionaries
+```
+ ami -p ami_test_3 search --dictionary diseases funders
+```
+
+`9 XML Files` were created. `dataTables` on commenest, count, entries and full were created. A file cooccurence was created.
+
+### ERROR (issues faced)
+While giving, ``ami -p ami_test_3 search --dictionary disease funders`` command
+
+```
+Generic Values (AMISearchTool)
+==============================
+not found: cProject must be existing directory or have directory parent: ve (C:\WINDOWS\system32\ve
+***********************
+WARNING: CProject directory does nor exist
+***********************
+-v to see generic values
+[...]
+```
+
+This is due to the difference of the directory in the ami3 repo and the folder created. Give the correct directory with respect to your path variable and the repo.
