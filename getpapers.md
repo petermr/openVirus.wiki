@@ -441,6 +441,51 @@ The tool was used to retrieve 200 papers on the topic, 'viral epidemics' with th
 
 ![Query results for getting papers on viral epidemics (limit 200)](https://user-images.githubusercontent.com/60133925/84166945-34255e00-aa93-11ea-88cb-3c41ac05c280.jpg)
 
+# Tester 5:
+## Name: _Vaishali Arora_
+
+## Operating System: Windows 10
+
+ ## INSTALLATION STEPS
+1. Installation of `Node.Js`
+Reference :https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
+
+2. Installation of `getpapers`
+Reference :https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
+
+### Test of installation:
+ **Successful**
+I.Type `getpapers` in Command Prompt
+
+
+ ## Usage of` getpapers`
+1.** Downloaded 100 papers on the topic, 'COVID-19' (PDF Files)** 
+## **Commands Used:**
+`getpapers -q "COVID-19" -p -k 100 -o covid_19`
+Successfully downloaded 100 papers with 1(.json file) and 1(.txt file)
+## **Command Line Output:**
+1.  0 error messages
+2.  2 Warnings
+
+
+ **Downloaded 100 (.xml) files on 'COVID deaths' with the directory `cdeaths` **
+## **Commands Used:**
+` getpapers -q "COVID deaths" -o cdeaths -x -k 100` with 1 (.json file) and 1 (.txt file)
+## **Command Line Output**
+1.  0 error messages
+2. 2 Warnings
+
+Reference:https://github.com/petermr/tigr2ess/blob/master/getpapers/TUTORIAL.md
+
+
+
+
+
+
+
+
+
+
 
 
  
