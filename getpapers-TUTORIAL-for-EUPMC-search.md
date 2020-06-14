@@ -205,3 +205,7 @@ info: Individual EUPMC result metadata records written
 info: Extracting fulltext HTML URL list (may not be available for all articles)
 info: Fulltext HTML URL list written to eupmc_fulltext_html_urls.txt
 ```
+
+**Crosscheck**
+
+Crosschecking may be done using [Europe PMC](https://europepmc.org/)
