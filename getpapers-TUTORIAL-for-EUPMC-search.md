@@ -178,3 +178,30 @@ PUB_YEAR : will give the open access results that were published on the years re
 the results will be like below:
 
 https://drive.google.com/file/d/1Nc3UtBkIUTmG6VB2N4UaALpHQnC7ya3F/view?usp=sharing
+
+
+***
+### Query for Retrieving Papers from Specific Journals 
+**Beta Tester:** Ambreen Hamadani
+
+Specific journals can be searched using  the `getpapers --query`
+
+Eg: `--query "viral epidemics Journal:medrxiv" --limit 100 --outdir jun_14_new_3`
+
+The output will produce papers specific to _medRxiv_
+
+**Commandline output:**
+```
+C:\Users\xxx>getpapers --query "viral epidemics Journal:medrxiv" --limit 100 --outdir jun_14_new_3
+info: Searching using eupmc API
+info: Found 10 open access results
+warn: This version of getpapers wasn't built with this version of the EuPMC api in mind
+warn: getpapers EuPMCVersion: 5.3.2 vs. 6.3 reported by api
+Retrieving results [==============================] 100% (eta 0.0s)
+info: Done collecting results
+info: Saving result metadata
+info: Full EUPMC result metadata written to eupmc_results.json
+info: Individual EUPMC result metadata records written
+info: Extracting fulltext HTML URL list (may not be available for all articles)
+info: Fulltext HTML URL list written to eupmc_fulltext_html_urls.txt
+```
