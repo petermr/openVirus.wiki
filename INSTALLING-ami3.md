@@ -259,6 +259,7 @@ Check in Command Prompt: `ami --help`
    Open command prompt, write `ami-pdf -p ami_test_3 search --dictionary COVID hospitals`
 
    **OUTPUT**: A folder with 8 items.
+
    **RESULT**: https://drive.google.com/file/d/1tm5QVpNhUEXVJh3CWHLr9XZ1sYwgHIL0/view?usp=sharing
  
 Reference: https://github.com/petermr/openVirus/blob/master/examples/n95/OVERVIEW.md
