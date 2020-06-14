@@ -193,7 +193,7 @@ But not all Ctree folders contain .pdf files. Only `78 PDF Files` downloaded. El
  ami -p ami_test_3 search --dictionary diseases funders
 ```
 
-`9 XML Files` were created. `dataTables` on commenest, count, entries and full were created. A file cooccurence was created.
+`9 XML Files` were created. `dataTables` on commenest, count, entries and full were created. A file cooccurence was created. Many WARNINGS popped up.
 
 ### ERROR (issues faced)
 While giving, ``ami -p ami_test_3 search --dictionary disease funders`` command
