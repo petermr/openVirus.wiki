@@ -475,6 +475,8 @@ Successfully downloaded 100 papers with 1(.json file) and 1(.txt file)
 1.  0 error messages
 2. 2 Warnings
 
+RESULTS: https://drive.google.com/file/d/1JMNgzJTajFqNg1XWWgpX3HLIh4ruZkrm/view?usp=sharing
+
 Reference:https://github.com/petermr/tigr2ess/blob/master/getpapers/TUTORIAL.md
 
 
