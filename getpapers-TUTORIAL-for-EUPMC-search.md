@@ -209,3 +209,17 @@ info: Fulltext HTML URL list written to eupmc_fulltext_html_urls.txt
 **Crosscheck**
 
 Crosschecking may be done using [Europe PMC](https://europepmc.org/)
+
+
+# Tester 3: Vaishali Arora
+## To make Journal-specific searches using `getpapers`:
+  1. Open the Command Prompt.
+  2. Give the command as:` getpapers -q "n95 face masks Journal:medrxiv" -p 50 -o n95 `
+
+ ### Result: Successful download of PDF files with 0 errors, 2 warnings
+
+
+
+
+
+ 
