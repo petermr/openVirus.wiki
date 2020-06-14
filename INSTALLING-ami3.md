@@ -210,3 +210,65 @@ WARNING: CProject directory does nor exist
 ```
 
 This is due to the difference of the directory in the ami3 repo and the folder created. Give the correct directory with respect to your path variable and the repo.
+
+
+
+# Tester 4: Vaishali Arora
+## Operating System: Windows 10
+Pre-installations required: `Jdk`,` Maven`, `Git`
+
+## 1. Installation of `Jdk`:
+Reference: https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html
+Check for installation in Command Prompt: `java -version`
+
+## 2. Installation of `Maven`:
+Reference: https://maven.apache.org/install.html
+Check for installation in Command Prompt: `mvn -version`
+
+## 3. Installation of `Git`:
+Launch GitBash
+Reference: https://git-scm.com/downloads
+Check in Command Prompt: `git -version`
+
+## 4. Open your Command Prompt and type:
+        `gitclone https://github.com/petermr/ami3.git`
+        `cd ami 3 `
+        `mvn install -Dmaven.test.skip=true`
+
+After these commands, had to wait for long while `ami` gets installed.
+Created **Path** Variable as : C:\Users\mycomputer\ami3\target\appassembler\bin_
+***
+ in my system.
+Reference: https://github.com/petermr/tigr2ess/blob/master/installation/windows/set_path/set_path.md
+
+Results: Installation successful
+Check in Command Prompt: `ami --help`
+
+## Usage:
+1.  Used `getpapers`to download the papers and `ami` to search them.
+
+ A directory created when running `getpapers` output to run `ami `searches.
+eg.` getpapers -q "COVID deaths" -o ami_test_3 -f cdeaths/log.txt -k 100 -x -p`
+
+ Here, the CProject directory is namedas "ami_test_3" and will be used for `ami` search.
+
+2. `Ami `searches the documents using bulletin dictionaries.
+ Open command prompt, write `ami-pdf -p ami_test_3 search --dictionary COVID hospitals`
+ OUTPUT: A folder with 8 items.
+ 
+Reference: https://github.com/petermr/openVirus/blob/master/examples/n95/OVERVIEW.md
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
