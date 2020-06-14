@@ -247,14 +247,16 @@ Check in Command Prompt: `ami --help`
 ## Usage:
 1.  Used `getpapers`to download the papers and `ami` to search them.
 
- A directory created when running `getpapers` output to run `ami `searches.
-eg.` getpapers -q "COVID deaths" -o ami_test_3 -f cdeaths/log.txt -k 100 -x -p`
+    A directory created when running `getpapers` output to run `ami `searches.
+    eg.` getpapers -q "COVID deaths" -o ami_test_3 -f cdeaths/log.txt -k 100 -x -p`
 
- Here, the CProject directory is namedas "ami_test_3" and will be used for `ami` search.
+   Here, the CProject directory is namedas "ami_test_3" and will be used for `ami` search.
+   **RESULT**:https://drive.google.com/file/d/1HRxlVilMS1LMyNTAmXX_6F1D-O-5fmjr/view?usp=sharing
 
 2. `Ami `searches the documents using bulletin dictionaries.
- Open command prompt, write `ami-pdf -p ami_test_3 search --dictionary COVID hospitals`
- OUTPUT: A folder with 8 items.
+   Open command prompt, write `ami-pdf -p ami_test_3 search --dictionary COVID hospitals`
+   **OUTPUT**: A folder with 8 items.
+   **RESULT**: https://drive.google.com/file/d/1tm5QVpNhUEXVJh3CWHLr9XZ1sYwgHIL0/view?usp=sharing
  
 Reference: https://github.com/petermr/openVirus/blob/master/examples/n95/OVERVIEW.md
 
