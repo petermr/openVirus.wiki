@@ -218,8 +218,4 @@ Crosschecking may be done using [Europe PMC](https://europepmc.org/)
 
  ### Result: Successful download of PDF files with 0 errors, 2 warnings
 
-
-
-
-
- 
+Screen as: https://drive.google.com/file/d/1n8OC1TR1_RP7V3NkrY6UY5PUfvtsRxQl/view?usp=sharing
