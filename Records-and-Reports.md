@@ -176,3 +176,34 @@ The project consists of:
 * refining dictionaries
 * repeat
 
+#### Key Points
+1. Dictionary assigned to Vaishali- 'funders'
+2. Discussion on INYAS and interns who will be joining us.
+3. Review of the individual tasks, Interns to come up with their own dictionaries and projects.
+4. Dictionaries:
+- Creating your own dictionary and provide answers to "How many entries does your dictionary have?" "Where was it created from?" Each Intern should have AUTHORITY for their dictionary. For eg: country - ISO
+- However, one issue we all may face is SYNONYMS, each term in the dictionary has potential for synonyms such as UK/ England/ Democratic Republic of Great Britain. Wikidata may solve this issue.
+- All the dictionaries to be placed here https://github.com/petermr/openVirus/tree/master/dictionaries 
+Everyone to create your dictionary folder in it. ( One folder per dictionary lower case names) 
+- "Why are we creating dictionaries?" FAQ taken up by Vaishali. "How can we update the dictionaries"? FAQ by Ambreen. You can edit these in the FAQ page.
+5. Projects
+- Each intern to think and decide of a project which relates to viral epidemics for your use. (Personal interest) https://github.com/petermr/openVirus/tree/master/miniproject
+for example: face masks in viral epidemics, 
+drugs used in viral epidemics, 
+vaccines and viral epidemics, 
+organizations and funders in viral epidemics, 
+timeline of usage of dictionary terms in scholpub (cf Google trends). 
+- Create a new dictionary for your project
+- To create your project, you will need indexing, information retrieval and information extraction
+- Indexes to be used `solr` `lucene` `ami` 
+6. Next tasks:
+- Create your dictionary folders in the link given above. 
+- Download and mechanically upload your search query results. You can create, read, update, delete and tidy up your dictionaries.
+
+
+
+
+
+
+
+
