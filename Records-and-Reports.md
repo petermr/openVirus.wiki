@@ -135,3 +135,44 @@ How to report problems;
 1. Go to the TIGR2ESS tutorials and read about dictionaries. "What do dictionaries do?"
 2. Try and bring the tutorials across to viral epidemics in openVirus. Search briefly about your particular dictionary. Write your own idea about your dictionary. "What does your dictionary do?" "How do you use it?" 
 3. Install and run `ami` and search about your dictionary through it.
+
+#### Meeting Record V 
+
+#### Date 
+15th June 2020 Monday
+
+#### Participants
+PMR+P+K+Pruthiv+Ambreen+Vaishali
+
+#### Agenda 
+1. Allocation of regular responsibilities
+2. Standup (for those present last meeting)
+- what did you do in the last 4 days that helped the team ?
+- what are you going to do in the next 3 days that helped the team?
+- are you blocked on anything?
+3. Record of last meeting
+4. Update on bringing Vaishali into synchronization for the project 
+- Dictionary assigned - ????
+5. Priorities:Each intern will have particular responsibility for:
+* a dictionary
+* a exploration / project 
+
+DICTIONARY
+Most of you will have a nearly correct dictionary, but it will need cleaning and updating. The tasks include:
+* checking title of dictionary is the same as filename (else it will fail)
+* for each entry:
+- checking that Wikipedia links are present
+- checking Wikidata links
+- checking that term is a useful noun of phrase
+Much of this can be done automatically
+
+PROJECT
+This project is primarily to test the software. DO NOT ASSUME THE RESULTS ARE MORE GENERALLY USEFUL (i.e. don't tell the world you have made a medical breakthrough - we don't have enough data or knowledge.)
+The project consists of: 
+* creating a query, running it, and refining the query iteratively.
+* downloading up to 1000 articles (your CProject)
+* searching them with 3-6 dictionaries for co-occurrence
+* manually evaluating how useful co-occurrence is
+* refining dictionaries
+* repeat
+
