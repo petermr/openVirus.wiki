@@ -199,6 +199,7 @@ timeline of usage of dictionary terms in scholpub (cf Google trends).
 6. Next tasks:
 - Create your dictionary folders in the link given above. 
 - Download and mechanically upload your search query results. You can create, read, update, delete and tidy up your dictionaries.
+- Decide a particular project you would like to work on. 
 
 
 
