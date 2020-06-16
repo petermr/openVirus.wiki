@@ -79,3 +79,15 @@ The directory that is created when running `getpapers` to download papers can be
 > `getpapers -q "masks" -o masks -f n95/log.txt -x -p`
 > Here output directory **masks** will be used for ami
 > `ami -p masks/ search --dictionary country disease funders`> 
+
+## What's a `CProject` and how do I create one?
+
+A CProject is just a directory whose immediate child directories (`CTree`s) are individual documents. Many of the subdirectories have reserved names (e.g. `__cooccurrence` holds the co-occurrence results).
+
+If you use `getpapers` then the output is already in CProject-form so there is no action required. If you start with a bundle of PDFs, then put them in a single directory (e.g. `myproject`, `virusmasks`, etc. Do NOT include spaces or uppercase). Then run `ami -p virus makeproject --rawfiletypes pdf` . This will rename the PDFs as:
+```
+foo&Bar.pdf => foo_bar/fulltext.pdf
+```
+
+Most `ami` commands will have a -p or -t argument running on the project or the tree/s.
+ 
