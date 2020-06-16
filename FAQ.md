@@ -146,3 +146,62 @@ Commands:
   translate  translates dictionaries between formats
 
 ```
+
+### subcommands
+
+A common subcommand is `ami` `create`
+```
+midict create --help
+Usage: amidict create [-hV] [--query[=query]] [--informat=input format]
+                      [--linkcol=<linkCol>] [--termcol=<termCol>]
+                      [--termfile=<termfile>] [--testString=<testString>]
+                      [--wptype=<wptype>] [--wikilinks[=<wikiLinks>[,
+                      <wikiLinks>...]...]]... [--namecol=<nameCol>...]
+                      [--datacols=datacol[,datacol...]...]...
+                      [--hrefcols=hrefcol[,hrefcol...]...]...
+                      [--outformats=output format[,output format...]...]...
+                      [--template=<templateNames>...]... [--terms=<terms>[,
+                      <terms>...]...]...
+creates dictionaries from text, Wikimedia, etc..
+TBD
+      --datacols=datacol[,datacol...]...
+                            use these columns (by name) as additional data
+                              fields in dictionary. datacols='foo,bar' creates
+                              foo='fooval1' bar='barval1' if present. No
+                              controlled use or vocabulary and no hyperlinks.
+  -h, --help                Show this help message and exit.
+      --hrefcols=hrefcol[,hrefcol...]...
+                            external hyperlink column from table; might be
+                              Wikidata or remote site(s)
+      --informat=input format
+                            input format (csv, list, mediawikitemplate,
+                              wikicategory, wikipage, wikitable, wikitemplate)
+      --linkcol=<linkCol>   column to extract link to internal pages. main use
+                              Wikipedia. Defaults to the 'name' column
+      --namecol=<nameCol>...
+                            column(s) to extract name; use exact case (e.g.
+                              Common name)
+      --outformats=output format[,output format...]...
+                            output format (xml, html, json)
+      --query[=query]       generate query for cut and paste into EPMC or
+                              similar. value sets size of chunks (too large
+                              crashes EPMC). If missing, no query generated.
+      --template=<templateNames>...
+                            names of Wikipedia Templates, e.g.
+                              Viral_systemic_diseases (note underscores not
+                              spaces). Dictionaries will be created with
+                              lowercasenames and all punctuation removed).
+      --termcol=<termCol>   column(s) to extract term; use exact case (e.g.
+                              Term). Could be same as namecol
+      --termfile=<termfile> list of terms in file, line-separated
+      --terms=<terms>[,<terms>...]...
+                            list of terms (entries), comma-separated
+      --testString=<testString>
+                            String input for debugging; semantics depend on task
+  -V, --version             Print version information and exit.
+      --wikilinks[=<wikiLinks>[,<wikiLinks>...]...]
+                            try to add link to Wikidata and/or Wikipedia page
+                              of same name.
+      --wptype=<wptype>     type of input (HTML , mediawiki)
+```
+
