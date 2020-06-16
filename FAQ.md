@@ -91,3 +91,58 @@ foo&Bar.pdf => foo_bar/fulltext.pdf
 
 Most `ami` commands will have a -p or -t argument running on the project or the tree/s.
  
+## why doesn't `ami-dictionary work? should I use `amidict`?
+
+In 2020-05 we changed the style of `ami` dictionary commands. We probably forgot to announce this clearly.
+
+Sorry.
+
+The old command `ami-dictionary` has been moved to `amidict` . It has its own toplevel Options (e.g. there is no `--cproject` option).
+
+```
+amidict --help
+Usage: amidict [OPTIONS] COMMAND
+
+`amidict` is a command suite for managing dictionary:
+
+Parameters:
+===========
+      [@<filename>...]   One or more argument files containing options.
+Options:
+========
+  -d, --dictionary=<dictionaryList>...
+                         input or output dictionary name/s. for 'create' must be singular; when 'display' or
+                           'translate', any number. Names should be lowercase, unique. [a-z][a-z0-9._]. Dots can be
+                           used to structure dictionaries intodirectories. Dictionary names are relative to
+                           'directory'. If <directory> is absent then dictionary names are absolute.
+      --directory=<directory>
+                         top directory containing dictionary/s. Subdirectories will use structured names (NYI). Thus
+                           dictionary 'animals' is found in '<directory>/animals.xml', while 'plants.parts' is found in
+                           <directory>/plants/parts.xml. Required for relative dictionary names.
+  -h, --help             Show this help message and exit.
+  -V, --version          Print version information and exit.
+General Options:
+  -i, --input=FILE       Input filename (no defaults)
+  -n, --inputname=PATH   User's basename for inputfiles (e.g. foo/bar/<basename>.png) or directories. By default this
+                           is often computed by AMI. However some files will have variable names (e.g. output of
+                           AMIImage) or from foreign sources or applications
+  -L, --inputnamelist=PATH...
+                         List of inputnames; will iterate over them, essentially compressing multiple commands into
+                           one. Experimental.
+  -f, --forcemake        Force 'make' regardless of file existence and dates.
+  -N, --maxTrees=COUNT   Quit after given number of trees; null means infinite.
+Logging Options:
+  -v, --verbose          Specify multiple -v options to increase verbosity. For example, `-v -v -v` or `-vvv`. We map
+                           ERROR or WARN -> 0 (i.e. always print), INFO -> 1(-v), DEBUG->2 (-vv)
+      --log4j=(CLASS LEVEL)...
+                         Customize logging configuration. Format: <classname> <level>; sets logging level of class, e.
+                           g.
+                          org.contentmine.ami.lookups.WikipediaDictionary INFO
+Commands:
+=========
+  create     creates dictionaries from text, Wikimedia, etc..
+  display    Displays AMI dictionaries. (Under Development)
+  search     searches within dictionaries
+  translate  translates dictionaries between formats
+
+```
