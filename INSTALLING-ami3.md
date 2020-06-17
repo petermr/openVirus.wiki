@@ -59,22 +59,22 @@ Name: Kareena Singh
 
 ### Steps of installation
 
-1. Install Java 
+#### 1. Install Java 
 - You can download and install java using https://java.com/en/download/
 - Make sure you have the latest version, in my case version 1.8 
 - Test the installation by giving the command `java -version` in your command prompt and you will get `java version "1.8.0_251"` 
 
-2. Install latest JDK
+#### 2. Install latest JDK
 - Download and install the latest jdk for your OS from https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html
 - Set path of contentmine directory and jdk using the following link 
 https://github.com/petermr/tigr2ess/blob/master/installation/windows/set_path/set_path.md
 
-3. Install git
+#### 3. Install git
 - Download and install latest git using https://git-scm.com/downloads
 - Launch git bash 
 - Test the installation by giving the command `git -version` in your command prompt and you will get `git version 2.27.0.windows.1` 
 
-4. Install maven
+#### 4. Install maven
 - Download and install maven using https://maven.apache.org/install.html
 - Extract all files
 - Set path variable 
@@ -89,7 +89,27 @@ mvn install -Dmaven.test.skip=true
 ```
 This will let you install and build `ami`
 
-- Test your installation using `ami-pdf`
+- Test your installation using `ami --help` and you will get:
+````
+C:\Users\Kareena\Desktop\openVirus\cmder
+λ ami --help
+Usage: ami [OPTIONS] COMMAND
+
+`ami` is a command suite for managing (scholarly) documents: download, aggregate, transform, search, filter, index, annotate, re-use and republish.
+It caters for a wide range of inputs (including some awful ones), and creates de facto semantics and an ontology (based on Wikidata).
+`ami` is the basis for high-level science/tech applications including chemistry (molecules, spectra, reaction), Forest plots (metaanalyses of trials), phylogenetic
+trees (useful for virus mutations), geographic maps, and basic plots (x/y, scatter, etc.).
+
+Parameters:
+===========
+      [@<filename>...]       One or more argument files containing options.
+Options:
+========
+  -h, --help                 Show this help message and exit.
+  -V, --version              Print version information and exit.
+  -p, --cproject=DIR         The CProject (directory) to process. This can be (a) a child directory of cwd (current working directory (b) cwd itself (use -p .) or (c)
+                               an absolute filename. No defaults. The cProject name is the basename of the file.
+````  
 
 #### Issues faced during installation 
 1. Error: `'ami' is not recognized as an internal or external command,
@@ -100,7 +120,7 @@ operable program or batch file.`
 1. `getpapers` was used to create directory/folder and the repository of papers
  `getpapers -q "viral epidemics" -o ami_test_2 -f v_epid/log.txt -x -p -k 100`
 - This will create a CProject directory named as "ami_test_2" 
-2. Now to search about your dictionary you can enter  `ami-pdf -p ami_test_2 search --dictionary viruses`
+2. Now to search about your dictionary you can enter  `ami -p ami_test_2 search --dictionary viruses`
 3. Output- 82 files created under the directory "ami_test_2" containing pdf, xml and images about my dictionary search
 All downloads succeeded.
 
