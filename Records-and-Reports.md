@@ -226,8 +226,10 @@ PMR+P+K+Pruthiv+Ambreen+Vaishali
 - Machine Learning.
 
 #### Key Points 
-1. Discussion on KARYA students affiliated to DST Rajasthan who will be joining us from the next week. Each intern will be assigned for one student and both of you will be working on the project. 2 interns from there will be working for long term and rest will be for a short term.
+1. Discussion on KARYA students affiliated to DST Rajasthan who will be joining us from the next week. Each intern will be assigned for one student and both of you will be working on the project. 2 interns from there will be working for long term. 5 interns from Indian National Young Academy Scientists. We are taking 5 students, for 1 month and each intern will mentor one. The disciplines range over physics, chemistry, maths, bioscience. 
+
 2. Scientific strategy discussion over "Why we are doing these Projects?" To build an organised system using technological tools in order to create informative site related to Viral Epidemics. 
+
 3. Systematic review- It is an action that brings research papers together and look for common words and phrases to present a systematic review of our search. Done using `ami`
 
 #### 4. Formalizing the Project-
@@ -245,13 +247,22 @@ PMR+P+K+Pruthiv+Ambreen+Vaishali
 - RAJAN: Which drugs are regularly used for treating viral epidemics? Particularly what drugs are used to treat symptoms, and not the virus.
 - VAISHALI: What funders are the most active in funding research during viral epidemics? The papers contains a particular section about its funding. 
 - KAREENA: Which viruses are reported as being involved to cause viral epidemics? Not all viruses cause a pandemic or an epidemic. To find out which viruses can cause or have caused an epidemic.
+- All projects have an element of machine classification ("learning") and natural language processing (NLP). The main uses are:
+is this paper really/mainly about viral epidemics?, 
+does your concept (above) co-occur in the same sentence as the virus/disease - i.e. is it tightly coupled? For example is "India" related to "virus in India" or is it unrelated (e.g. the reagent came from an Indian supplier?)
+- The main packages will be: 
+`ami` for sectioning in CProjects and dictionary searching, 
+`KNIME`  for workflow and analytical tools, 
+`R` for workflow and analytical tools, 
+`Keras` for machine learning, 
+`Jupyter` for logging and reusable scripts
 
 #### 7. PROJECT PROPOSAL
 - Each intern should come up with half a page project proposal on what you plan to do on your project. It should be believable and compact mentioning your strategies and goals. Prepare your own queries, plans and mention the tools which you might require. Basically, how you plan to work in order to achieve your target. 
 - This project proposal will be presented to the fellow KARYA students so that they can choose what they would like to work on and with who.
 
 #### 8. What are tools which we are going to use in these projects?
-- Firstly we are going to create a COMMUNAL CORPUS related to viral epidemics called the `epidemic50` which will contain the information needed by everyone. And later we have to analyse it independently and come up with our own corpus. 
+- Firstly we are going to create a COMMUNAL PROJECT CORPUS related to viral epidemics called the `epidemic50`50 papers on viral epidemics that allow us to test our software and ideas. Everyone will use this to get trained on software, and all software should be able to use it. There will be false positives in it and also problem files.Later we have to analyse it independently and come up with our own corpus. 
 - `ami` based tools for retrieving documents and parts of documents
 - `ami` sectioning
 - beta testing
@@ -264,6 +275,7 @@ PMR+P+K+Pruthiv+Ambreen+Vaishali
 - `Keras`
 - Excel
 - SPARQL
+
 9. Create a Wiki page for each of these technologies for simplification on Github. (installation and usage)
 
 #### 10. Steps to do the project:
