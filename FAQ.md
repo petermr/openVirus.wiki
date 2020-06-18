@@ -205,3 +205,7 @@ TBD
       --wptype=<wptype>     type of input (HTML , mediawiki)
 ```
 
+
+## How can a dictionary be modified?
+
+A dictionary can be created, read, updated or deleted using the standard CRUD operations. There are many ways to perform these operations, one of the simplest is by using Excel spreadsheets
