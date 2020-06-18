@@ -87,7 +87,7 @@ Install `ami` using `git`
 * `diseases` (Priya)
 * `viruses` (Kareena)
 * `drugs` (Rajan)
-* `funders` (PMR) 
+* `funders` (Vaishali) 
 
 
 #### Meeting Record IV
@@ -225,6 +225,57 @@ PMR+P+K+Pruthiv+Ambreen+Vaishali
 - Technology . `amidict`, `SPARQL`
 - Machine Learning.
 
+#### Key Points 
+1. Discussion on KARYA students affiliated to DST Rajasthan who will be joining us from the next week. Each intern will be assigned for one student and both of you will be working on the project. 2 interns from there will be working for long term and rest will be for a short term.
+2. Scientific strategy discussion over "Why we are doing these Projects?" To build an organised system using technological tools in order to create informative site related to Viral Epidemics. 
+3. Systematic review- It is an action that brings research papers together and look for common words and phrases to present a systematic review of our search. Done using `ami`
+4. Formalizing the Project-
+- Each project should have a scientific target. It must involve technology development. 
+5. How will you work on the project?
+- Creating a spreadsheet would be the first thing to begin with.
+- Mostly, manual work is involved and we would be starting with limited number of papers i.e; 50. You have to be able to go through all the papers, look for what word or phrase (must not be a false positive) you are trying to find, and produce your search results. 
+- This can be made easier by SECTIONING your search as each paper contains an introduction, methods followed by conclusion. 
+- Decide the tools which you will need. (An exercise for machine learning)
+6. AIM- The aim is to come up with an appropriate project plan to achieve its target. Following are the targets for our interns:
+- AMBREEN: Determine the role of country in viral epidemics. 
+- PRIYA: Which diseases co-occur in viral epidemics? (Whether the viral spread causes other diseases as well. Example: Spanish flu 1919 caused number of bacterial infections too. )
+- RAJAN: Which drugs are regularly used for treating viral epidemics? Particularly what drugs are used to treat symptoms, and not the virus.
+- VAISHALI: What funders are the most active in funding research during viral epidemics? The papers contains a particular section about its funding. 
+- KAREENA: Which viruses are reported as being involved to cause viral epidemics? Not all viruses cause a pandemic or an epidemic. To find out which viruses can cause or have caused an epidemic.
+
+7. PROJECT PROPOSAL- Each intern should come up with half a page project proposal on what you plan to do on your project. It should be believable and compact mentioning your strategies and goals. Prepare your own queries, plans and mention the tools which you might require. Basically, how you plan to work in order to achieve your target. 
+- This project proposal will be presented to the fellow KARYA students so that they can choose what they would like to work on and with who.
+8. What are tools which we are going to use in these projects?
+- Firstly we are going to create a COMMUNAL CORPUS related to viral epidemics called the `epidemic50` which will contain the information needed by everyone. And later we have to analyse it independently and come up with our own corpus. 
+- `ami` based tools for retrieving documents and parts of documents
+- `ami` sectioning
+- beta testing
+- Then, we would need WORKFLOWS. Something like "workflows-->ami-->commandline(CLI)-->KNIME-->GUI"
+- Each of you should install and try `KNIME` an alternate for `ami`but consists of more tools to work with. Contact the Expert- Clyde.
+- ENTITY EXTRACTION : finding particular words or phrases in papers, done using `ami` or `KNIME`
+- Natural Language Processing (NLP) but with few aspects it has.
+- `R` : Contains tools for summarizing things
+- `Jupyter`
+- `Keras`
+- Excel
+- SPARQL
+9. Create a Wiki page for each of these technologies for simplification on Github. (installation and usage)
+10. Steps to do the project:
+- RETRIEVAL of papers
+- BINARY CLASSIFICATION 
+- SECTIONING
+- IDENTIFY & EXTRACT your information
+11. Prepare the following:
+- Spreadsheets
+- Data Displays for scoping review ( Histogram, Timeline, Pie charts etc )
+12. NEXT TASKS:
+- Go to the TIGR2ESS tutorial on SPARQL & WikiData - an easy way to create dictionaries.
+- Create your project proposal for the volunteers.
+- Get up to speed with Binary classification using `Python/Keras`, `KNIME` and `R`. Create a wiki page for Binary Classification.  
+ 
+ 
+
+ 
 
 
 
