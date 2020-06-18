@@ -202,6 +202,29 @@ timeline of usage of dictionary terms in scholpub (cf Google trends).
 - Decide a particular project you would like to work on. 
 
 
+#### Meeting Record VI
+
+#### Date
+18th June 2020 Thursday
+
+#### Participants
+PMR+P+K+Pruthiv+Ambreen+Vaishali
+
+#### Agenda 
+1. Allocation of regular responsibilities
+2. Standup (for those present last meeting)
+- what did you do in the last 4 days that helped the team ?
+- what are you going to do in the next 3 days that helped the team?
+- are you blocked on anything?
+3. Record of last meeting
+4. KARYA students
+5. Priorities:
+- Scientific Strategy.
+- General principles for what we hope to do. Systematic reviews, Discovery of hidden knowledge.
+- Projects. Formalize titles and project owners
+- Technology . `amidict`, `SPARQL`
+- Machine Learning.
+
 
 
 
