@@ -284,6 +284,57 @@ Check in Command Prompt: `ami --help`
  
 Reference: https://github.com/petermr/openVirus/blob/master/examples/n95/OVERVIEW.md
 
+# Tester 5: Pruthiv Rajan
+## Operating System: Windows 10
+
+Create a new folder in programming files and add the downloads 
+
+## 1. Installation of `java`:
+Reference: https://www.java.com/en/download/win10.jsp
+Check for installation in Command Prompt: `java -version`
+
+## 2. Installation of `jdk 14.0.1`:
+Reference: https://www.oracle.com/in/java/technologies/javase-downloads.html
+
+## 3. Installation of `Maven`:
+Reference: https://downloads.apache.org/maven/maven-3/3.6.3/binaries/apache-maven-3.6.3-bin.zip
+Launch GitBash
+
+##4. Installation of Git
+Reference: https://git-scm.com/download/win
+Check in Command Prompt: `git -version`
+
+## 5. Open your Command Prompt and type:
+        `gitclone https://github.com/petermr/ami3.git`
+        `cd ami 3 `
+        `mvn install -Dmaven.test.skip=true`
+
+After these commands, had to wait for long while `ami` gets installed.
+Created **Path** Variable as : C:\Users\mycomputer\ami3\target\appassembler\bin_
+***
+ in my system.
+Reference: https://github.com/petermr/tigr2ess/blob/master/installation/windows/set_path/set_path.md
+
+Results: Installation successful
+Check in Command Prompt: `ami --help`
+
+## Usage:
+1.  Used `getpapers`to download the papers and `ami` to search them.
+
+    A directory created when running `getpapers` output to run `ami `searches.
+    eg.` getpapers -q "COVID deaths" -o ami_test_3 -f cdeaths/log.txt -k 100 -x -p`
+
+   Here, the CProject directory is named as "ami_test_3" and will be used for `ami` search.
+
+   **RESULT**:https://drive.google.com/file/d/1HRxlVilMS1LMyNTAmXX_6F1D-O-5fmjr/view?usp=sharing
+
+2. `Ami `searches the documents using bulletin dictionaries.
+
+   Open command prompt, write `ami-pdf -p ami_test_3 search --dictionary COVID hospitals`
+
+   **OUTPUT**: A folder with 8 items.
+
+   
 
 
 
