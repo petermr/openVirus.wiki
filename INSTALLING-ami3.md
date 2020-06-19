@@ -300,9 +300,9 @@ Reference: https://www.oracle.com/in/java/technologies/javase-downloads.html
 Reference: https://downloads.apache.org/maven/maven-3/3.6.3/binaries/apache-maven-3.6.3-bin.zip
 Launch GitBash
 
-##4. Installation of Git
-Reference: https://git-scm.com/download/win
-Check in Command Prompt: `git -version`
+## 4. Installation of Git:
+             Reference: https://git-scm.com/download/win
+             Check in Command Prompt: `git -version`
 
 ## 5. Open your Command Prompt and type:
         `gitclone https://github.com/petermr/ami3.git`
