@@ -16,7 +16,9 @@ What needs to be done?
 
 ***
 
-## Ideas for blogpost
+## Write the blogpost here in MD:
+
+### Ideas for blogpost
 
 * Include Miniproject - https://github.com/petermr/openVirus/tree/master/miniproject
 * 
