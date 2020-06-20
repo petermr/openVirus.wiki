@@ -23,11 +23,13 @@ But we can do more, and of different lengths.
 
 ### Innovation
 
+* bioRxiv in Citizen Health Search (CHS)? - can this be used 
+
 ### openVirus
 
-openVirus - Scientific Knowledge for citizens in the time of COVID. A new knowledgebase by/for citizens
+openVirus - Scientific Knowledge for citizens in the time of COVID. A new knowledgebase by/for citizens.
 
-The software will demonstrate how we can search in future
+'The software will demonstrate how we can search in future'
 
 The Ebola paper: A serological survey on viral haemorrhagic fevers in liberia - https://doi.org/10.1016/S0769-2617(82)80028-2, 1982 
 
@@ -43,6 +45,18 @@ Mining:
 * clean and semantify
 * annotate with dictionaries
 * expose, analyze, display
+
+tools: 
+
+* framework: ami + CProject data
+* scrapers: getpapers, Ferret, curl, scrapy
+* cleaners: PDFBox, Tidy/Jsoup, etc. Grobid
+* transformers: xml2html, ami ocr, KNIME
+* dictionaries: ami dictionary
+* indexing and annotation: Solr, ami
+* Analysis and display: R, KNIME
+
+Sources: EuropePMC, biorxiv and medrxiv, DOAJ, EThOS, Redalyc (MX)
 
 ### timeline
 
