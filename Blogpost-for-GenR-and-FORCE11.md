@@ -31,7 +31,24 @@ The software will demonstrate how we can search in future
 
 The Ebola paper: A serological survey on viral haemorrhagic fevers in liberia - https://doi.org/10.1016/S0769-2617(82)80028-2, 1982 
 
-Ebola, Liberia, 
+Ebola, Liberia 
+
+Explain what openVirus does: 
+
+Mining:
+
+* build scrapers or API query tools for Openly readable sources.
+* query or scrape user questions
+* download raw content (PDF, HTML, images) - 10 - 10,000 articles
+* clean and semantify
+* annotate with dictionaries
+* expose, analyze, display
+
+### timeline
+
+### Invite
+
+### Miniproject
 
 ***
 
