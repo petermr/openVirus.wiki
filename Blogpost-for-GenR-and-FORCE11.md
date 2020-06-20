@@ -19,17 +19,29 @@ But we can do more, and of different lengths.
 *  Describe the openVirus project
 *  Give a timeline and motivation
 *  Invitation to get involved
-*  Include the mini project
+*  Include the mini project - https://github.com/petermr/openVirus/tree/master/miniproject
 
-Innovation
+### Innovation
 
+### openVirus
 
+openVirus - Scientific Knowledge for citizens in the time of COVID. A new knowledgebase by/for citizens
+
+The software will demonstrate how we can search in future
+
+The Ebola paper: A serological survey on viral haemorrhagic fevers in liberia - https://doi.org/10.1016/S0769-2617(82)80028-2, 1982 
+
+Ebola, Liberia, 
 
 ***
 
 ## Write the blogpost here in MD:
 
-### Ideas for blogpost
+***
 
-* Include Miniproject - https://github.com/petermr/openVirus/tree/master/miniproject
-* 
+Upload previous presentation slides to Zenodo COVID community - currently offline 20.6 https://zenodo.org/communities/covid-19/
+
+* EU Virus hack
+* Pubfest
+* Summer school
+
