@@ -23,7 +23,7 @@ But we can do more, and of different lengths.
 
 ### Innovation
 
-* bioRxiv in Citizen Health Search (CHS)? - can this be used 
+* bioRxiv in Citizen Health Search (CHS)? - can this be used. 
 
 ### openVirus
 
