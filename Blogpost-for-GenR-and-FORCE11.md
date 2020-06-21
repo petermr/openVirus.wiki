@@ -70,6 +70,10 @@ Join us! Testers, graphics, software, queries, scraper, and documenting.
 
 ## Write the blogpost here in MD:
 
+openVirus is innovating new types of search for research literature using data mining technologies to enable citizens to make use of scientific knowledge. The COVID-19 pandemic has created a variety of crises - health and economic being the most obvious. The vast majority citizens working in these areas are locked out of accessing scientific literature - if a doctor had a question about PPE they would only find 4% of research papers as open access, the rest are paywalled.  
+
+The project uses a software framework called contentMine as a foundation    
+
 ***
 
 Upload previous presentation slides to Zenodo COVID community - currently offline 20.6 https://zenodo.org/communities/covid-19/
