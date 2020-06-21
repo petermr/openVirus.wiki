@@ -42,13 +42,13 @@ People may confuse COVID-19 (disease) with coronavirus (a virus).
 
 <blockquote>
 Coronavirus disease 2019 (COVID-19) is an infectious disease caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2).
-</blockquote>isambiguation
+</blockquote>
 
 This sentence links <b>Coronavirus disease 2019 (COVID-19)</b> to <b>severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)</b>. Indeed we can write:
 * COVID-19 <b>isA</b> disease
 * COVID-19 <b>isCausedBy</b> SARS-CoV-2
 
-Ami's annotations allow software to discover and use such annotation.
+Ami's annotations allow software to discover and use such annotation. We can find all diseases <b>isCausedBy</b> viruses.
 
 ### disambiguation
 
@@ -64,9 +64,14 @@ Zika or Žika may also refer to:
 <li>Zika virus, a member of the Flaviviridae virus family</li>
 <li>Zika Forest, a forest in Uganda</li>
 <li>Zika rabbit, a breed of rabbit</li>
+</ul>
 
 People<br/>
 Surname<br/>
 Adolf Zika (born 1972), Czech photographer<br/>
 ... many more ...
 </blockquote>
+
+We can label the different concepts by using a <b>unique identifier system</b> 
+as in Wikidata.
+
