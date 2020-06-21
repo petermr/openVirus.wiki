@@ -40,8 +40,10 @@ This sentence links <b>Coronavirus disease 2019 (COVID-19)</b> to <b>severe acut
 Ami's annotations allow software to discover and use such annotation.
 
 ### Disambiguation.
+### Disambiguation.
 
-What's "Zika"? https://en.wikipedia.org/wiki/Zika_(disambiguation) tells us:
+What's "Zika"? <br/>
+https://en.wikipedia.org/wiki/Zika_(disambiguation) tells us:
 <blockquote>
 Zika, or Zika fever, is an illness caused by the Zika virus.
 
