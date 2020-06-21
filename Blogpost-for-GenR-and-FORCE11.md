@@ -70,14 +70,17 @@ Join us! Testers, graphics, software, queries, scraper, and documenting.
 
 ## Write the blogpost here in MD:
 
-openVirus is innovating new types of search for research literature using data mining technologies to enable citizens to make use of scientific knowledge. The COVID-19 pandemic has created a variety of crises - health and economic being the most obvious. The vast majority citizens working in these areas are locked out of accessing scientific literature - if a doctor had a question about 'social distancing' they would only find 5% (21,919) of research papers as open access (Murray-Rust 2020), the rest (426,613) are paywalled.  
+openVirus is innovating new types of search for research literature using data mining technologies to enable citizens to make use of scientific knowledge. The COVID-19 pandemic has created a variety of crises - health and economic being the most obvious. The vast majority citizens working in these areas are locked out of accessing scientific literature - if a doctor had a question about 'social distancing' they would only find 5% (21,919) of research papers as open access (Murray-Rust 2020), the rest (426,613) are paywalled.
 
-openVirus works be speedily downloading full text papers from open repositories at a rate of fifty papers a second, then searching those papers on your local machine with 'dictionaries', that you build or use from other, based on Wikidata's 50 million items. **[I need an example here to make it relevant to the reader about annotation]**. Why this is a new type of search is important is that the scientific knowledge can be put into action, allowing someone - a citizen outside of academia - to share research related to an idea they are working on with others, which importantly is still linked and identified with its source say EPMC.
+openVirus works by speedily downloading full text papers from open repositories at a rate of fifty papers a second, then searching those papers on your local machine with 'dictionaries', that you build or use from others, based on Wikidata's 50 million items. [I need an example here to make it relevant to the reader about annotation]. Why this is a new type of search is important is that the scientific knowledge can be put into action, allowing someone - a citizen outside of academia - to share research related to an idea they are working on with others, which importantly is still linked and identified with its source say EPMC.
 
-The project uses a software framework called ContentMine as a foundation for data mining, interfacing Wikidata to add semantic enrichment, and a variety of other frameworks for other dedicated tasks. The technology is being rapidly developed and is designed to be put in the hands of the public, but also serves a purpose for a wide set of communities: research repositories looking to service clients, or researcher needing to speed-up scoping on literature reviews.
+The project uses a software framework called ContentMine as a foundation for data mining, interfacing Wikidata to add semantic enrichment, and a variety of other frameworks for other dedicated tasks. The technology is being rapidly developed and is designed to be put in the hands of the public, but also serves a purpose for a wide set of communities: research repositories looking to service clients, or researchers needing to speed-up scoping on literature reviews.
 
-At the start of the COVID-19 pandemic openVirus sprung into action as an open research project on GitHub and Slack, with thirty-eight members working globally and there is an open invitation for anyone to get involved.
-  
+At the start of the COVID-19 pandemic openVirus sprung into action as an open research project on GitHub and Slack. Currently there are thirty-eight members working globally and there is an open invitation for anyone to get involved.  
+
+About the 'miniproject'. 100 words  
+
+Mention 'bioRxiv in Citizen Health Search (CHS)' as it illustrates the potential.
 
 ### References
 
