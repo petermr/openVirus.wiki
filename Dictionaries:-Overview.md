@@ -17,4 +17,6 @@ This can be described as semantic ontological annotations in networks.
 ## possible uses
 
 There are many established uses of such annotations:
-* improved reading. We are often put off by unfamiliar terms, e.g. "nosocomial infections". Wikipedia has an article on https://en.wikipedia.org/wiki/Hospital-acquired_infection 
+* improved reading. We are often put off by unfamiliar terms, e.g. "nosocomial infections". Wikipedia has an article on https://en.wikipedia.org/wiki/Hospital-acquired_infection:
+<blockquote>A hospital-acquired infection (HAI), also known as a nosocomial infection (from the Greek "νοσοκομιακός" / "nosokomiakos", meaning "of the hospital"), is an infection that is acquired in a hospital or other health care facility.
+</blockquote> 
