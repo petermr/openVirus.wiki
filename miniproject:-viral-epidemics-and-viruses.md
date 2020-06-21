@@ -1,7 +1,8 @@
-# What viruses are responsible for viral epidemics?
+# Which viruses are responsible for causing viral epidemics?
 
 ## owner: 
-Kareena
+Kareena Singh
+
 ## collaborators:
 
 ## miniproject summary
