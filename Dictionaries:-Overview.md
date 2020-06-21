@@ -47,12 +47,13 @@ Zika, or Zika fever, is an illness caused by the Zika virus.
 
 Zika or Žika may also refer to:
 
-Zika virus, a member of the Flaviviridae virus family
-Zika Forest, a forest in Uganda
-Zika rabbit, a breed of rabbit
+<ul>
+<li>Zika virus, a member of the Flaviviridae virus family</li>
+<li>Zika Forest, a forest in Uganda</li>
+<li>Zika rabbit, a breed of rabbit</li>
 
-People
-Surname
-Adolf Zika (born 1972), Czech photographer
+People<br/>
+Surname<br/>
+Adolf Zika (born 1972), Czech photographer<br/>
 ... many more ...
 </blockquote>
