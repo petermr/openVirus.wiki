@@ -70,6 +70,12 @@ Join us! Testers, graphics, software, queries, scraper, and documenting.
 
 ## Write the blogpost here in MD:
 
+Title:
+
+Short intro:
+
+By: openVirus
+
 openVirus is innovating new types of search for research literature using data mining technologies to enable citizens to make use of scientific knowledge. The COVID-19 pandemic has created a variety of crises - health and economic being the most obvious. The vast majority citizens working in these areas are locked out of accessing scientific literature - if a doctor had a question about 'social distancing' they would only find 5% (21,919) of research papers as open access (Murray-Rust 2020), the rest (426,613) are paywalled.
 
 It is worth noting that the right to data mine paywalled research is permitted under EU copyright, although publishers are hostile to upholding this legal right and are know to take punitive action to prevent it - like completely disconnecting paying clients. With the COVID-19 crisis Open Science is now on the public's radar and all stakeholders involved in scholarly communications are going to need to make themselves relevant to the crisis or face a reckoning down the line.
@@ -86,11 +92,11 @@ Embed: @melissaterras on library collections and COVID-19 https://twitter.com/me
 
 A number of students are also working with the openVirus project and recently a '[mini project](https://github.com/petermr/openVirus/tree/master/miniproject)' has been made as a gateway into learning about the software for the purpose of creating a useful dataset for machine learning exercises. With the package the user can create a dictionary around a COVID-19 topic such as 'face masks in viral epidemics' and refine that dictionary depending on the results. In the process of running the software the user will: creating a query, running it, and refining the query iteratively, downloading up to 1000 articles (your COVID-19 Project), searching them with 3-6 dictionaries for co-occurrence, manually evaluating how useful co-occurrence is, and refining dictionaries.
 
-About the 'miniproject'. 100 words  
+The software is still in an alpha stage, but moving forward at speed with development and documentation being added on a daily basis all of which is able to happen because of years of work put in by Peter Murray-Rust, the ContentMine team and collaborators. At some stage UIs will be able to be put in place for general use of the framework and methods. Ideas for the application have already be work out and below is a schematic of an health knowledge application that was made as a funding proposal 'bioRxiv in Citizen Health Search (CHS)' to traverse a variety of sources EPMC, bioRxiv and emerging community sources such as Crossref, unpaywall and outputs to Zenodo,Wikidata and CM-Science Source and which illustrates the potential value as a 'Citizen Dashboard'.
 
-Mention 'bioRxiv in Citizen Health Search (CHS)' as it illustrates the potential.
+Image: insert from slide 'Citizen Dashboard'.
 
-Maybe add right to mine
+Infobox: GitHub Slack Zenodo
 
 ### References
 
