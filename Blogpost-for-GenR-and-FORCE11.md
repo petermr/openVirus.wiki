@@ -78,7 +78,7 @@ openVirus works by speedily downloading full text papers from open repositories 
 
 The project uses a software framework called ContentMine as a foundation for data mining, interfacing Wikidata to add semantic enrichment, and a variety of other frameworks for other dedicated tasks. The technology is being rapidly developed and is designed to be put in the hands of the public, but also serves a purpose for a wide set of communities: research repositories looking to service clients, or researchers needing to speed-up scoping on literature reviews.
 
-At the start of the COVID-19 pandemic openVirus sprung into action as an open research project on GitHub and Slack. Currently there are thirty-eight members working globally and there is an open invitation for anyone to get involved. 
+At the start of the COVID-19 pandemic openVirus sprung into action as an open research project on GitHub and Slack. Currently there are thirty-eight members working globally and there is an open invitation for anyone to get involved. In April openVirus took part in the #EUvsVirus global hackathon to look at innovation for the pandemic. In the three days of the hackathon the team made significant development: establishing openVirus as first system to annotate the scientific literature corpus with Wikidata; bring on board thesis analysis; adding Ferret scraping system; interfacing DOAJ and searching four million abstracts; and move on Containerization for the system. The EUvsVirus hackathon was important for understanding the wide breadth of innovation challenges posed by the crisis and which makes it clear that Open Science systems need to accelerate innovation to meet these needs, from: health: lack of skilled caregivers; business: efficient team work; social cohesion: support arts & entertainment; remote education: e-learning methods & tools; family life during remote working & education, and; digital finance: speed-up access to financial support.
 
 EUvsVirus, BL project. 
 
@@ -91,6 +91,10 @@ Maybe add right to mine
 ### References
 
 Murray-Rust, Peter. ‘OpenVirus - Tools for Discovering Literature on Viruses’. Science, 28 May 2020. https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses/6?src=clipshare.
+
+opeVirus. ‘EUvsVirus: ContentMine – Scientific Knowledge for All’. Devpost, 26 April 2020. http://devpost.com/software/contentmine-scientific-knowledge-for-all.
+
+
 
 ***
 
