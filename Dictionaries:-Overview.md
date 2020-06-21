@@ -17,21 +17,32 @@ This can be described as ontological annotations in semantic networks.
 ## possible uses
 
 There are many established uses of such annotations:
+
 ### improved reading.
+
  We are often put off by unfamiliar terms, e.g. "nosocomial infections". Wikipedia has an article on https://en.wikipedia.org/wiki/Hospital-acquired_infection:
 
-<blockquote>A hospital-acquired infection (HAI), also known as a nosocomial infection (from the Greek "νοσοκομιακός" / "nosokomiakos", meaning "of the hospital"), is an infection that is acquired in a hospital or other health care facility.
+<blockquote>
+A hospital-acquired infection (HAI), also known as a nosocomial infection (from the Greek "νοσοκομιακός" / "nosokomiakos", meaning "of the hospital"), is an infection that is acquired in a hospital or other health care facility.
 </blockquote>
 
  With mouseover or footnotes this can dramatically improve speed of reading.
+
 ### searching and indexing. 
+
 Annotations are easily aggregated in indexes or search engines.
+
 ### precision and checking. 
+
 People may confuse COVID-19 (disease) with coronavirus (a virus).
+
 ### relations between entities.
+
  As an example from Wikipedia (https://en.wikipedia.org/wiki/Coronavirus_disease_2019 )
 
-<blockquote>Coronavirus disease 2019 (COVID-19) is an infectious disease caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2).</blockquote>
+<blockquote>
+Coronavirus disease 2019 (COVID-19) is an infectious disease caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2).
+</blockquote>isambiguation
 
 This sentence links <b>Coronavirus disease 2019 (COVID-19)</b> to <b>severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)</b>. Indeed we can write:
 * COVID-19 <b>isA</b> disease
@@ -39,8 +50,8 @@ This sentence links <b>Coronavirus disease 2019 (COVID-19)</b> to <b>severe acut
 
 Ami's annotations allow software to discover and use such annotation.
 
-### Disambiguation.
-### Disambiguation.
+### disambiguation
+
 
 What's "Zika"? <br/>
 https://en.wikipedia.org/wiki/Zika_(disambiguation) tells us:
