@@ -107,11 +107,14 @@ automatic assignments</desc>
 The main component of a dictionary are entries, still slightly evolving. An entry is a well-defined object which can normally be mapped / linked to a Wikidata item. This gives it a unique identifier (Q-number), removing the need to maintain identifiers. Typical entry (with new element `synonym` and more use of `desc` with new attributes:
 ```
 <dictionary title="miniterpenes">
-  <entry term="borneol" wikipedia="borneol" wikidata="Q27089413" name="(-)-borneol" description="chemical compound" id="CM.myterpenes.0" term.hi="बोर्निऑल" term.it="borneolo" term.zh="冰片">
+  <entry term="borneol" wikipedia="borneol" wikidata="Q27089413" name="(-)-borneol" description="chemical compound" id="CM.myterpenes.0" term.hi="बोर्निऑल" term.it="borneolo" term.zh="冰片" regex="(\([+-]\)\-)?[Bb]borneol">
     <desc date="2020-07-22">added Bornyl-alcohol synonym</desc>
     <synonym>(-)-Bornyl alcohol</synonym>
   <entry>
 ...
 </dictionary>
 ```
-* the term is the 
+* the `term` is the unique lexical string (word) defining the entry. Terms are always lowercase and always start with a letter. The term may or may not be the linguistic entity in documents.
+* the `name` is the preferred name for the term. It is case-sensitive, and will often occur in text, `name` and `term` may or may not be identical words. 
+* `term.xx` can occur as language equivalents where `xx` is the appropriate 2- or 3-letter language code. See  https://en.wikipedia.org/wiki/ISO_639-2. These can often be picked up from the links to Wikipedia pages from a Wikidata item (bottom of page). (Experimental).
+* 
