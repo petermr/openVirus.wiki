@@ -102,4 +102,14 @@ automatic assignments</desc>
 </dictionary>
 ```
 
+### entry/body
+The main component of a dictionary are entries, still slightly evolving. An entry is a well-defined object which can normally be mapped / linked to a Wikidata item. This gives it a unique identifier (Q-number), removing the need to maintain identifiers. Typical entry (with new element `synonym` and more use of `desc` with new attributes:
+dictionary title="miniterpenes">
+  <entry term="borneol" wikipedia="borneol" wikidata="Q27089413" name="(-)-borneol" description="chemical compound" id="CM.myterpenes.0" term.hi="बोर्निऑल" term.it="borneolo" term.zh="冰片">
+    <desc date="2020-07-22">added Bornyl-alcohol synonym</desc>
+    <synonym>(-)-Bornyl alcohol</synonym>
+  <entry>
+...
+</dictionary>
 ```
+* the term is the 
