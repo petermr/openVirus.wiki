@@ -75,3 +75,31 @@ Adolf Zika (born 1972), Czech photographer<br/>
 We can label the different concepts by using a <b>unique identifier system</b> 
 as in Wikidata.
 
+## structure of a dictionary
+
+Dictionaries have a simple format, best supported by XML or JSON (currently mainly XML).
+
+### dictionary/title
+This is the root element and contains the title which MUST be a single word and MUST be the base of the filename, e.g.
+`virus.xml` must have the structure
+```
+<dictionary title="virus">
+...
+</dictionary>
+```
+There is no XML namespace.
+
+### header/description
+
+There is a header of zero or more `<desc>` description elements, though we may enforce mandatory elements later. These can describe metadata such as dates, maintenance, provenance, etc. They are not yet standardised but will be.
+```
+<dictionary title="virus">
+    <desc date="2020-06-21" author="Peter Murray-Rust">created dictionary from Wikipedia https://en.wikipedia.org/wiki/List_of_virus_taxa after manual removal of invertebrate hosts</desc>
+    <desc date="2020-06-22" author="Peter Murray-Rust">removed further non-relevant viruses (Q1234567, Q2345678 ...)</desc>
+    <desc date="2020-06-23" author="Peter Murray-Rust">reassigned Wikidata IDs (Q9876543, Q9876876) for incorrect
+automatic assignments</desc> 
+
+</dictionary>
+```
+
+```
