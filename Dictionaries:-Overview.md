@@ -5,12 +5,14 @@
 The purpose of Dictionaries in the `openVirus` project is:
 * to identify words and phrases ("entities") in the documents (running text and images). 
 * to provide (computable) links to their meaning and context ("ontologies").
+* to collect a subset of terms representing a high-level concept ("virus", "disease", "country"...).
 
 The benefits include:
 * understanding the meanings of words.
 * background reading.
 * aggregation ("searching") for the same or related entities in the corpus (collection of documents).
 * building computable knowledge networks/graphs.
+* classifying documents.
 
 This can be described as ontological annotations in semantic networks.
 
@@ -135,3 +137,14 @@ We are introducing 2 children of `entry`
 * `desc` has the same semantics as `desc` for `dictionary`
 * `<alternative>` . These are alternative lexical forms for the `term`. There are deliberately no semantics. They may or may not be exact synonyms, and may or may not be narrower/broader terms. These ontological relations can often be obtained from Wikidata.
 
+## using dictionaries
+* dictionaries will provide search terms (`term`, `name`, `regex`, `alternative`) for `ami`, `Lucene/Solr` or `KNIME`. 
+* dictionaries provide a link to Wikipedia pages or Wikidata Items. Annotation software can create hyperlinks
+for humans to follow.
+
+## creating dictionaries
+Conventional dictionaries take a <b>lot</b> of effort to create and maintain, particularly if they contain ontological relationships. Often only specialist maintainers can do this. ContentMine dictionaries remove this problem by reducing the problem to a selection of relevant `term`s. Often this selection is already made, in Wikipedia pages, or other collections. Many dictionaries are thus "views" (subsets) of Wikidata. There are several ways of doing this.
+
+### word lists
+
+Create a list of terms that you think are relevant 
