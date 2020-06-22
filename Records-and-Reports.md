@@ -309,7 +309,8 @@ PMR+P+K+Rajan+Ambreen+ Vaishali+ New interns
 - what did you do in the last 4 days that helped the team ?
 - what are you going to do in the next 3 days that helped the team?
 - are you blocked on anything?
-4. miniprojects review
+4. review of minutes
+5. miniprojects review
  
  
 
