@@ -10,7 +10,7 @@ This is the first place that we will direct newcomers to. Let's make sure it lin
 
 
 # how we are doing it
-* talk (2020-02) https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses slides 9-16
+* talk (2020-05) https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses slides 9-16
 
 
 
@@ -22,7 +22,7 @@ This is the first place that we will direct newcomers to. Let's make sure it lin
 https://github.com/petermr/openVirus/wiki/getpapers
 
 # ami
-https://github.com/petermr/openVirus/wiki/ami search
+https://github.com/petermr/openVirus/wiki/How-ami-search-works
 
 
 # Frequently Asked Questions
