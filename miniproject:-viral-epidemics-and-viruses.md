@@ -9,7 +9,7 @@ Kareena Singh
 - objective:
 To achieve the target  “Which viruses are reported as being involved in causing viral epidemics?” 
 For better understanding, not all viruses are infectious and may lead to an epidemic or a pandemic for that matter. There are few viruses that have been reported as being involved in a viral epidemic, whereas few are not. The goal is to find out which viruses can cause or have caused an epidemic. 
--Methodology
+- Methodology
 1. We shall begin with creating Dictionaries 
 2. conduct Binary Classification of papers 
 3. followed by Sectioning 
