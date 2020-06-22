@@ -302,12 +302,13 @@ does your concept (above) co-occur in the same sentence as the virus/disease - i
 PMR+P+K+Rajan+Ambreen+ Vaishali+ New interns
 
 #### Agenda
-1. Standup (for those present last meeting)
+
+1. welcome new collaborators Zeyang Charles Li and Vanisha Arora
+2. getting started. This is for interns to add documentation to (https://github.com/petermr/openVirus/wiki/GETTING-STARTED)
+3. Standup (for those present last meeting)
 - what did you do in the last 4 days that helped the team ?
 - what are you going to do in the next 3 days that helped the team?
 - are you blocked on anything?
-2. Record of last meeting
-3. welcome new collaborators Zeyang Charles Li and Vanisha Arora
 4. miniprojects review
  
  
