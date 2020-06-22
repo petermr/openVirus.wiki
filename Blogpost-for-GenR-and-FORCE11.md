@@ -70,9 +70,11 @@ Join us! Testers, graphics, software, queries, scraper, and documenting.
 
 ## Write the blogpost here in MD:
 
-Image embed: opening image
+![](https://github.com/mrchristian/schools/blob/master/sample.jpg)
 
-Title: openVirus Knowledge in the Hands of Citizens
+Image: https://unsplash.com/photos/gj4HyoAWrCE <span>Photo by <a href="https://unsplash.com/@lamoune?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Vincent Ghilione</a> on <a href="/?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></span>
+
+## Title: openVirus Knowledge in the Hands of Citizens
 
 By: #openVirus
 
@@ -82,7 +84,9 @@ It is worth noting that the right to data mine paywalled research is permitted u
 
 openVirus works by speedily downloading papers as full-text from open repositories (EuropePMC, bioriv and medrxiv, DOAJ, EThOS, Redalyc (MX), etc.) at an average rate of fifty papers a second, then searching those papers on your local machine with 'dictionaries', that you build or use from others, based on Wikidata's 50 million items. Searches can be pinpointed on parts of a document for example graphs or conclusions and the indexing using Wikidata allows for semantic queries, e.g, if you had a question about COVID-19 infection rates and altitude Wikidata can return all city names over 2000 meters with a population over 50,000. New types of search are important as it enables that scientific knowledge can be put into action, allowing someone &mdash; a citizen outside of academia &mdash; to share research related to an idea they are working on with others, which importantly is still linked and identified with its source &mdash; say EuropePMC.
 
-Image embed: Schematic of how its works from slides
+![](https://github.com/mrchristian/schools/blob/master/summer.png)
+
+Image: Schematic of ContentMine software 
 
 The project uses a software framework called [ContentMine](http://contentmine.org/) as a foundation for data mining, interfacing Wikidata to add semantic enrichment, and a variety of other frameworks for dedicated tasks. The technology is being rapidly developed and is designed to be put in the hands of the public, but also serves a purpose for a wide set of communities: research repositories looking to service clients, or researchers needing to speed-up scoping on literature reviews.
 
@@ -99,7 +103,7 @@ A number of students are also working with the openVirus project and recently a 
 
 The software is still in an alpha stage, but moving forward at speed with development and documentation being added on a daily basis, all of which is able to happen because of years of work put in by Peter Murray-Rust, the ContentMine team, and collaborators. At some stage UIs will be able to be put in place for general use of the framework and methods by the public. Ideas for the application have already be worked out and below is a schematic of an health knowledge application that was made as a funding proposal 'bioRxiv in Citizen Health Search (CHS)' to traverse a variety of sources EuropePMC, bioRxiv and emerging community sources such as Crossref, unpaywall, Zenodo, and Wikidata and which illustrates the potential value as a 'Citizen Dashboard'.
 
-Embed image: 
+![](https://github.com/mrchristian/schools/blob/master/schematic.png)
 
 Image: 'Citizen Dashboard' bioRxiv in Citizen Health Search (CHS)
 
