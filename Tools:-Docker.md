@@ -87,15 +87,11 @@ CMD [ "/bin/bash" ]
 In order to run get_papers from a docker container the following Dockerfile may be used:
 
 ```
-FROM node:12
+FROM node:slim
 
 WORKDIR /usr/src/app
 
 RUN npm install --global getpapers
-
-#CMD ["getpapers", "--help"]
-
-CMD ["getpapers", "-o", "/results", "--query", "'c4 photosynthesis flaveria'"]
 ```
 
 This may be run from terminal using the following shell script
@@ -108,7 +104,8 @@ docker build -t paper_getter .
 
 docker run -it --rm --name get-papers \
  -v $(pwd)/results:/results \
- paper_getter
+ paper_getter \
+ getpapers -o /results --query 'c4 photosynthesis flaveria'
 ```
 
-At present the query must be changed from the Dockerfile. This may be altered if it is inline with people's use cases.
+Here the query is set by docker run. This also sets the folder the results will be stored in using the mounted volume. This allows for queries to be run automatically if desired.
