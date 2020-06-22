@@ -4,10 +4,15 @@ This is the first place that we will direct newcomers to. Let's make sure it lin
 
 # overview.
 ## what/why we are doing
-[Here's an overview PMR wrote in 2020-06]
+* overview 2020-06 OpenPub talk
 (https://github.com/petermr/openVirus/wiki/What-is-openVirus%3F-(OpenPublishingTalk))
+* paper for Wiki Journal https://en.wikiversity.org/wiki/WikiJournal_Preprints/Aggregation_of_scholarly_publications_and_extracted_knowledge_on_COVID19_and_epidemics
 
-* *need how we are doing it.*
+
+# how we are doing it
+* talk (2020-02) https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses slides 9-16
+
+
 
 # Tools/Resources in rough order of use.
 # Europe PubMedCentral
