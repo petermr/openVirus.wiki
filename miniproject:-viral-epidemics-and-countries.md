@@ -9,7 +9,7 @@ Ambreen H
 **proposed activities**
 1.	Use the communal corpus of 50 articles on _viral epidemics_. 
 2.	Meticulously scrutinize the corpus to detect true positives and false positive articles ie whether the articles are really on viral epidemics or not
-3.	Refine and rerun the query to create a corpus of 1000 articles. This shall be the dataset for further metanalysis. 
+3.	Refine and rerun the query to create a corpus of 950 articles. This shall be the dataset for further metanalysis. 
 4.	Using amidict to get information about the countries where such epidemics are most likely to occur. 
 5.	Sectioning of the papers to extract only those modules where the information about countries is most likely to be present. Annotation with dictionaries to create ami dataTables shall also be done.
 5.	For ML techniques this shall be split into training, validation and test sets.
@@ -23,7 +23,7 @@ Ambreen H
 
 ## corpora
 1. Initially the communal corpus of 50 articles on viral epidemics
-2. Later a new corpus consisting of 200 papers shall be created using the country dictionary. 
+2. Later a new corpus consisting of 950 papers shall be created using the country dictionary. 
 
 ## dictionaries
 * country dictionary
