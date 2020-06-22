@@ -6,6 +6,13 @@ The world faces and will continue to face viral epidemics that arise suddenly. S
 
 This project aims to use modern tools, especially Wikidata (and Wikipedia), R, Java, text mining, with semantic tools to create a modern integrated resource of all current published information on viruses and their epidemics. It relies on collaboration and gifts of labour and knowledge.
 
+# How do I get started?
+
+The main documentation is on the Wiki - see the sidebar. https://github.com/petermr/openVirus/wiki/GETTING-STARTED will list some of the most important topics
+
+
+
+
 # How Can I Help?
 
 Take a look at the [project README](https://github.com/petermr/openVirus/blob/master/README.md) and the [How Can I Help](https://github.com/petermr/openVirus/wiki/FAQ#what-help-do-you-want) section of the FAQ, and jump in!
