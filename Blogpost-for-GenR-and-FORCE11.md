@@ -74,8 +74,6 @@ Image embed: opening image
 
 Title: openVirus Knowledge in the Hands of Citizens
 
-Short intro:
-
 By: #openVirus
 
 openVirus is innovating new types of search for research literature using data mining technologies to enable citizens to make use of scientific knowledge. The COVID-19 pandemic has created a variety of crises &mdash; health and economic being the most obvious &mdash; but serious issues are occuring in education, social cohesion, transport, manufacturing, and supply chains, etc. The vast majority citizens working in these areas are locked out of accessing scientific literature &mdash; as an example if a doctor had a question about 'social distancing' on a publishers site like Taylor and Francis they would only find 5% (21,919) of research papers as open access (Murray-Rust 2020), the rest (426,613) are paywalled.
