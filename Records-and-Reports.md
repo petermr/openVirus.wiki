@@ -292,6 +292,23 @@ does your concept (above) co-occur in the same sentence as the virus/disease - i
 - Go to the TIGR2ESS tutorial on SPARQL & WikiData - an easy way to create dictionaries.
 - Create your project proposal for the volunteers.
 - Get up to speed with Binary classification using `Python/Keras`, `KNIME` and `R`. Create a wiki page for Binary Classification.  
+
+#### Meeting Record 7
+
+#### Date
+22nd June 2020
+
+#### Participants
+PMR+P+K+Rajan+Ambreen+ Vaishali+ New interns
+
+#### Agenda
+1. Standup (for those present last meeting)
+- what did you do in the last 4 days that helped the team ?
+- what are you going to do in the next 3 days that helped the team?
+- are you blocked on anything?
+2. Record of last meeting
+3. welcome new collaborators Zeyang Charles Li and Vanisha Arora
+4. miniprojects review
  
  
 
