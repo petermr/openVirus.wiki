@@ -33,8 +33,10 @@ Bundle:
 * getpapers.js or installation script?
 
 ### ami
-AMI was Dockerised for the `forest-plot` subset. See
-https://github.com/petermr/ami3/blob/master/Dockerfile
+AMI was Dockerised for the `forest-plot` subset. Cannot find code ATM
+
+Also See
+https://github.com/petermr/ami3/blob/master/Dockerfile.
 ```
 FROM maven:3-jdk-8 as builder
 
