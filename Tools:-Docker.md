@@ -18,7 +18,7 @@ Wrapping complex programs and environment for distribution. Currently aimed at
 * ?Follow instructions on: https://www.docker.com/?
 
 ## installation of container
-* ?Can we save/distribute installed state?
+* We can set up [Docker Hub Automated Builds](https://docs.docker.com/docker-hub/builds/) to make it easy to save, distribute and install the container images.
 * Any version or platform concerns?
 * Any resource constraints? (e.g. memory)
 * how to document and maintain?
