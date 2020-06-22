@@ -82,3 +82,10 @@ CMD [ "/bin/bash" ]
 
 ### KNIME
 
+### get_papers
+
+In order to run get_papers from a docker container the following Dockerfile may be used:
+
+
+This may be run from terminal using the following shell script
+
