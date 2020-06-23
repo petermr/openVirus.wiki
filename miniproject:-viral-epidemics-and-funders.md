@@ -3,31 +3,17 @@
 ## owner: 
 Vaishali Arora
 ## collaborators:
-None
+
 ## Miniproject summary:
-* The scientific objective is to find out which are the most active funders to Viral Epidemic research.
-* To retrieve the valuable information about them from the Scientific Literature.  
 
 ## Methodology:
-* Using the communal corpus `Epidemic50noCov` on 50 articles.
-* Subjecting them to binary Classification based on various parameters- related to viral epidemic or not, funders named or not and so on.
-* Rerunning the query to get a corpus of 950 articles.
-* Work on sectioning to filter the module of Acknowledgement or Funding in the paper, as it is the sole part of a scientific paper where Funders are more likely to occur.
-* Using Machine Learning tools for entity extraction so that we can look for particular and very specific phrases, words and regex in those scientific papers.
-* Subjecting the spreadsheets to analysis in order to find which funders are the most active.  
- 
 
 
 ## corpora:
-* Initial Commmunal Corpus named `Epidemic50noCov `for 50 articles.
-* Next, a new corpus of 950 articles using the Dictionary Funders.
 
 ## dictionaries
-* Dictionary funders :   https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml
 
 # software:
-* `ami` for the creation of dictionary, sectioning.
-* `KNIME` for machine learning and data mining.
-* `R` for analysing the results graphically.
+
 
 ## constraints
