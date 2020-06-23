@@ -99,7 +99,19 @@ Andy Jackson of the British Library Web Archive team posted a blogpost '[Searchi
 
 Embed: @melissaterras on library collections and COVID-19 https://twitter.com/melissaterras/status/1245645959876378625
 
-A number of students are also working with the openVirus project and recently a '[mini project](https://github.com/petermr/openVirus/tree/master/miniproject)' has been made as a gateway into learning about the software for the purpose of creating a useful dataset for machine learning exercises. With the package the user can create a dictionary around a COVID-19 topic such as 'face masks in viral epidemics' and refine that dictionary depending on the results. In the process of running the software the user will: creating a query, run it, refining the query iteratively, downloading up to 1000 articles (your COVID-19 Project), searching them with 3-6 dictionaries for co-occurrence, manually evaluating how useful co-occurrence is, and refining dictionaries.
+Dr Gita Yadav from the National institute for Plant Genome Research (NIPGR) in New Delhi is involved in running an innovative program on the next Green Revolution (TIGR2ESS). Last year Peter Murray-Rust helped her run a [workshop](https://github.com/petermr/tigr2ess) on extracting knowledge from the scientific literature on plants, with fifty participants. NIPGR selects interns (mainly Masters students) to come to do 2-6 month research projects and because of the pandemic we've asked them to switch to researching COVID-19 literature! They love it. The seven interns — Ambreen, Charles, Kareena, Priya, Rajan, Vaishali, and Vanisha — who have very little programming experience, have learnt GitHub, Slack, Maven, and the ContentMine toolstack (getpapers and ami).
+
+They're now starting [miniprojects](https://github.com/petermr/openVirus/tree/master/miniproject), downloading a thousand Open Access papers and extracting knowledge. They're all aimed at ‘viral epidemics’ (not just COVID) and looking for:
+
+* which countries they occur in,
+* what drugs are used,
+* what other diseases co-occur,
+* who funds research into epidemics,
+* what other viruses are involved,
+* non-pharmacological measures (e.g., social distances, public health), and
+* experiences of testing and tracing.
+
+At the end of four weeks they'll have a spreadsheet of key papers, all annotated in a semantic manner, and will explore data analyses and display.
 
 The software is still in an alpha stage, but moving forward at speed with development and documentation being added on a daily basis, all of which is able to happen because of years of work put in by Peter Murray-Rust, the ContentMine team, and collaborators. At some stage UIs will be able to be put in place for general use of the framework and methods by the public. Ideas for the application have already be worked out and below is a schematic of an health knowledge application that was made as a funding proposal 'bioRxiv in Citizen Health Search (CHS)' to traverse a variety of sources EuropePMC, bioRxiv and emerging community sources such as Crossref, unpaywall, Zenodo, and Wikidata and which illustrates the potential value as a 'Citizen Dashboard'.
 
