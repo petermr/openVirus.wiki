@@ -311,6 +311,9 @@ PMR+P+K+Rajan+Ambreen+ Vaishali+ New interns
 - are you blocked on anything?
 4. review of minutes
 5. miniprojects review
+
+### Key Points
+1. 
  
  
 
