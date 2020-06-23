@@ -81,10 +81,15 @@ CMD [ "/bin/bash" ]
 ```
 
 ### KNIME
+**to be added**
 
-### get_papers
+## Docker
 
-In order to run get_papers from a docker container the following Dockerfile may be used:
+### getpapers
+
+In order to run getpapers from a docker container the following Dockerfile may be used:
+
+(***PMR: Please upload a copy to the openVirus site***)
 
 ```
 FROM node:slim
@@ -108,4 +113,4 @@ docker run -it --rm --name get-papers \
  getpapers -o /results --query 'c4 photosynthesis flaveria'
 ```
 
-Here the query is set by docker run. This also sets the folder the results will be stored in using the mounted volume. This allows for queries to be run automatically if desired.
+Here the query is set by `docker run`. This also sets the folder the results will be stored in using the mounted volume. This allows for queries to be run automatically if desired.
