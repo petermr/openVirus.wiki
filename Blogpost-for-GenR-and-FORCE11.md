@@ -80,7 +80,7 @@ By: #openVirus
 
 openVirus is innovating new types of search for research literature using data mining technologies to enable citizens to make use of scientific knowledge. The COVID-19 pandemic has created a variety of crises &mdash; health and economic being the most obvious &mdash; but serious issues are occurring in education, social cohesion, transport, manufacturing, and supply chains, etc. The vast majority citizens working in these areas are locked out of accessing scientific literature &mdash; as an example if a doctor had a question about 'social distancing' on a publishers site like Taylor and Francis they would only find 5% (21,919) of research papers as open access (Murray-Rust 2020), the rest (426,613) are paywalled.
 
-It is worth noting that the right to data mine paywalled research is permitted under EU copyright, although publishers are hostile to upholding this legal right and are known to take punitive action to prevent it &mdash; like completely disconnecting paying clients. With the COVID-19 crisis Open Science is now on the public's radar and all stakeholders involved in scholarly communications are going to need to make themselves relevant to the situation as science's own crisis of 'designing new systems' (Thaney 2020) that is coming down the line.
+It is worth noting that the right to data mine paywalled research is permitted under EU copyright directives, (1) although publishers are hostile to upholding this legal right and are known to take punitive action to prevent it &mdash; like completely disconnecting paying clients. With the COVID-19 crisis Open Science is now on the public's radar and all stakeholders involved in scholarly communications are going to need to make themselves relevant to the situation as science's own crisis of 'designing new systems' (Thaney 2020) that is coming down the line.
 
 openVirus works by speedily downloading papers as full-text from open repositories (EuropePMC, bioriv and medrxiv, DOAJ, EThOS, Redalyc (MX), etc.) at an average rate of fifty papers a second, then searching those papers on your local machine with 'dictionaries', that you build or use from others, based on Wikidata's 50 million items. Searches can be pinpointed on parts of a document for example graphs or conclusions and the indexing using Wikidata allows for semantic queries, e.g., if you had a question about COVID-19 infection rates and altitude Wikidata can return all city names over 2000 meters with a population over 50,000. New types of search are important as it enables that scientific knowledge can be put into action, allowing someone &mdash; a citizen outside of academia &mdash; to share research related to an idea they are working on with others, which importantly is still linked and identified with its source &mdash; say EuropePMC.
 
@@ -120,6 +120,12 @@ The software is still in an alpha stage, but moving forward at speed with develo
 Image: 'Citizen Dashboard' bioRxiv in Citizen Health Search (CHS)
 
 Infobox: You can find out more information about #openVirus here on GitHub and on Slack.
+
+### Footnote
+
+(1) From Wikipedia: Directive on Copyright in the Digital Single Market https://en.wikipedia.org/wiki/Directive_on_Copyright_in_the_Digital_Single_Market#cite_note-41
+
+See: "[24 organisations urge Rapporteur Axel Voss MEP to strike a more ambitious deal on TDM – European Alliance for Research Excellence](http://eare.eu/24-organisations-urge-rapporteur-voss-reach-ambitious-deal-tdm/)". European Alliance for Research Excellence. 8 June 2018. Archived from the original on 12 June 2018. Retrieved 12 June 2018.
 
 ### References
 
