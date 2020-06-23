@@ -26,8 +26,8 @@ None
 * Dictionary funders :   https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml
 
 # software:
-* `ami` for the creation of dictionary, sectioning.
+* `ami` for the creation of dictionary, sectioning for precision.
 * `KNIME` for machine learning and data mining.
-* `R` for analysing the results graphically.
+* `R` for analysis and to display the results graphically.
 
 ## constraints
