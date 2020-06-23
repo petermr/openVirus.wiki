@@ -20,7 +20,7 @@ None
 
 ## corpora:
 * Initial Commmunal Corpus named `Epidemic50noCov `for 50 articles.
-* Next, a new corpus of 950 articles using the Dictionary Funders.
+* Next, a new corpus of 950 articles using the Dictionary funders.
 
 ## dictionaries
 * Dictionary funders :   https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml
