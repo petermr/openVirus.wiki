@@ -313,14 +313,36 @@ PMR+P+K+Rajan+Ambreen+ Vaishali+ New interns
 5. miniprojects review
 
 ### Key Points
-1. 
- 
- 
+1. Welcome new interns Charles and Vanisha. Brief introduction given to both about getting started, projects and dictionaries. Projects assigned 
+- Charles - Non pharmacological interventions
+- Vanisha - Testing and Tracing of Viral epidemics
+
+2. Install and use `KNIME` followed by its documentation on Wiki
+
+#### 3. Common exercise given to all the interns (to be done individually):
+- Analyse the 50 papers on viral epidemics given here https://github.com/petermr/openVirus/tree/master/miniproject/epidemic50noCov 
+- Create your own spreadsheet in csv format using Excel and extract valuable information from each papers. Tutorial given by PMR using screen sharing during the meet. 
+- About each paper, create question for analyzing such as "Is the paper about Viral Epidemics?", "Does mention the country where the epidemic took place?", "Does it talk about the drugs used?", "Does it mentions the diseases which co-occur?", "Does it involve other viruses?", "Does it talk about the funders?"
+- These spredsheets will be key for comparing results with others. Assess without dictionaries. 
+- Create queries such as "Does the paper contain annotations (features)?" Features include diagrams, pictures or images.
+- Mention human blind annotations:
+(A) Viral epidemics - yes/no
+(B) 1 to 7 features present - yes/no
+(C) Metadata- year of publication
+(D) Type of paper- research article/abstract/review
+
+3. Each intern to create a corpus of 950 articles individually using `amisearch` 
+4. Create wiki pages for machine learning, workflows and data analysis tools. Data formats to work on - `R` , `Keras` and spreadsheets.
+5. All interns to publish their tool set in miniproject wiki. Create an inventory of tools (for the next meet).
+6. Explanation by PMR about using xml and json. 
+
+#### 7. Next tasks:
+- Create your own spreadsheets.
+- Install and run `KNIME`. Document your experience.
+- Devise your project plan and update it on wiki. Create your project tool set.
+- Install `R` , `Keras`
 
  
-
-
-
 
 
 
