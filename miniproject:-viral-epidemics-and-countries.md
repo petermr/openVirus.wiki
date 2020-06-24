@@ -10,8 +10,9 @@ Ambreen H
 1.	Use the communal corpus of 50 articles on _viral epidemics_. 
 2.	Meticulously scrutinize the corpus to detect true positives and false positive articles ie whether the articles are really on viral epidemics or not
 3.	Refine and rerun the query to create a corpus of 950 articles. This shall be the dataset for further metanalysis. 
-4.	Using amidict to get information about the countries where such epidemics are most likely to occur. 
-5.	Sectioning of the papers to extract only those modules where the information about countries is most likely to be present. Annotation with dictionaries to create ami dataTables shall also be done.
+        * Create the **country dictionary** using `amidict`
+4.	Using ami search to get information about the countries where such epidemics are most likely to occur. 
+5.	Test sectioning on `epidemic50noCov/` to extract only those modules where the information about countries is most likely to be present. Annotation with dictionaries to create ami dataTables shall also be done.
 5.	For ML techniques this shall be split into training, validation and test sets.
 6.	Use relevant machine learning techniques for the classification of data based on whether the papers are related to viral epidemics and the countries where the viral epidemics were reported. This shall primarily be done using Python. 
 7.	The model shall be validated using the accuracy obtained when testing it upon the test data.  
@@ -31,7 +32,7 @@ Ambreen H
 ## software
 1. ami for the creation of corpus, use of dictionaries, sectioning
 2. ami/SPARQL for the creation of dictionaries 
-3. Python and relevant libraries for ML and data visualization
+3. Python and relevant libraries (Keras, TensorFlow, NLP, etc) for ML and data visualization (NumPy, Matplotlib, Seaborn, ggplot, etc)
 
 ## constraints
 Time would be a major constraint since this must be completed within a maximum period of 6 weeks.
