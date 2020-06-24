@@ -483,11 +483,51 @@ Reference:https://github.com/petermr/tigr2ess/blob/master/getpapers/TUTORIAL.md
 
 
 
+### Tester 6:
+Vanisha Arora
+
+### Operating system:
+Windows 10
+
+### Installation of `node`:
+Source of instructions: https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
+
+### Installation of `getpapers`:
+
+### Instructions from:
+https://github.com/ContentMine/blob/master/README.md
+
+### Installation of `getpapers`:
+Successful
+
+### Test of installation:
+
+Put the command `getpapers` --version in the command prompt.
+
+Getting 0.4.17 confirms installation.
 
 
+## To search query on a *specified task* :
 
+```
+getpapers -q "query" -n -k 50 (If 50 articles are to be downloaded)
+```
 
+For eg: for the query of `viral epidemics`
+Use as
+```
+getpapers -q "viral epidemics" -n -k 50
+```
 
+*-p, --pdf : (For downloading pdfs)*
+*-x, --xml : (For downloading .xml)*
+
+Thus, for the query viral epidemics the syntax
+
+```
+getpapers -q viral epidemics -k 50 -o viral epidemics -x -p
+```
+**Downloaded 50 (pdf and xml files )with viral epidemics under the directory viral epidemics**
 
 
 
