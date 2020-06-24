@@ -17,3 +17,19 @@ If you also want to get mails on **help and updates** on KNIME click [here](http
 To learn more about the usage of KNIME, visit [this page](https://www.knime.com/learning-hub)
 
 
+## Tester Name : Vaishali Arora
+## Operating System : Windows 10
+
+* Download (64-bit Windows Version) `KNIME` from https://www.knime.com/downloads/download-knime 
+
+**Version 4.1.3** (in my case)
+
+* Open the file in folder -> Go to Run -> Click Next -> Click Finish
+
+* The software `KNIME` is now successfully installed. 
+
+* Open Knime Analytics platform from the Search box for the usage of its tools.
+
+
+
+
