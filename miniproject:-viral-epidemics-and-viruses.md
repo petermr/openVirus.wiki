@@ -1,33 +1,51 @@
 # Which viruses are responsible for causing viral epidemics?
 
-## owner: 
+## Owner: 
 Kareena Singh
 
-## collaborators:
+## Collaborators:
 
 ## miniproject summary
-#### objective
+#### Objective
 - To achieve the target  “Which viruses are reported as being involved in causing viral epidemics?” 
 - For better understanding, not all viruses are infectious and may lead to an epidemic or a pandemic for that matter. There are few viruses that have been reported as being involved in a viral epidemic, whereas few are not. The goal is to find out which viruses can cause or have caused an epidemic. 
 #### Methodology
 1. We shall begin with creating Dictionaries 
-2. conduct Binary Classification of papers 
-3. followed by Sectioning 
-4. identify and extract entities. 
+2. Conduct Binary Classification of papers 
+3. Followed by Sectioning 
+4. Identify and extract entities. 
 
 ## corpora
-- Initially the communal corpus called `epidemic50` of 50 articles on viral epidemics will be created.
+- Initially the communal corpus called `epidemic50noCov` of 50 articles on viral epidemics will be created.
 - After analyzing the above corpus, we shal later come up with own individual corpus consisting of 200 papers. It shall be created using the virus dictionary.
 
 ## dictionaries
 - virus dictionary
 a test dictionary was created on human viruses to begin with. https://github.com/petermr/openVirus/blob/master/dictionaries/test/virus.xml
 
-## software
-- Use of `ami` with `amidict` tool for creating dictionaries.
-- Using `KNIME` which can offers us more tools to work with. 
-- Using `Python`, `Keras` and `Jupyter` notebook for Binary classification.
-- `R` for summarizing the extracted information.
-To simplify, wiki pages will be created for each of this software involving installation and usage tutorials  
+## Software/ Tool set required
+- Use of `ami`/SPARQL with `amidict` tool for creating dictionaries. See https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
+
+- Using `amisearch` for downloading papers on viruses. See https://github.com/petermr/openVirus/wiki/How-ami-search-works
+
+- Data analysis using `KNIME`. `KNIME` allows users to visually create data flows (or pipelines), selectively execute some or all analysis steps, and later inspect the results, models, using interactive widgets and views.
+See https://github.com/petermr/openVirus/wiki/Tools:-KNIME
+
+- Using `Python`, `Keras` and `Jupyter notebook`. 
+
+For `Python` see https://github.com/petermr/openVirus/wiki/Tools:-Python
+
+ `Keras` is a powerful and easy-to-use free open source Python library for developing and evaluating deep learning models. It wraps the efficient numerical computation libraries Theano and TensorFlow and allows you to define and train neural network models in just a few lines of code. 
+
+The `Jupyter Notebook` is an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text. Uses include: data cleaning and transformation, numerical simulation, statistical modeling, machine learning and much more
+
+- `R` for summarizing the extracted information. `R` is a powerful language used widely for data analysis and statistical computing.
+
+## Displaying of data
+- For displaying the extracted information, we will use excel for creating spreadsheets and other forms of data display such as histograms, timeline, pie charts and graphical representations. This is called Scoping review.
+
+## Progress made: 
+1. Analysis of the 50 papers of communal corpus `epidemic50noCov` and displayed in the form of a spreadsheet. 
+
 
 ## constraints
