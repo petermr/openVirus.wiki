@@ -48,4 +48,4 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 1. Analysis of the 50 papers of communal corpus `epidemic50noCov` and displayed in the form of a spreadsheet. 
 
 
-## constraints
+## Constraints
