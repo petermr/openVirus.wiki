@@ -342,6 +342,23 @@ PMR+P+K+Rajan+Ambreen+ Vaishali+ New interns
 - Devise your project plan and update it on wiki. Create your project tool set.
 - Install `R` , `Keras`
 
+### Meeting record 8
+
+#### Date
+25th June 2020 Thursday
+
+#### Participants
+PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha
+
+#### Agenda
+1. Allocation of regular responsibilities
+2. Standup (for those present last meeting)
+- what did you do in the last 4 days that helped the team ?
+- what are you going to do in the next 3 days that helped the team?
+- are you blocked on anything?
+3. Record of last meeting
+4. Miniproject review
+
  
 
 
