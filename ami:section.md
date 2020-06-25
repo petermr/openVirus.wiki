@@ -2,13 +2,15 @@
 
 ## purpose
 To split a document in a `Ctree` into sections. Based on:
+* tags from JATS, etc.
 * text labels in document
 * `@class` attributes
 
 Will extract tables and figures.
 
 ### prerequisite:
-* `scholarly.html` (preferably from JATS).
+* `fulltext.xml` (in JATS)
+* `scholarly.html` (if semantic and structured).
 
 ### constraints
 * difficult to extract from PDF or many raw HTML files.
@@ -198,6 +200,7 @@ some are clearly classifiable ("funding statement"), others are not ("additional
 (Note that `tree` sorts them in lexical order). `ack` is thanks and *may* have funder information.
 
 ### floats-group
+"float"s are chunks that don't fit into reading order, normally tables and figures. `ami section` will move floats to a special area `floats-group` although this is often provided by JATS.
 
 
 
