@@ -5,18 +5,21 @@ To split a document in a `Ctree` into sections. Based on:
 * text labels in document
 * `@class` attributes
 
+Will extract tables and figures.
+
 ### prerequisite:
-* `scholarly.html` (preferably from JATS)
+* `scholarly.html` (preferably from JATS).
 
 ### constraints
-* difficult to exytract from PDF or many raw HTML files.
+* difficult to extract from PDF or many raw HTML files.
 
 ## syntax 
 ### simple
-Uses default heuristics. 
+Uses default heuristics and common section names 
 ```
  ami -p <cproject> section
 ```
+produces output below (`output`).
 
 ## help
 ```
@@ -63,26 +66,142 @@ Options
 
 ## output
 
-```
 
-├── [ 608]  PMC6808808
-│   ├── [7.4K]  eupmc_result.json
-│   ├── [7.4K]  fulltext.xml
-│   ├── [ 14K]  scholarly.html
-... [snipped]
-│   ├── [ 160]  sections
-│   │   ├── [ 128]  0_front
-│   │   │   ├── [ 256]  0_journal-meta
-│   │   │   │   ├── [ 113]  0_journal-id.xml
-│   │   │   │   ├── [ 117]  1_journal-id.xml
-│   │   │   │   ├── [ 102]  2_journal-id.xml
-│   │   │   │   ├── [ 151]  3_journal-title-group.xml
-│   │   │   │   ├── [  80]  4_issn.xml
-│   │   │   │   └── [ 162]  5_publisher.xml
-│   │   │   └── [ 736]  1_article-meta
-│   │   │       ├── [  94]  0_article-id.xml
-│   │   │       ├── [ 164]  10_pub-date.xml
-│   │   │       ├── [ 144]  11_pub-date.xml
-│   │   │       ├── [  60]  12_volume.xml
-│   │   │       ├── [  64]  13_issue.xml
 ```
+ tree -h -L 2 PMC6808808/sections/
+PMC6808808/sections/
+├── [ 128]  0_front
+│   ├── [ 256]  0_journal-meta
+│   └── [ 736]  1_article-meta
+├── [  96]  1_back
+│   └── [ 197]  0_notes.xml
+└── [  64]  2_floats-group
+
+```
+### Notes:
+* all sections are pre-numbered to avoid collisions. (e.g. later there are two `pub-date` records). Numbers reflect the reading/document order. This document has no `body` (it's an abstract).
+* `[ddd]` sections show size in bytes
+
+### `front` section
+```
+PMC6808808/section/
+0_front
+├── [ 256]  0_journal-meta
+│   ├── [ 113]  0_journal-id.xml
+│   ├── [ 117]  1_journal-id.xml
+│   ├── [ 102]  2_journal-id.xml
+│   ├── [ 151]  3_journal-title-group.xml
+│   ├── [  80]  4_issn.xml
+│   └── [ 162]  5_publisher.xml
+└── [ 736]  1_article-meta
+    ├── [  94]  0_article-id.xml
+    ├── [ 164]  10_pub-date.xml
+    ├── [ 144]  11_pub-date.xml
+    ├── [  60]  12_volume.xml
+    ├── [  64]  13_issue.xml
+    ├── [  90]  14_issue-title.xml
+    ├── [  61]  15_fpage.xml
+    ├── [  61]  16_lpage.xml
+    ├── [1005]  17_permissions.xml
+    ├── [ 125]  18_self-uri.xml
+    ├── [2.8K]  19_abstract.xml
+    ├── [ 109]  1_article-id.xml
+    ├── [  87]  20_counts.xml
+    ├── [ 105]  2_article-id.xml
+    ├── [ 286]  3_article-categories.xml
+    ├── [ 209]  4_title-group.xml
+    ├── [1.3K]  5_contrib-group.xml
+    ├── [ 159]  6_aff.xml
+    ├── [ 180]  7_aff.xml
+    ├── [ 182]  8_aff.xml
+    └── [ 127]  9_pub-date.xml
+```
+These are all the tagged sections in the `front` partition.
+`0_front` has two children:
+#### `journal_meta` 
+Metadata about the journal (its id, publisher, journal title, etc.)
+
+#### `article_meta` 
+Metadata about the article (its dates, findability, ids, abstract, ). Authors are in contrib-group.
+
+Note the repeated tags (e.g. `journal-id` have unique pre-numbers).
+
+### `body` section
+Using a later article:
+```
+tree -h -L 2 PMC6994851/sections/
+PMC6994851/sections/
+├── [ 128]  0_front
+│   ├── [ 224]  0_journal-meta
+│   └── [ 736]  1_article-meta
+├── [ 256]  1_body
+│   ├── [ 256]  0_introduction
+│   ├── [ 256]  1_methods_and_methodology
+│   ├── [ 224]  2_results
+│   ├── [ 320]  3_discussion
+│   ├── [ 192]  4_conclusion_and_recommenda
+│   └── [ 224]  5_declarations
+├── [ 128]  2_back
+│   ├── [1.1K]  0_ref-list
+│   └── [ 403]  1_ack.xml
+└── [ 288]  3_floats-group
+    ├── [1.8K]  0_table 1.xml
+    ├── [ 323]  1_figure 1.xml
+    ├── [ 316]  2_figure 2.xml
+    ├── [ 317]  3_figure 3.xml
+    ├── [1.3K]  4_table 2.xml
+    ├── [ 314]  5_figure 4.xml
+    └── [ 316]  6_figure 5.xml
+``` 
+The `body` has *non-standard* sections, but they clearly map onto our proposed:
+* introduction
+* methods
+* results
+* discussion
+
+There's another section ("conclusions") which is often conflated with discussion, The final section is complex:
+```
+    └── [ 224]  5_declarations
+│       ├── [  69]  0_title.xml
+│       ├── [ 224]  1_author_contribution_state
+│       │   ├── [  86]  0_title.xml
+│       │   ├── [ 146]  1_p.xml
+│       │   ├── [ 153]  2_p.xml
+│       │   ├── [ 161]  3_p.xml
+│       │   └── [ 196]  4_p.xml
+│       ├── [ 128]  2_funding_statement
+│       │   ├── [  74]  0_title.xml
+│       │   └── [ 184]  1_p.xml
+│       ├── [ 128]  3_competing_interest_statem
+│       │   ├── [  85]  0_title.xml
+│       │   └── [ 104]  1_p.xml
+│       └── [ 128]  4_additional_information
+│           ├── [  79]  0_title.xml
+│           └── [ 114]  1_p.xml
+```
+some are clearly classifiable ("funding statement"), others are not ("additional information").
+
+### `back`
+```
+├── [ 128]  2_back
+│   ├── [1.1K]  0_ref-list
+│   │   ├── [  67]  0_title.xml
+│   │   ├── [ 997]  10_ref.xml
+│   │   ├── [1.1K]  11_ref.xml
+...
+│   │   ├── [ 642]  6_ref.xml
+│   │   ├── [1.0K]  7_ref.xml
+│   │   ├── [1.1K]  8_ref.xml
+│   │   └── [ 786]  9_ref.xml
+│   └── [ 403]  1_ack.xml
+```
+(Note that `tree` sorts them in lexical order). `ack` is thanks and *may* have funder information.
+
+### floats-group
+
+
+
+
+
+
+
