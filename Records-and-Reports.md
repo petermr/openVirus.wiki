@@ -357,7 +357,9 @@ PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha
 - what are you going to do in the next 3 days that helped the team?
 - are you blocked on anything?
 3. Record of last meeting
-4. Miniproject review
+4. nonCov50 data set.
+5. review of (5) miniprojects  (each person to report on their page, resources, pr)
+
 
  
 
