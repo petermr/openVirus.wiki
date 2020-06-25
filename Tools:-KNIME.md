@@ -16,6 +16,8 @@ If you also want to get mails on **help and updates** on KNIME click [here](http
 
 To learn more about the usage of KNIME, visit [this page](https://www.knime.com/learning-hub)
 
+# Setting up the text tags
+TBD
 
 ## Tester Name : Vaishali Arora
 ## Operating System : Windows 10
