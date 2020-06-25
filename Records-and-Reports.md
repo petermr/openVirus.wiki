@@ -357,8 +357,15 @@ PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha
 - what are you going to do in the next 3 days that helped the team?
 - are you blocked on anything?
 3. Record of last meeting
-4. nonCov50 data set.
-5. review of (5) miniprojects  (each person to report on their page, resources, pr)
+4. Priorities:
+- nonCov50 data set.
+- review of (5) miniprojects  (each person to report on their page, resources, progress)
+- widening projects to include 3 new participants
+- review of (5) dictionaries (each owner to report). Discussion of further dictionaries
+- workflow tools (KNIME, Jupyter, ami, etc.). inventory of experience.
+- sectioning (PMR) . `ami section`
+- review of strategy.
+
 
 
  
