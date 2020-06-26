@@ -366,6 +366,47 @@ PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha
 - sectioning (PMR) . `ami section`
 - review of strategy.
 
+### Key Points
+1. Welcome new intern Sana. Brief introduction given about getting started. 
+2. Task assigned to Vanisha, to create a spreadsheet containing all intern names and their project details.
+#### 3. Review of 50 papers
+- discussion about false positives
+- BLIND  assessment of papers
+- Types of papers we all came across- Scientific article/ Abstract only/ Review paper/ Case study, clinical trial or others. 
+- For the miniproject, get 1000 papers , develop a classification scheme to divide papers into categories, so that people can know.
+
+#### 4. CLASSIFICATION:
+- For doing Binary classification , we have to split the data set into-  "training" , "testing" and "validation"  
+- Find a tool like `KNIME`  or  `Keras` 
+- Test your classifier and the improve your algorithm
+- Perform the classification for features (words, data, diagrams) 
+
+5. Review of each intern's miniproject- goals, strategies, progress, queries.
+#### 6. Review of each intern's dictionary:
+- Create a dictionary of your miniproject.
+- create a communal dictionary (builtin)
+- Each dictionary should have  "find ability" , "comprehensiveness" , "syntax" , "maintenance" , "documentation" 
+- Dictionaries can be created using 3 options: copy from authority (such as ISO for country), copy from wikidata, SPARQL, using list of terms.
+- Dictionaries can be found as: inbuilt, contentmine dictionary.
+- Every dictionary should have wiki page (total 8) documented the by intern about about how they created it.
+
+#### 7. SECTIONING:
+- run by `ami section` (automatic) works on PMC papers. It converts JATS-ami->sections
+- 3 sections of paper- front (bibliography, abstract, journal, title, author, DOI), body (intro, background, methods, experimental, discussion), 
+back (funders, admin, ethics, references, citations, acknowledgment) 
+- `ami search` annotates body. we need to use a new approach called 'xpath' - a way of navigating sections in a paper, eg: front/article/title
+
+#### 8. Next tasks:
+- vanisha to create spreadsheet
+- Charles and Sana to come up with an introduction for interns
+- Each intern to begin with building their dictionary and create a wiki page to document their methods and experience.
+- Each intern to update their miniproject wiki page, what you did? , what is your next steps?, what are you blocked on?
+- Perform Binary classification using tools which u prefer
+- Create your corpora of 950 papers 
+
+
+
+
 
 
  
