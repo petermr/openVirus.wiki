@@ -24,6 +24,7 @@ None
 
 ## dictionaries
 * Dictionary funders :   https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml
+* How I created the dictionary? : https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_dictionary.md
 
 # software:
 * `ami` for the creation of dictionary, sectioning for precision.
