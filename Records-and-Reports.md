@@ -401,7 +401,7 @@ back (funders, admin, ethics, references, citations, acknowledgment)
 - Charles and Sana to come up with an introduction for interns
 - Each intern to begin with building their dictionary and create a wiki page to document their methods and experience.
 - Each intern to update their miniproject wiki page, what you did? , what is your next steps?, what are you blocked on?
-- Perform Binary classification using tools which u prefer
+- Perform Binary classification using tools which you prefer
 - Create your corpora of 950 papers 
 
 
