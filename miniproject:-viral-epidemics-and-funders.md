@@ -20,7 +20,12 @@ None
 
 ## corpora:
 * Initial Commmunal Corpus named `Epidemic50noCov `for 50 articles.
-* Next, a new corpus of 950 articles using the Dictionary funders.
+* Next, a new corpus of **950 articles** using the Dictionary funders.
+* Downloaded the corpus of 838 articles using getpapers with the syntax:
+
+  ` getpapers -q "Funders in Viral epidemics" -p -k 950 -o mycorpus`
+
+
 
 ## dictionaries
 * Dictionary funders :   https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml
