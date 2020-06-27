@@ -214,7 +214,7 @@ some are clearly classifiable ("funding statement"), others are not ("additional
 
      `ami -p project section`
 * This will create a **subfolder** of sections in each **folder** of the scientific paper which is there in your directory.
-* Open the folder 'sections' and you will get subfolders as - Front, Body, Back, etc.
+* Open the folder 'sections' and you will get subfolders as - Front, Body, Back, floats group etc.
 * This completes the sectioning part of your Cproject.
 
 ### Issues:
