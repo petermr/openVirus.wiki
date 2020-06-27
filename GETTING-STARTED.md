@@ -9,7 +9,7 @@ This is the first place that we will direct newcomers to. Let's make sure it lin
 * paper for Wiki Journal https://en.wikiversity.org/wiki/WikiJournal_Preprints/Aggregation_of_scholarly_publications_and_extracted_knowledge_on_COVID19_and_epidemics
 
 
-# how we are doing it
+# How we are doing it
 * talk (2020-05) https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses slides 9-16
 
 
