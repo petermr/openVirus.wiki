@@ -450,7 +450,7 @@ The tool was used to retrieve 200 papers on the topic, 'viral epidemics' with th
 1. Installation of `Node.Js`
 Reference :https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
 
-2. Installation of `getpapers`
+2. Installation of `getpapers`=
 Reference :https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
 
 ### Test of installation:
@@ -531,11 +531,58 @@ getpapers -q viral epidemics -k 50 -o viral epidemics -x -p
 
 
 
+# Tester 7
 
+   ### NAME 
+SANA SAIFI
+
+   ### OPERATING SYSTEM 
+WINDOWS 10
+
+##  INSTALLATION PROCESS
+   
+   ### 1.Installation of `nvm-windows`
+
+ SOURCE:https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
+
+A. Scroll and go on section **Software Installation**. And click on the appropriate link, depending on your Operating system.
+
+B. Go to download page (https://github.com/coreybutler/nvm-windows/releases) & download latest version of `nvm-setup.zip`.
+
+c. Run the file and install it in your windows.
+
+
+  ### 2. Installation of `getpapers`
+
+SOURCE: https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
  
+### 3.Test of Installation
+A. Run the command `getpapers` in the command prompt.
+B. Various usage options are displayed with their meanings.
+
+### 4.Installation of `getpapers`
+Successful
+
+**4 warnings
+2 errors**
 
 
+##  `GETPAPERS`
 
+   1. Why we are using?
+
+To download n numbers of research paper from an open source.
+   
+   2. How to use?
+### TEST 
+To download 100 pdfs/ .xml files on viral epidemics,
+
+ open the command prompt and 
+
+type the syntax `getpapers -q viral epidemics -k 100 -o viral epidemics -x -p`
+
+**Downloaded 77 files out of 100 from open source under the directory of Viral Epidemics.**
+  
 
 
 
