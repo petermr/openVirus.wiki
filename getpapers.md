@@ -571,7 +571,7 @@ Successful
 
    1. Why we are using?
 
-To download n numbers of research paper from an open source.
+To search query on a specified task and download n numbers of research paper from an open source.
    
    2. How to use?
 ### TEST 
