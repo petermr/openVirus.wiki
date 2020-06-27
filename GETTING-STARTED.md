@@ -2,7 +2,7 @@
 
 This is the first place that we will direct newcomers to. Let's make sure it links to all the right places.
 
-# overview.
+# Overview.
 ## what/why we are doing
 * overview 2020-06 OpenPub talk
 (https://github.com/petermr/openVirus/wiki/What-is-openVirus%3F-(OpenPublishingTalk))
@@ -15,6 +15,7 @@ This is the first place that we will direct newcomers to. Let's make sure it lin
 
 
 # Tools/Resources in rough order of use.
+
 # Europe PubMedCentral
 <need links to tutorial material here and on TIGR2ESS>
 
