@@ -203,7 +203,22 @@ some are clearly classifiable ("funding statement"), others are not ("additional
 "float"s are chunks that don't fit into reading order, normally tables and figures. `ami section` will move floats to a special area `floats-group` although this is often provided by JATS.
 
 
+## Tester 1: Vaishali Arora
 
+* Sectioning of the dataset is usually done for greater precision.
+* To download a corpus of 50 articles in XML format in the directory project.
+* Open the Command Prompt and give the syntax: 
+
+    `getpapers -q "Viral epidemics" -o project -f mycorpus/log.txt -k 50 -x -p`
+* To divide the content of your papers into sections, again open the Command Prompt and give the syntax: 
+
+     `ami -p project section`
+* This will create a **subfolder** of sections in each **folder** of the scientific paper which is there in your directory.
+* Open the folder 'sections' and you will get subfolders as - Front, Body, Back, etc.
+* This completes the sectioning part of your Cproject.
+
+### Issues:
+* Make sure that you have no spaces in your directory name as this will break the path of your command. eg. It can be My_project not My project
 
 
 
