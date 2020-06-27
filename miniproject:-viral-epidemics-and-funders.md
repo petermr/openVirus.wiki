@@ -41,7 +41,7 @@ None
    * To divide the content of your papers into sections, again open the Command Prompt and give the syntax: 
              `ami -p miniproject section`
    * This will create a subfolder of sections in each folder of the scientific paper which is there in your directory.
-   * Open the folder **sections**, you will get **subfolders** as - Front, Body, Back  
+   * Open the folder **sections**, you will get **subfolders** as - Front, Body, Back, etc. 
    * This completes the sectioning part of my project.
 2. `KNIME` for machine learning and data mining.
 3. `R` for analysis and to display the results graphically.
