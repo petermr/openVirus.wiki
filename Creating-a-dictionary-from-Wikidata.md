@@ -28,7 +28,7 @@ We'll take "funders" .
 * Just do the related search and Click on 'Show Query', this has built a SPARQL Query for you. eg. in my case, the property is Crossref Funder ID and the value I chose is 'any' as each funder has a different value so in order to create a list of funders, I cannot choose a single value for the same.
 * Set the limit of your results, it is by default 20, you can change it by clicking on to 'Query Options', I changed it to 20000 and got 13442 results.
 * Go to Search results: You will get a list of the items which you are searching for.
-* You can download the list by clicking on to 'Download', I downloaded it in .json format and got the results as:
+* You can download the list by clicking on to 'Download', I downloaded it in .json format and converted it to .html and got the results as:
 https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders%20SPARQL.html  
 * Reference TUTORIAL : https://www.youtube.com/watch?v=kJph4q0Im98
 
