@@ -32,7 +32,13 @@ None
 * How I created the dictionary? : https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_dictionary.md
 
 # software:
-* `ami` for the creation of dictionary, sectioning for precision.
+1. `ami` for the creation of dictionary, sectioning for precision:**
+   * To download my corpus of 950 articles in XML format in the directory miniproject.
+   * Open the Command Prompt and give the syntax:  `getpapers -q "Funders in viral epidemics" -o miniproject -f mycorpus/log.txt -k 950 -x -p`
+   * To divide the content of your papers into sections, again open the Command Prompt and give the syntax: `ami -p miniproject section`
+   * This will create a subfolder of sections in each folder of the scientific paper which is there in your directory.
+   * Open the folder **sections**, you will get **subfolders** as - Front, Body, Back  
+   * This completes the sectioning part of my project.
 * `KNIME` for machine learning and data mining.
 * `R` for analysis and to display the results graphically.
 
