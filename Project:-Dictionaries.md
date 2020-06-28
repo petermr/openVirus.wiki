@@ -48,3 +48,11 @@ Main use is in-jar resources. The distributed syntax works in `ami search` but i
 
 ***
 
+
+### Testing amidict 
+Tester: Ambreen H
+
+1. Tested `amidict` to create the country dictionary
+2. Dictionary creation successful
+3. Detailed report: https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_dict.md
+
