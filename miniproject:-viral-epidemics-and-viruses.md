@@ -10,10 +10,12 @@ Kareena Singh
 - To achieve the target  “Which viruses are reported as being involved in causing viral epidemics?” 
 - For better understanding, not all viruses are infectious and may lead to an epidemic or a pandemic for that matter. There are few viruses that have been reported as being involved in a viral epidemic, whereas few are not. The goal is to find out which viruses can cause or have caused an epidemic. 
 #### Methodology
-1. We shall begin with creating Dictionaries 
-2. Conduct Binary Classification of papers 
-3. Followed by Sectioning 
-4. Identify and extract entities. 
+- To create Dictionary on viruses from scratch. (viruses not builtin ami dictionary) 
+- To download a corpus of 1000 articles using `getpapers` on viruses that cause viral epidemics.
+- To run `ami search` for the viruses dictionary. 
+- To perform Binary Classification of papers using `KNIME`  
+- To do Sectioning of the papers using `ami section` 
+- To Identify and extract entities and display the data. 
 
 ## corpora
 - Initially the communal corpus called `epidemic50noCov` of 50 articles on viral epidemics will be created.
@@ -24,9 +26,13 @@ Kareena Singh
 a test dictionary was created on human viruses to begin with. https://github.com/petermr/openVirus/blob/master/dictionaries/test/virus.xml
 
 ## Software/ Tool set required
-- Use of `ami`/SPARQL with `amidict` tool for creating dictionaries. See https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
+- Use of `getpapers` for downloading a corpus of 950 articles from PubMedCentral. See https://github.com/petermr/openVirus/wiki/getpapers
 
-- Using `amisearch` for downloading papers on viruses. See https://github.com/petermr/openVirus/wiki/How-ami-search-works
+- Use of `ami`/SPARQL with `amidict` tool for creating dictionary on viruses. See https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
+
+- Using `amisearch` for  testing the virus dictionary. See https://github.com/petermr/openVirus/wiki/ami-search and https://github.com/petermr/openVirus/wiki/How-ami-search-works
+
+- Using `ami section` to split a document in a `Ctree` into sections (front, body, back). See https://github.com/petermr/openVirus/wiki/ami:section
 
 - Data analysis using `KNIME`. `KNIME` allows users to visually create data flows (or pipelines), selectively execute some or all analysis steps, and later inspect the results, models, using interactive widgets and views.
 See https://github.com/petermr/openVirus/wiki/Tools:-KNIME
@@ -46,6 +52,7 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 
 ## Progress made: 
 1. Analysis of the 50 papers of communal corpus `epidemic50noCov` and displayed in the form of a spreadsheet. 
+2. Downloaded a corpus of 1000 articles on viruses using `getpapers`
 
 
 ## Constraints
