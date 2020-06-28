@@ -52,6 +52,7 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 
 ## Progress made: 
 1. Analysis of the 50 papers of communal corpus `epidemic50noCov` and displayed in the form of a spreadsheet. 
+2. Sectioning of the 50 papers using `ami section`  
 2. Downloaded a corpus of 1000 articles on viruses using `getpapers`
 
 
