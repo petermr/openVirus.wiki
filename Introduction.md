@@ -24,3 +24,7 @@ https://github.com/petermr/openVirus/wiki/getpapers
 2.**AMI**
 
 https://github.com/petermr/ami3/blob/master/INSTALL.md
+
+3.**Dictionaries**
+https://github.com/petermr/openVirus/wiki/Dictionaries:-Overview
+
