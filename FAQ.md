@@ -211,3 +211,22 @@ TBD
 ## How can a dictionary be modified?
 
 A dictionary can be created, read, updated or deleted using the standard CRUD operations. There are many ways to perform these operations, one of the simplest is by using Excel spreadsheets
+
+
+## How Can I Join OpenVirus Community?
+**Pre-Requisites** required for joining 
+
+• Basic Coding Skills
+
+• Access to www
+
+• Logical Thinking
+
+• Good Communication
+
+• Consistency
+
+**WHOM TO CONTACT**
+
+Dr. PETER MURRAY-RUST pm286@cam.ac.uk 
+ Dr. GITANJALI YADAV gy@nipgr.ac.in
