@@ -8,7 +8,7 @@
  1. The goal is to find out "the drugs which are used to treat viral diseases and their local name in different countries "
  2. Insight many drugs has been reported that they are used to "treat only the symptoms caused by viral infection or diseases than viral infection". In an account of it studying the purpose of drugs and their drugs action.    
 
-**Methodology**
+**Methodology :**
  1. Creating dictionaries 
  2. Binary classification
  3. Sectioning 
