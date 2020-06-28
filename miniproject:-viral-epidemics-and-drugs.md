@@ -17,7 +17,7 @@
 
 ## corpora
  * To begin with the communal corpus called `epidemic50noCov `of 50 articles of viral epidemics has been created.
- * Later expanding the search a new corpus consisting of 950 papers and then shall be created using the virus dictionary.
+ * Later expanding the search a new corpus consisting of 950 papers and then shall be created using the drugs dictionary.
 
 ## dictionaries
   Drugs dictionary a test dictionary was created with list of 10 viral drugs list.
