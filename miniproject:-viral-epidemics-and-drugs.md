@@ -26,7 +26,7 @@ reference: https://github.com/petermr/openVirus/blob/master/dictionaries/test/Dr
 ## software
  * ami for dictionaries and sectioning. 
  * ami/SPARQL for the creation of dictionaries.
- * Python, R related software for data analysis. 
+ * `Python`, R related software for data analysis. 
 
 ## constraints
 These are pharmaceutical drugs with INN names, not biologic or natural. 
