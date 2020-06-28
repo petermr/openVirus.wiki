@@ -1,4 +1,4 @@
- ##  INTRODUCTION FOR THE NEWCOMERS
+ ##  WELCOME NEWCOMERS!
 
 We, a team welcome you all in the Project **KNOWLEDGE EXTRACTION FROM LITERATURE**.
 Here, we all will be reading and creating pages which will be accessible and will be a open source to all.
@@ -6,6 +6,7 @@ Here, we all will be reading and creating pages which will be accessible and wil
 ### GENERAL INSTRUCTIONS 
 
 Dear Volunteer,
+
 Thank you for joining the volunteer OpenVirus project, run jointly by NIPGR and ContentMine. The goal is to develop tools to find knowledge about viral epidemics (not just COVID-19) in the scientific literature. Hopefully some of this will be useful to citizens round the world including students, teachers, policymakers, companies, health care professionals... 
 
 You're joining us for a few weeks (4, 8, half a year). There's not much a single scientist can do in that time.
