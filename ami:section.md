@@ -222,4 +222,55 @@ some are clearly classifiable ("funding statement"), others are not ("additional
 
 
 
+***
+
+## Test 2 
+**Beta tester:** Ambreen H
+
+An attempt was made to split all full-length papers (in `XML `format) within a directory into sections
+1. 20 papers were downloaded into an output directory in XML format using `getpapers` : `getpapers -q "viral epidemics" -o sectioning\project -k 20 -x -p`
+
+2. 17 full-length articles could be retrieved using this query
+
+3. The directory _project_ was next used as an input directory for `ami section` : `ami -p sectioning\project section`
+
+4. Successful query execution with a few warnings. These warnings were generated for all papers where clear element tags were unavailable eg. papers with no subsections for introduction, methodology etc.
+``` 
+Generic values (AMISectionTool)
+================================
+-v to see generic values
+
+Specific values (AMISectionTool)
+================================
+xslt                    null
+boldSections            false
+extract                 [table, fig, supplementary]
+sectionList             [AUTO]
+sectiontype             XML
+summaryList             []
+write                   true
+
+AMISectionTool cTree: PMC3561042
+AMISectionTool cTree: PMC6517453
+
+no class for: journal-subtitle
+0    [main] WARN  org.contentmine.norma.sections.JATSFactory  - Unknown JATS Span journal-subtitle
+0 [main] WARN org.contentmine.norma.sections.JATSFactory  - Unknown JATS Span journal-subtitle
+JATSElement untagged element: isbn
+JATSElement untagged element: isbn
+AMISectionTool cTree: PMC7120695
+JATSElement untagged element: isbn
+AMISectionTool cTree: PMC7300792 ...
+
+```
+
+5. **Query results**:
+* Each full-length research paper successfully sectioned as indicated above
+* Review articles sectioned as per subheadings within the article
+
+
+
+
+
+
 
