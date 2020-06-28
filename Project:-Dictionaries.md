@@ -45,11 +45,11 @@ Main use is in-jar resources. The distributed syntax works in `ami search` but i
 * `virus` (vertebrate) (Kareena)
 * `drugs` (Rajan)
 * `funders` (PMR)
-
 ***
 
 
-### Testing amidict 
+
+## Testing amidict 
 **Tester:** Ambreen H
 
 **Dictionary:** `country`
