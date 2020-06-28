@@ -3,34 +3,35 @@
 While downloading dictionaries from SPARQL the XML document downloaded has each column as a separate element and not as an attribute within the element tag. Will this format work for ami search or is there a way to change it to the one required for ami search? I used SPARQL to get all relevant information regarding countries including abbreviations, synonyms, URL, country code etc which is not available in the country dictionary in ami. Downloaded dictionary for reference: https://github.com/petermr/openVirus/blob/master/dictionaries/test/country_wikidata.xml.xml
 
 eg: 
-> <?xml version='1.0' encoding='UTF-8'?>
-> <sparql xmlns='http://www.w3.org/2005/sparql-results#'>
-> 	<head>
-> 		<variable name='wikidata'/>
-> 		<variable name='wikidataLabel'/>
-> 		<variable name='wikipedia'/>
-> 		<variable name='wikidataAltLabel'/>
-> 		<variable name='synonyms'/>
-> 	</head>
-> 	<results>
-> 		<result>
-> 			<binding name='wikidata'>
-> 				<uri>http://www.wikidata.org/entity/Q16</uri>
-> 			</binding>
-> 			<binding name='synonyms'>
-> 				<literal>🇨🇦</literal>
-> 			</binding>
-> 			<binding name='wikipedia'>
-> 				<uri>https://en.wikipedia.org/wiki/Canada</uri>
-> 			</binding>
-> 			<binding name='wikidataLabel'>
-> 				<literal xml:lang='en'>Canada</literal>
-> 			</binding>
-> 			<binding name='wikidataAltLabel'>
-> 				<literal xml:lang='en'>CA, ca, CDN, can, CAN, British North America, 🇨🇦, Dominion of Canada</literal>
-> 			</binding>
-> 		</result>
-
+```
+<?xml version='1.0' encoding='UTF-8'?>
+<sparql xmlns='http://www.w3.org/2005/sparql-results#'>
+	<head>
+		<variable name='wikidata'/>
+		<variable name='wikidataLabel'/>
+		<variable name='wikipedia'/>
+		<variable name='wikidataAltLabel'/>
+		<variable name='synonyms'/>
+	</head>
+	<results>
+		<result>
+			<binding name='wikidata'>
+				<uri>http://www.wikidata.org/entity/Q16</uri>
+			</binding>
+			<binding name='synonyms'>
+				<literal>🇨🇦</literal>
+			</binding>
+			<binding name='wikipedia'>
+				<uri>https://en.wikipedia.org/wiki/Canada</uri>
+			</binding>
+			<binding name='wikidataLabel'>
+				<literal xml:lang='en'>Canada</literal>
+			</binding>
+			<binding name='wikidataAltLabel'>
+				<literal xml:lang='en'>CA, ca, CDN, can, CAN, British North America, 🇨🇦, Dominion of Canada</literal>
+			</binding>
+		</result>
+```
 **PMR:** You can use the existing dictionary for ami search at present, but the dictionary itself has many shortcomings and needs extensive editing. See https://github.com/petermr/ami3/blob/master/src/main/resources/org/contentmine/ami/plugins/dictionary/country.xml
 
 Because of that, and because almost all the content for country will be in Wikidata , SPARQL will give a better dictionary. I will write an amidict tool to convert the SPARQL output to amidict format.
