@@ -10,23 +10,23 @@
 
 **Methodology**
  1. Creating dictionaries 
- 2.Binary classification
- 3.Sectioning 
- 4.Finding local drugs in countries 
- 5.Drug action
+ 2. Binary classification
+ 3. Sectioning 
+ 4. Finding local drugs in countries 
+ 5. Drug action
 
 ## corpora
- 1.To begin with the communal corpus called epidemic50noCov of 50 articles on viral epidemics will be created.
- 2.Later expanding the search a new corpus consisting of 950 papers and then shall be created using the virus dictionary.
+ * To begin with the communal corpus called epidemic50noCov of 50 articles on viral epidemics will be created.
+ * Later expanding the search a new corpus consisting of 950 papers and then shall be created using the virus dictionary.
 
 ## dictionaries
   Drugs dictionary a test dictionary was created with list of 10 viral drugs list.
 reference: https://github.com/petermr/openVirus/blob/master/dictionaries/test/Drugs.xml 
 
 ## software
- ami for dictionaries and sectioning. 
- ami/SPARQL for the creation of dictionaries.
- Python, R related software for data analysis. 
+ * ami for dictionaries and sectioning. 
+ * ami/SPARQL for the creation of dictionaries.
+ * Python, R related software for data analysis. 
 
 ## constraints
-These are pharmaceutical drugs with INN names, not biologics or natural. 
+These are pharmaceutical drugs with INN names, not biologic or natural. 
