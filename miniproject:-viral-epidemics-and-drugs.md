@@ -1,17 +1,32 @@
 # What drugs are used in viral epidemics?
-
 ## owner: 
-Rajan
+**Pruthiv Rajan**
 ## collaborators:
 
 ## miniproject summary
-<proposed activities and outcomes> . 10-20 lines 
+**Objective :**
+ 1. The goal is to find out "the drugs which are used to treat viral diseases and their local name in different countries "
+ 2. Insight many drugs has been reported that they are used to "treat only the symptoms caused by viral infection or diseases than viral infection". In an account of it studying the purpose of drugs and their drugs action.    
+
+**Methodology**
+ 1. Creating dictionaries 
+ 2.Binary classification
+ 3.Sectioning 
+ 4.Finding local drugs in countries 
+ 5.Drug action
 
 ## corpora
+ 1.To begin with the communal corpus called epidemic50noCov of 50 articles on viral epidemics will be created.
+ 2.Later expanding the search a new corpus consisting of 950 papers and then shall be created using the virus dictionary.
 
 ## dictionaries
+  Drugs dictionary a test dictionary was created with list of 10 viral drugs list.
+reference: https://github.com/petermr/openVirus/blob/master/dictionaries/test/Drugs.xml 
 
 ## software
+ ami for dictionaries and sectioning. 
+ ami/SPARQL for the creation of dictionaries.
+ Python, R related software for data analysis. 
 
 ## constraints
 These are pharmaceutical drugs with INN names, not biologics or natural. 
