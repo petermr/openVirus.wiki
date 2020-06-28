@@ -16,7 +16,7 @@
  5. Drug action
 
 ## corpora
- * To begin with the communal corpus called epidemic50noCov of 50 articles on viral epidemics will be created.
+ * To begin with the communal corpus called `epidemic50noCov `of 50 articles on viral epidemics will be created.
  * Later expanding the search a new corpus consisting of 950 papers and then shall be created using the virus dictionary.
 
 ## dictionaries
@@ -24,9 +24,9 @@
 reference: https://github.com/petermr/openVirus/blob/master/dictionaries/test/Drugs.xml 
 
 ## software
- * ami for dictionaries and sectioning. 
- * ami/SPARQL for the creation of dictionaries.
- * `Python`, R related software for data analysis. 
+ * `ami `for dictionaries and sectioning. 
+ * `ami/SPARQL` for the creation of dictionaries.
+ * `Python`, `R `related software for data analysis. 
 
 ## constraints
 These are pharmaceutical drugs with INN names, not biologic or natural. 
