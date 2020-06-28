@@ -19,7 +19,7 @@ Kareena Singh
 
 ## corpora
 - Initially the communal corpus called `epidemic50noCov` of 50 articles on viral epidemics will be created.
-- After analyzing the above corpus, we shal later come up with own individual corpus consisting of 200 papers. It shall be created using the virus dictionary.
+- After analyzing the above corpus, we shal later come up with own individual corpus consisting of 950 papers. It shall be created using the virus dictionary.
 
 ## dictionaries
 - virus dictionary
