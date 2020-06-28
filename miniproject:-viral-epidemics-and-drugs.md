@@ -16,7 +16,7 @@
  5. Drug action
 
 ## corpora
- * To begin with the communal corpus called `epidemic50noCov `of 50 articles on viral epidemics will be created.
+ * To begin with the communal corpus called `epidemic50noCov `of 50 articles of viral epidemics has been created.
  * Later expanding the search a new corpus consisting of 950 papers and then shall be created using the virus dictionary.
 
 ## dictionaries
