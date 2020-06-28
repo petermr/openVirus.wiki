@@ -26,5 +26,8 @@ https://github.com/petermr/openVirus/wiki/getpapers
 https://github.com/petermr/ami3/blob/master/INSTALL.md
 
 3.**Dictionaries**
+
 https://github.com/petermr/openVirus/wiki/Dictionaries:-Overview
 
+### Example workflow
+https://github.com/petermr/openVirus/wiki/Are-face-masks-valuable%3F-A-tutorial-study
