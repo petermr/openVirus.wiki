@@ -15,28 +15,7 @@ The main documentation is on the Wiki - see the sidebar. https://github.com/pete
 
 # How Can I Help?
 
-Take a look at the [project README](https://github.com/petermr/openVirus/blob/master/README.md) and the [How Can I Help](https://github.com/petermr/openVirus/wiki/FAQ#what-help-do-you-want) section of the FAQ, and jump in!
+Take a look at the [project README](https://github.com/petermr/openVirus/blob/master/README.md) and the [How Can I Help](https://github.com/petermr/openVirus/wiki/FAQ#what-help-do-you-want) section of the FAQ
 
 Feel free to raise issues or ask questions on the project [issue tracker](https://github.com/petermr/openVirus/issues).
 
-# JOIN US!
-
-Keep learning while working with us.
-   
-**How To Connect** : send you CV right away to
-
- ‣ Dr. PETER MURRAY-RUST `pm286@cam.ac.uk`
- ‣ Dr. GITANJALI YADAV    `gy@nipgr.ac.in`
-    
-**Pre-Requisites** :  
- 
-• Basic Coding Skills    
-     
-• Access to www
-
-• Logical Thinking
-
-• Good Communication 
-
-• Consistency 
-                   
