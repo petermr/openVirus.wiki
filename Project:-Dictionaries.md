@@ -50,7 +50,9 @@ Main use is in-jar resources. The distributed syntax works in `ami search` but i
 
 
 ### Testing amidict 
-Tester: Ambreen H
+**Tester:** Ambreen H
+
+**Dictionary:** `country`
 
 1. Tested `amidict` to create the country dictionary
 2. Dictionary creation successful
