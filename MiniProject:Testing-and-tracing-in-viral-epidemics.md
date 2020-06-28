@@ -1,0 +1,34 @@
+### Miniproject: 
+Testing and tracing in viral epidemics
+
+### Owner:
+Vanisha Arora
+
+### Collaborators:
+None
+
+### Summary:
+The project aims to extract the information about various "Tests" to diagnose the viral infections during the epidemic and also to encircle the ways to prevent its further spread.
+
+### Objective:
+This miniproject is based on extracting information about testing and tracing done in the viral epidemics.
+
+### Methodology:
+1.Conduct binary classification on communal corpus "Epidemic50noCov" and create a spreadsheet.
+
+2.Creating dictionaries for the project by searching for the test names for virus diagnosis.
+
+3.Dictionary:Testing and tracing Dictionary
+( https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml )
+
+### Softwares used:
+1.`AMI `for creating and sectioning dictionaries.
+
+2.`KNIME` for data extraction and Binary classification.
+
+3.`KNIME, R` for analysis.
+
+ 
+
+
+
