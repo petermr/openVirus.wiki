@@ -19,7 +19,8 @@ Take a look at the [project README](https://github.com/petermr/openVirus/blob/ma
 
 Feel free to raise issues or ask questions on the project [issue tracker](https://github.com/petermr/openVirus/issues).
 
-# JOIN OUR TEAM!
+# How Can I join OpenVirus Community?
+
 Keep learning while working with us.
    
 **How To Connect** : send you CV right away to
