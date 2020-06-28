@@ -22,6 +22,7 @@
 ## dictionaries
   Drugs dictionary a test dictionary was created with list of 10 viral drugs list.
 reference: https://github.com/petermr/openVirus/blob/master/dictionaries/test/Drugs.xml 
+**(PMR: what is the provenance? there are many more antiviral drugs)**
 
 ## software
  * `ami `for dictionaries and sectioning. 
