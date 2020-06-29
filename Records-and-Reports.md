@@ -404,6 +404,26 @@ back (funders, admin, ethics, references, citations, acknowledgment)
 - Perform Binary classification using tools which you prefer
 - Create your corpora of 950 papers 
 
+### Meeting Record 9
+
+#### Date 
+29th June 2020
+
+#### Participants
+PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha+Sana
+
+#### Agenda
+- Allocation of regular responsibilities
+- record of last meeting
+- Standup by each intern
+- dictionaries. Please report on 7 public facing dictionaries, especially the core 5 (which INYAS will use) .  country, disease, drugs, viruses, funders.
+- noncov50 dataset. Report any ongoing problems
+- miniprojects . Please report public facing project pages.
+- brief review of workflow
+- brief review of sectioning (PMR)
+- review of strategy.
+- multilingual dictionaries (Hindi?)
+
 
 
 
