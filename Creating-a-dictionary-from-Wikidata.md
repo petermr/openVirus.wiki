@@ -29,7 +29,8 @@ We'll take "funders" .
 * Just do the related search and Click on 'Show Query', this has built a SPARQL Query for you. eg. in my case, the property is Crossref Funder ID (P3153).
 * Set the limit of your results, it is by default 20, you can change it by clicking on to 'Query Options', I changed it to 20000 and got 13442 results.
 * Go to 'Search results': You will get a list of the items which you are searching for.
-* Go to 'link' and then 'SPARQL endpoint'and it's done.
+* Go to 'link' and then 'SPARQL endpoint' and it's done.
+* The dictionary created is : https://github.com/petermr/openVirus/blob/master/dictionaries/funders/sparql%20(4)
 
 * Reference TUTORIAL for creating queries : https://www.youtube.com/watch?v=kJph4q0Im98
 
