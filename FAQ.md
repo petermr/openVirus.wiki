@@ -68,6 +68,8 @@ We can't answer medical and personal questions! But we *can* help search the lit
 
 We try to index everything to Wikidata.org (the data extracted from Wikipedia with a lot more added). Here's "coronavirus" in 96 languages (bottom of page https://www.wikidata.org/wiki/Q82069695) and here's "cough" with 99 languages. So when we annotate pages with Wikidata there's a good chance that yours will be linked.
 
+We are experimenting with adding Hindi equivalents to our dictionaries, using the links in Wikidata.
+
 We also expect to download and extract ES and PT shortly when we start indexing Redalyc. For that we'll need native language speakers. Tasks include: processing of diacritics, creation of stopwords and vocabularies (probably open available), knowledge of phrases, sentence structure, punctuation, synonymy, etc.
 
 ## What about copyright?
