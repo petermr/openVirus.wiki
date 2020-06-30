@@ -58,3 +58,9 @@ Main use is in-jar resources. The distributed syntax works in `ami search` but i
 2. Dictionary creation successful
 3. Detailed report: https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_dict.md
 
+**Tester 2** : Lakshmi Devi Priya
+
+### Dictionary : Disease
+
+* `Disease` dictionary was successfully created using `amidict`.
+* The steps followed on creation of dictionary using `amidict` is at https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_dict.md
