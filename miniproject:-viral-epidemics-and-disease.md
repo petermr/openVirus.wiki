@@ -22,7 +22,7 @@ Priya
 * Later a corpus of 950 articles will be created.
 
 ## dictionaries
-* Disease
+* Disease (https://github.com/petermr/openVirus/tree/master/dictionaries/diseases)
 
 ## software
 * `AMI` for creating and using dictionaries, sectioning.
@@ -35,4 +35,4 @@ Priya
 ## Progress done
 1. The 50 articles in communal corpus `epidemic50noCov` were binary classified manually and a spreadsheet was developed.
 2. The corpus was sectioned using `ami section` using reference from https://github.com/petermr/openVirus/wiki/ami:section.
-3. A corpus of `950` articles regarding specific viral epidemics was created using `getpapers`.
+3. `getpapers` was used to create a corpus of `950` articles regarding human viral epidemics(expect COVID-19) by the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o disease_mp -f ve/log.txt -k 955 -x -p`. XML -`954` files & PDF -`913` files were created.
