@@ -584,5 +584,38 @@ type the syntax `getpapers -q viral epidemics -k 100 -o viral epidemics -x -p`
 **Downloaded 77 files out of 100 from open source under the directory of Viral Epidemics.**
   
 
+## Tester 8: Zeyang Charles Li
 
+## Operating system: **macOS Mojave 10.14.1**
 
+Followed instructions in https://github.com/blahah/installing-node-tools#macos
+
+Successfully installed Xcode but nvm installation showed problems.
+
+Typed in 
+
+`curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.30.1/install.sh | bash`
+
+cURL command was built in so it did not show any errors, but if your mac system did not have cURL built in then you need to add cURL command first, using
+
+`sudo apt-get install curl`
+
+However it shows error of failed connection to url in previous line (Error 1 in shared folder)
+
+Then I copy and pasted the whole content in https://raw.githubusercontent.com/creationix/nvm/v0.30.1/install.sh to terminal, without the curl command. This ensures the nvm file to be downloaded but it did not find a profile. (Error 2)
+
+So a profile is needed prior to downloading nvm
+
+`touch ~/.bash_profile` 
+
+This creates a profile for nvm and then we can copy & paste content in https://raw.githubusercontent.com/creationix/nvm/v0.30.1/install.sh to run nvm installation again.
+
+After following the instructions on terminal, you can test nvm by
+
+`nvm --version`
+
+which should says the current version of nvm installed on your computer (Final in shared folder)
+
+### Folder of error screenshots
+
+https://drive.google.com/drive/folders/1d3PJM-bpBco0kmeyTB-kG3FTP-XDpciL?usp=sharing
