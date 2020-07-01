@@ -42,6 +42,8 @@ Users can face various problems during the installation process of `getpapers`. 
 ### Usage problems
 For users facing any usage problems in `getpapers` they can create an issue regarding the same or may refer the existing ones.
 
+For users using macOS X or higher, a profile needs to be created before downloading nvm. See Tester 8: Charles Li's section.
+
 #### Windows
 
 ### More examples
@@ -614,7 +616,7 @@ After following the instructions on terminal, you can test nvm by
 
 `nvm --version`
 
-which should says the current version of nvm installed on your computer (Final in shared folder)
+which should say the current version of nvm installed on your computer (Final in shared folder)
 
 ### Folder of error screenshots
 
