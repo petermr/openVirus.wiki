@@ -13,8 +13,10 @@ Python is an interpreted, high-level, general-purpose programming language. It i
 *  Machine Learning techniques: _TensorFlow, Keras, NLP_
 
 ## Installation
-*  The simplest way is to use python using Anaconda which is a free and open-source distribution of the Python and R programming languages for scientific computing, that aims to simplify package management and deployment (https://www.anaconda.com/products/individual) 
-* Python can then be used within the `Jupyter Notebook` 
+*  The simplest way is to use python using Anaconda
+
+**Anaconda**
+Anaconda is a free and open-source distribution of the Python and R programming languages for scientific computing, that aims to simplify package management and deployment (https://www.anaconda.com/products/individual). Python can then be used within the `Jupyter Notebook` 
 
 **Keras**
 Keras is an open-source neural network library written in Python. Keras is compact, easy to learn, a high-level Python library runs on top of the TensorFlow framework. 
