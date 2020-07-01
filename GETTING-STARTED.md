@@ -6,6 +6,8 @@ This is the first place that we will direct newcomers to. Let's make sure it lin
 ## what/why we are doing
 * overview 2020-06 OpenPub talk
 (https://github.com/petermr/openVirus/wiki/What-is-openVirus%3F-(OpenPublishingTalk))
+* slides from PMR
+https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses
 * paper for Wiki Journal https://en.wikiversity.org/wiki/WikiJournal_Preprints/Aggregation_of_scholarly_publications_and_extracted_knowledge_on_COVID19_and_epidemics
 
 
