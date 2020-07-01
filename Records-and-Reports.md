@@ -424,6 +424,14 @@ PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha+Sana
 - review of strategy.
 - multilingual dictionaries (Hindi?)
 
+#### Key Points
+- Preparing introduction for INYAS interns (getting started)
+- To create wiki tool of `ami dict` for creating dictionaries
+- To create SPARQL wiki tool for extracting wikidata search attributes
+- Discussion on false positives and how they can be classified during binary classification
+- Review of each intern's dictionary. Each one to create their dictionary's own wiki page. Assigned Ambreen as maintainer of index of dictionaries.
+- Review of each intern's miniproject wiki page. Display your corpus of 950 articles on github. (to be continued.) 
+
 
 
 
