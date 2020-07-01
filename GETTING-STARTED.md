@@ -17,7 +17,13 @@ This is the first place that we will direct newcomers to. Let's make sure it lin
 # Tools/Resources in rough order of use.
 
 # Europe PubMedCentral
-<need links to tutorial material here and on TIGR2ESS>
+See https://github.com/petermr/tigr2ess/tree/master/epmcSearches which show how to use
+EPMC. It's about plants, but you can use virus terms instead. Try searching for:
+* face mask
+* viral epidemic
+* antiviral drug
+This will show you how much information there is! It will feel overwhelming. Our task is to 
+use software to help narrow the searches and explain the results.
 
 # getpapers
 https://github.com/petermr/openVirus/wiki/getpapers
