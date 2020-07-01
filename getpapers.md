@@ -590,6 +590,8 @@ type the syntax `getpapers -q viral epidemics -k 100 -o viral epidemics -x -p`
 
 ## Operating system: **macOS Mojave 10.14.1**
 
+### Node.js installation
+
 Followed instructions in https://github.com/blahah/installing-node-tools#macos
 
 Successfully installed Xcode but nvm installation showed problems.
@@ -617,6 +619,20 @@ After following the instructions on terminal, you can test nvm by
 `nvm --version`
 
 which should say the current version of nvm installed on your computer (Final in shared folder)
+
+You can test if Node.js is installed after the lines by
+
+`node -v`
+
+### Getpapers installation
+
+`npm install --global getpapers`  **(remove the $ in front of line)**
+
+During installation, 9 warnings were shown and no errors occurred.
+
+Getpapers is then tested with a test query in EPMC search format
+
+`getpapers --query 'viral epidemic' -k 50 --outdir test`
 
 ### Folder of error screenshots
 
