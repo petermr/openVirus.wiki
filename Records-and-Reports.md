@@ -432,6 +432,25 @@ PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha+Sana
 - Review of each intern's dictionary. Each one to create their dictionary's own wiki page. Assigned Ambreen as maintainer of index of dictionaries.
 - Review of each intern's miniproject wiki page. Display your corpus of 950 articles on github. (to be continued.) 
 
+### Meeting record 10
+
+#### Date 
+2nd July 2020
+
+#### Participants
+PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha+Sana+INYAS interns
+
+#### Agenda
+- Allocation of regular responsibilities
+- record of last meeting
+- Standup by each intern
+- welcome to INYAS interns. Review of induction and any problems.  Getting_started materials
+- review of miniprojects, especially so INYAS can appreciate their roles. 
+- review of dictionaries. INYAS can immediately have a role in checking  dictionaries.
+- problems and debugging. (out of memory error)
+
+
+
 
 
 
