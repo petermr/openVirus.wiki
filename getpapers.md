@@ -624,6 +624,10 @@ You can test if Node.js is installed after the lines by
 
 `node -v`
 
+If you have other problems installing nvm on macOS, see this discussion page
+
+https://github.com/nvm-sh/nvm/issues/576
+
 ### Getpapers installation
 
 `npm install --global getpapers`  **(remove the $ in front of line)**
