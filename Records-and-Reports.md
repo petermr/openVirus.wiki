@@ -449,6 +449,14 @@ PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha+Sana+INYAS interns
 - review of dictionaries. INYAS can immediately have a role in checking  dictionaries.
 - problems and debugging. (out of memory error)
 
+#### Key Points 
+- Welcome to INYAS interns: Pooja, Urja, Simranleen, Dheeraj and Jitu. Brief introduction by each intern and getting started.
+- Discussion on creating dictionary using a text file containing list of terms. Explained by Ambreen and PMR.
+- Allocating INYAS interns to their miniprojects.
+- Review of PMC papers to explain the interns about sectioning and output of xml files.
+
+
+
 
 
 
