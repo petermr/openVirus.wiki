@@ -1,7 +1,8 @@
 ### Owner : 
 Priya
 ### Dictionary :
- Disease
+Disease
 ### Find here :
- (provide link here) 
+https://github.com/petermr/openVirus/tree/master/dictionaries/diseases
 ### Source : 
+Created with the help Wikidata Query Service.
