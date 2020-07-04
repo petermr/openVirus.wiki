@@ -232,3 +232,16 @@ A dictionary can be created, read, updated or deleted using the standard CRUD op
 
 Dr. PETER MURRAY-RUST pm286@cam.ac.uk 
  Dr. GITANJALI YADAV gy@nipgr.ac.in
+
+
+## What does Out Of Memory Error mean and how do I correct it?
+
+(Vaishali had this and solved it). Please give us your answer here.
+
+## What does "large document truncated" mean?
+
+(Vaishali had this)
+```
+large document (1507) for PMC6824115 truncated to 500 sections
+```
+This means that the document `PMC6824115` has 1507 sections (most documents have << 100). It's probably a review or a catalogue. It's so large my browser is having difficulty! More later.
