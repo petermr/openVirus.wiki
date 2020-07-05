@@ -4,6 +4,7 @@
 Kareena Singh
 
 ## Collaborators:
+Jitu Ram Bhargav
 
 ## miniproject summary
 #### Objective
