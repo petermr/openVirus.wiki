@@ -1,7 +1,7 @@
 ### Owner : 
 Sana 
 ### Dictionary :
- Zoonoses
+ Zoonosis
 ### Find here : 
 (provide link here) 
 ### Source : 
