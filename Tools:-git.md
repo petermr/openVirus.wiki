@@ -71,3 +71,22 @@ See 'git help git' for an overview of the system.
 Git is first and foremost a _collaboration tool_.  If you have many people working on a complex software project, you need to ensure that they can do so without 'treading on each others' toes'.  Collaborators need to be able to work independently, at their own pace, and commit their work frequently and in a way that doesn't interfere with others.  Git makes this possible.  It also keeps a complete history of all work done, so mistakes and be easily recovered from.
 
 Git's working model is distributed.  Everyone keeps a complete copy of a 'repo' that hold all the project's work.  As users make changes, they **commit** them to the repo locally.  Then they synchronize their changes with that of a central repo using **pull** and **push**.
+
+The process for getting started with a remote Git repo is simple:
+
+* Clone the repo
+* Make your changes
+* Commit your changes locally
+* Push them to the remote repo
+* Pull down changes that you don't yet have.
+
+## Cloning the repo
+
+Cloning creates a copy of the repo on your machine.  The repo is effectively a collection of folders and files, which some extra information to tell Git how to work with it.
+
+```bash
+git clone https://github.com/petermr/openVirus.git
+```
+
+will create a repo in the folder **openVirus** (the folder name defaults to that of the repo).  You can then add, edit or delete files in its folders as you otherwise would.
+
