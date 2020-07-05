@@ -265,3 +265,9 @@ large document (1507) for PMC6824115 truncated to 500 sections
 ```
 
 This means that the document `PMC6824115` has 1507 sections (most documents have << 100). It's probably a review or a catalogue. It's so large that my browser is having difficulty.This bulky file was creating Java 'OutOfMemory' error. Deleting this file from the CProject directory solved the problem.
+
+## what does "Git Desktop: fatal: the remote end hung up unexpectedly" for  mean?
+
+From my experience (PMR) this often means that the volume of material is too much and the repository server hung up.
+
+It may be possible to commit the material in small amounts - e.g. chunks of 300 rather than all 950. In the worst case just work with 300 .
