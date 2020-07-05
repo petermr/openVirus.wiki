@@ -77,7 +77,7 @@
 
 **Owner** : Vanisha Arora
 
-**Collaborator** : 
+**Collaborator** : Om Prakash
 
 **Details** : https://github.com/petermr/openVirus/wiki/MiniProject:Testing-and-tracing-in-viral-epidemics
 ***
