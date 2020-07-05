@@ -23,7 +23,7 @@ We may change this to use Github in a better way.
 
 ## How do I build / install `ami`?
 
-You will need Maven installed. Assume `ami3` has been cloned to `home/my/software/ami3` (you don't have to use these names:
+You will need Maven installed. Assume `ami3` has been cloned to `home/my/software/ami3` (you don't have to use these names)
   
 Then 
 ```
@@ -32,5 +32,9 @@ git pull
 mvn install -Dmaven.test.skip=true 
 ```
 
-[setting the path, please edit this!]
+#### setting the path
 
+Set the path for `ami3/target/appassembler/bin` and `ami3/target/appassembler/repo` in your system that are build in `ami3` cloned repo folder.
+
+My path includes ```home/my/software/ami3/target/appassembler/bin```
+(NOTE : The path varies according to the directory where you have cloned your `ami3` repo)
