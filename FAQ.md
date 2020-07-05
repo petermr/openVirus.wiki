@@ -259,9 +259,9 @@ Now, if I delete this file `PMC7286271` from the CProject directory, and then ru
 
 ## What does "large document truncated" mean?
 
-(Vaishali had this)
+When ami search was used to search a test dictionary on the CProject, it showed as:  
 ```
 large document (1507) for PMC6824115 truncated to 500 sections
 ```
 
-This means that the document `PMC6824115` has 1507 sections (most documents have << 100). It's probably a review or a catalogue. It's so large that my browser is having difficulty.This file was creating Java 'OutOfMemory' error. Deleting this file from the CProject directory solved the problem.
+This means that the document `PMC6824115` has 1507 sections (most documents have << 100). It's probably a review or a catalogue. It's so large that my browser is having difficulty.This bulky file was creating Java 'OutOfMemory' error. Deleting this file from the CProject directory solved the problem.
