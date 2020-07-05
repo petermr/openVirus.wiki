@@ -97,4 +97,17 @@ When you have finished making changes, you can commit them:
 git commit
 ```
 
-Git then opens a file using your text editor, listing the changes to the files, and asking you to supply a commit message describing the work you've done.
+Git then opens a file using your text editor, listing the changes to the files, and asking you to supply a commit message describing the work you've done. (A blank message will abandon the commit).
+
+## Synchronizing
+It's always best to refresh your local repo first before publishing your changes.
+
+```bash
+git pull
+```
+will pull down any remote changes to your repo.  If these include any files you've worked, Git will try to reconcile those changes with your own.
+
+```bash
+git push
+```
+then pushes your changes up to the remote repo.
