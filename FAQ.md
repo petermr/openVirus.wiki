@@ -236,7 +236,26 @@ Dr. PETER MURRAY-RUST pm286@cam.ac.uk
 
 ## What does Out Of Memory Error mean and how do I correct it?
 
-(Vaishali had this and solved it). Please give us your answer here.
+
+While building a large multi-module project, each file requires a certain amount of memory and more the number of files, more the memory required until the JVM runs out of Java heap space. Java heap space is the memory space container of our Java program managed by JVM.
+
+
+This error arose when I was using Amisearch for the CProject directory of 950 articles.
+
+
+To fix this error, assign more memory to JVM just by giving a command in the Command prompt :` set MAVEN_OPTS=-Xmx512m -XX:MaxPermSize=128m` for Windows OS. 
+
+For other OS, see https://cwiki.apache.org/confluence/display/MAVEN/OutOfMemoryError
+This error arises because some files in the CProject are too bulky and consuming most of the space. The error can be tackled by deleting such files, now how can you find those bulky files, let's understand it as:
+
+....
+`unTransform] in --transform (OutOfMemoryError: Java heap space)`
+`PMC7286271 java.lang.reflect.InvocationTargetException`
+`at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)`
+....
+
+Now, if I delete this file PMC7286271 from the CProject directory, and then run the amisearch command, it shows no error. When we are creating CProject directory of say 1000 files, it is common that we can have 4 or 5 such bulky files which are causing 'OutOfMemory' error. Deleting these files solved the problem.
+
 
 ## What does "large document truncated" mean?
 
@@ -244,4 +263,5 @@ Dr. PETER MURRAY-RUST pm286@cam.ac.uk
 ```
 large document (1507) for PMC6824115 truncated to 500 sections
 ```
-This means that the document `PMC6824115` has 1507 sections (most documents have << 100). It's probably a review or a catalogue. It's so large my browser is having difficulty! More later.
+
+This means that the document `PMC6824115` has 1507 sections (most documents have << 100). It's probably a review or a catalogue. It's so large that my browser is having difficulty.This file was creating Java 'OutOfMemory' error. Deleting this file from the CProject directory solved the problem.
