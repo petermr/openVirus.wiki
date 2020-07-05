@@ -110,4 +110,6 @@ will pull down any remote changes to your repo.  If these include any files you'
 ```bash
 git push
 ```
-then pushes your changes up to the remote repo.
+then pushes your changes up to the remote repo.  
+
+**Commit and synchronize frequently. This avoids Git getting into the situation where it cannot reconcile changes.  It also helps to pull down changes before starting on any new work.**
