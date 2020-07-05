@@ -82,7 +82,7 @@ The process for getting started with a remote Git repo is simple:
 
 ## Cloning the repo
 
-Cloning creates a copy of the repo on your machine.  The repo is simply a collection of folders and files, with some extra information to tell Git how to work with it.
+You should only need to clone once. This creates a copy of the repo on your machine.  The repo is simply a collection of folders and files, with some extra information to tell Git how to work with it.
 
 ```bash
 git clone https://github.com/petermr/openVirus.git
