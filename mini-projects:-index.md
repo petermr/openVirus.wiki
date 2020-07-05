@@ -57,7 +57,7 @@
 
 **Owner** : Kareena Singh
 
-**Collaborator** : 
+**Collaborator** : Jitu Ram Bhargav
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-viruses
 ***
