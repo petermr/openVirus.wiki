@@ -37,7 +37,7 @@
 
 **Owner** : Vaishali Arora
 
-**Collaborator** : 
+**Collaborator** : Simranleen Singh
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-funders
 ***
