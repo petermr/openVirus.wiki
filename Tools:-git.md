@@ -57,7 +57,7 @@ grow, mark and tweak your common history
    tag               Create, list, delete or verify a tag object signed with GPG
 
 collaborate (see also: git help workflows)
-   fetch             Download ojects and refs from another repository
+   fetch             Download objects and refs from another repository
    pull              Fetch from and integrate with another repository or a local branch
    push              Update remote refs along with associated objects
 
@@ -66,3 +66,8 @@ concept guides. See 'git help <command>' or 'git help <concept>'
 to read about a specific subcommand or concept.
 See 'git help git' for an overview of the system.
 ```
+
+# Using Git
+Git is first and foremost a _collaboration tool_.  If you have many people working on a complex software project, you need to ensure that they can do so without 'treading on each others' toes'.  Collaborators need to be able to work independently, at their own pace, and commit their work frequently and in a way that doesn't interfere with others.  Git makes this possible.  It also keeps a complete history of all work done, so mistakes and be easily recovered from.
+
+Git's working model is distributed.  Everyone keeps a complete copy of a 'repo' that hold all the project's work.  As users make changes, they **commit** them to the repo locally.  Then they synchronize their changes with that of a central repo using **pull** and **push**.
