@@ -68,7 +68,7 @@ See 'git help git' for an overview of the system.
 ```
 
 # Using Git
-Git is first and foremost a _collaboration tool_.  If you have many people working on a complex software project, you need to ensure that they can do so without 'treading on each others' toes'.  Collaborators need to be able to work independently, at their own pace, and commit their work frequently and in a way that doesn't interfere with others.  Git makes this possible.  It also keeps a complete history of all work done, so mistakes and be easily recovered from.
+Git is first and foremost a _collaboration tool_.  If you have many people working on a complex software project, you need to ensure that they can do so without 'treading on each others' toes'.  Collaborators need to be able to work independently, at their own pace, and commit their work frequently and in a way that doesn't interfere with others.  Git makes this possible.  It also keeps a complete history of all work done, so mistakes can be easily recovered from.
 
 Git's working model is distributed.  Everyone keeps a complete copy of a 'repo' that hold all the project's work.  As users make changes, they **commit** them to the repo locally.  Then they synchronize their changes with that of a central repo using **pull** and **push**.
 
