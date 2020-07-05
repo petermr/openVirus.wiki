@@ -82,7 +82,7 @@ The process for getting started with a remote Git repo is simple:
 
 ## Cloning the repo
 
-Cloning creates a copy of the repo on your machine.  The repo is effectively a collection of folders and files, which some extra information to tell Git how to work with it.
+Cloning creates a copy of the repo on your machine.  The repo is simply a collection of folders and files, with some extra information to tell Git how to work with it.
 
 ```bash
 git clone https://github.com/petermr/openVirus.git
@@ -90,3 +90,11 @@ git clone https://github.com/petermr/openVirus.git
 
 will create a repo in the folder **openVirus** (the folder name defaults to that of the repo).  You can then add, edit or delete files in its folders as you otherwise would.
 
+## Committing
+
+When you have finished making changes, you can commit them:
+```bash
+git commit
+```
+
+Git then opens a file using your text editor, listing the changes to the files, and asking you to supply a commit message describing the work you've done.
