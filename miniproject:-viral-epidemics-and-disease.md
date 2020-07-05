@@ -3,6 +3,7 @@
 ## owner: 
 Priya
 ## collaborators:
+Dheeraj
 
 ## miniproject summary
 #### proposed activities
@@ -35,4 +36,4 @@ Priya
 ## Progress done
 1. The 50 articles in communal corpus `epidemic50noCov` were binary classified manually and a spreadsheet was developed.
 2. The corpus was sectioned using `ami section` using reference from https://github.com/petermr/openVirus/wiki/ami:section.
-3. `getpapers` was used to create a corpus of `950` articles regarding human viral epidemics(expect COVID-19) by the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o disease_mp -f ve/log.txt -k 950 -x -p`. XML -`949` files & PDF -`909` files were created.
+3. `getpapers` was used to create a corpus of `950` articles regarding human viral epidemics(expect COVID-19) by the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o disease_mp -f ve/log.txt -k 950 -x -p`. XML -`949` files & PDF -`902` files were created.
