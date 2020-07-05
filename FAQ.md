@@ -254,7 +254,7 @@ This error arises because some files in the CProject are too bulky and consuming
 `at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)`
 ....
 
-Now, if I delete this file PMC7286271 from the CProject directory, and then run the amisearch command, it shows no error. When we are creating CProject directory of say 1000 files, it is common that we can have 4 or 5 such bulky files which are causing 'OutOfMemory' error. Deleting these files solved the problem.
+Now, if I delete this file `PMC7286271` from the CProject directory, and then run the amisearch command, it shows no error. When we are creating CProject directory of say 1000 files, it is common that we can have 4 or 5 such bulky files which are causing 'OutOfMemory' error. Deleting these files solve the problem.
 
 
 ## What does "large document truncated" mean?
