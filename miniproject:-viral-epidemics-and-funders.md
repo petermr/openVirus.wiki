@@ -1,12 +1,23 @@
+
+***
 # What organisations fund research on viral epidemics?
 
 ## owner: 
 Vaishali Arora
+
+***
+
 ## collaborators:
 Simranleen Singh
+
+***
+
 ## Miniproject summary:
 * The scientific objective is to find out which are the most active funders to Viral Epidemic research.
 * To retrieve the valuable information about them from the Scientific Literature.  
+
+***
+
 
 ## Methodology:
 * Using the communal corpus `Epidemic50noCov` on 50 articles.
@@ -15,6 +26,9 @@ Simranleen Singh
 * Work on sectioning to filter the module of Acknowledgement or Funding in the paper, as it is the sole part of a scientific paper where Funders are more likely to occur.
 * Using Machine Learning tools for entity extraction so that we can look for particular and very specific phrases, words and regex in those scientific papers.
 * Subjecting the spreadsheets to analysis in order to find which funders are the most active.  
+
+***
+
  
 
 
@@ -25,6 +39,9 @@ Simranleen Singh
 
   ` getpapers -q "Funders in Viral epidemics" -p -k 950 -o mycorpus`
 
+***
+
+
 
 
 ## dictionaries
@@ -32,6 +49,8 @@ Simranleen Singh
 * How I created the dictionary? What source did I use?
 
  https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_dictionary.md
+
+***
 
 # software:
 1. `ami` for the creation of dictionary, sectioning for precision:**
@@ -50,7 +69,15 @@ Simranleen Singh
 3. `KNIME` for machine learning and data mining.
 4. `R` for analysis and to display the results graphically.
 
+***
+
+
 ## Blockers:
   _Cooccurrence folder came out empty even after successful run of `ami search ` when run with funders and country dictionary but successfully created full.data.tables
 
+***
+
+
 ## Constraints:
+
+***
