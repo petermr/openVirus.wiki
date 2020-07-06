@@ -48,5 +48,7 @@ Simranleen Singh
 3. `KNIME` for machine learning and data mining.
 4. `R` for analysis and to display the results graphically.
 
-## constraints:
+## Blockers:
   _Cooccurrence folder came out empty even after successful run of `ami search ` when run with funders and country dictionary but successfully created full.data.tables
+
+## Constraints:
