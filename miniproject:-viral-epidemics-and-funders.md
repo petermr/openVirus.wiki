@@ -81,3 +81,20 @@ Simranleen Singh
 ## Constraints:
 
 ***
+
+**NOT STARTED:**
+* Binary classification using `KNIME`
+
+**STARTED**:
+* Working on usage of` KNIME `by looking into YouTube tutorials
+* Maintaining the dictionary FUNDERS
+
+**BLOCKED:**
+* Amisearch "_cooccurrence" not showing any data.
+
+**FINISHED:**
+* Creating the corpus 950
+* Ami search on the corpus 950
+* Sectioning the corpus 950
+* Creating the dictionary FUNDERS
+
