@@ -24,7 +24,7 @@ This miniproject is based on extracting information about testing and tracing do
 4.Downloading a corpus of 950 articles using getpapers and using the `ami` section for the Sectioning of the papers.
 
 ### Softwares used:
-1.`AMI `for creating dictionary and sectioning the corpus .
+1.`AMI `for creating dictionary and sectioning the corpus.
 
 2.`KNIME` for data extraction and Binary classification.
 
