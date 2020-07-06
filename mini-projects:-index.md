@@ -4,7 +4,7 @@
 
 **Owner** : Ambreen H 
 
-**Collaborator** : Pooja
+**Collaborator** : Pooja Pareek
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-countries
 
@@ -15,9 +15,9 @@
 
 ### 2. Viral epidemics and diseases
 
-**Owner** : Priya
+**Owner** : Priya J
 
-**Collaborator** : Dheeraj
+**Collaborator** : Dheeraj Dhingani 
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-disease
 ***
@@ -27,7 +27,7 @@
 
 **Owner** : Pruthiv Rajan
 
-**Collaborator** : 
+**Collaborator** : Urja Biswas
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-drugs
 ***
