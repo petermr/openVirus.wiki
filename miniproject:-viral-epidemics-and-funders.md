@@ -3,7 +3,7 @@
 ## owner: 
 Vaishali Arora
 ## collaborators:
-None
+Simranleen Singh
 ## Miniproject summary:
 * The scientific objective is to find out which are the most active funders to Viral Epidemic research.
 * To retrieve the valuable information about them from the Scientific Literature.  
