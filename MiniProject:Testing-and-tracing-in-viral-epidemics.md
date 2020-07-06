@@ -41,9 +41,12 @@ Usage of `knime` and `R`
 
 ### FINISHED:
 1. Binary classification for EpidemicnoCov50 
-2.Creating a Corpus of 950 papers 
+
+2.Creating a Corpus of 950 papers
+ 
 3.Dictionary for the Miniproject :
 https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml
+
 4.`AMI` sectioning 
 
 
