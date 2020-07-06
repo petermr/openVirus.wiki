@@ -16,7 +16,7 @@ This miniproject is based on extracting information about testing and tracing do
 ### Methodology:
 1.Conduct binary classification on communal corpus "EpidemicnoCov50" and create a spreadsheet.
 
-2.Creating dictionaries for the project using AMI . Searching for the test names for virus diagnosis in the scientific literature.
+2.Creating dictionaries for the project using `AMI` . Searching for the test names for disease diagnosis in the scientific literature.
 
 3.Dictionary:Testing and tracing Dictionary
 ( https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml )
