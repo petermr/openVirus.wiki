@@ -52,9 +52,13 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 - For displaying the extracted information, we will use excel for creating spreadsheets and other forms of data display such as histograms, timeline, pie charts and graphical representations. This is called Scoping review.
 
 ## Progress made: 
-1. Analysis of the 50 papers of communal corpus `epidemic50noCov` and displayed in the form of a spreadsheet. 
-2. Sectioning of the 50 papers using `ami section`  
-2. Downloaded a corpus of 1000 articles on viruses using `getpapers`
+1. Analysis of the 50 papers of communal corpus `epidemic50noCov` and displayed in the form of a spreadsheet. Finished
+2. Sectioning of the 50 papers using `ami section`  Finished
+3. Downloaded a corpus of 950 articles on viruses using `getpapers` Finished
+4. Sectioning of corpus 950 using `ami section`. Finished
+5. Created a test dictionary (link above) with 30 entries on human viruses using a test file containing a list of names of human viruses. Using `ami dict` . Finished.
+6. Started creating a Dictionary using Wikidata Query Service and SPARQL. (Not finished) 
+7. Blocked at uploading the corpus 950 on GitHub.
 
 
 ## Constraints
