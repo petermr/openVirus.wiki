@@ -5,7 +5,7 @@ Testing and tracing in viral epidemics
 Vanisha Arora
 
 ### Collaborators:
-None
+Om Prakash
 
 ### Summary:
 The project aims to extract the information about various "Tests" to diagnose the viral infections during the epidemic and also to encircle the ways to prevent its further spread.
