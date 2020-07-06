@@ -11,6 +11,8 @@ git <command>
 * To install `git` latest source release 2.27.0 [Release Notes (2020-06-01)] click here: https://git-scm.com/downloads
 * Click on the name of your OS and the download of `git` starts automatically. If the download hasn't started automatically, a page will be opened to download manually with respect to your OS.
 * After downloading, select the .exe folder to install. A tab will be opened, read and click next after selecting the required options you need and finally select install.
+
+( _NOTE_ : **For Windows** , when installing `git`, if you are **not going to use any of your projects under Unix**, don't agree with the default first option. Choose the third one.)
 * After installing, another tab opens. Select the Launch Git Bash, which provides a git bash shortcut in your desktop and click next to finish the setup.
 
 ## running git
