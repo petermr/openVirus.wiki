@@ -7,7 +7,7 @@ Dheeraj
 
 ## miniproject summary
 #### proposed activities
-* Use the communal corpus `epidemic50noCov` articles.
+* Use the communal corpus `epidemic50noCov` consisting of 50 articles.
 * Scrutinizing the 50 articles to know the true positives and false positives, that is, whether the articles are about viral epidemic or not.
 * Using `ami search` to find whether the articles mentioned any comorbidity in a viral epidemic or not. 
 * Sectioning the articles using `ami:section` to extract the relevant information on comorbidity. Annotating with dictionaries to create ami DataTables.
@@ -23,10 +23,10 @@ Dheeraj
 * Later a corpus of 950 articles will be created.
 
 ## dictionaries
-* Disease (https://github.com/petermr/openVirus/tree/master/dictionaries/diseases)
+* Disease (https://github.com/petermr/openVirus/wiki/Dictionary:-Diseases)
 
 ## software
-* `getpapers` to create the corpus of 950 articles.
+* `getpapers` to create the corpus of 950 articles from `EuPMC`.
 * `AMI` for creating and using dictionaries, sectioning.
 * `SPARQL` for creating dictionaries.
 * `KNIME` for workflow and analytics. 
@@ -35,6 +35,18 @@ Dheeraj
 
 ## Progress done
 1. The 50 articles in communal corpus `epidemic50noCov` were binary classified as true and false positives manually and a spreadsheet was developed.
-2. `ami search` was used in the corpus of 50 articles and the html DataTables on `disease` dictionary waere created.
-3. The corpus was sectioned using `ami section` using reference from https://github.com/petermr/openVirus/wiki/ami:section.
-4. `getpapers` was used to create a corpus of `950` articles regarding human viral epidemics(expect COVID-19) by the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o disease_mp -f ve/log.txt -k 950 -x -p`. XML -`949` files & PDF -`902` files were created.
+2. `ami search` was used in the corpus of 50 articles and the html DataTables on `disease` dictionary were created.
+3. The corpus was sectioned using `ami section` as per the reference from https://github.com/petermr/openVirus/wiki/ami:section.
+4. `getpapers` was used to create a corpus of `950` articles regarding human viral epidemics(expect COVID-19) by the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o mpc -f mpc/log.txt -k 950 -x -p`. XML -`949` files & PDF -`902` files were created.
+
+## Things need to be done
+(in the 950 article corpus)
+1. `ami search` need to be used. Issue rectified(progressing).
+2. After ami search, `ami section` is to be done.
+3. To upload the `950` article corpus in `GitHub`.
+4. To binary classify true and false positives manually.
+5. To use `KNIME` software for binary classification.
+6. To test the data classification on accuracy.
+
+## Blocking
+1. Learning `KNIME` to use in binary classification.
