@@ -271,3 +271,9 @@ This means that the document `PMC6824115` has 1507 sections (most documents have
 From my experience (PMR) this often means that the volume of material is too much and the repository server hung up.
 
 It may be possible to commit the material in small amounts - e.g. chunks of 300 rather than all 950. In the worst case just work with 300 .
+
+## How do I fix: "[Github gives: ]"Permission denied (publickey)."?
+There may be multiple reasons for this error while you are making a pull request on GitHub. 
+1. You can try clearing your credentials (windows PC): https://stackoverflow.com/questions/15381198/remove-credentials-from-git and then try signing in again. 
+2. You can also clone the entire repository in a separate location and try again.  
+
