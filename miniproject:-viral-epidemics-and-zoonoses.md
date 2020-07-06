@@ -32,7 +32,7 @@ This Mini Project is set to find, How and which zoonotic diseases lead to the Vi
 
 ◾ Later a new corpus consisting of 950 papers shall be created using the country dictionary.
 
-## Software Used
+## Software Used:
 
 ◾ `getpapers` for retrieving papers in new corpora.
 
