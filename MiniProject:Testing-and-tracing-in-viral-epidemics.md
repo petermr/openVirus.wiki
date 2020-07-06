@@ -14,9 +14,9 @@ The project aims to extract the information about various "Tests" to diagnose th
 This miniproject is based on extracting information about testing and tracing done in the viral epidemics.
 
 ### Methodology:
-1.Conduct binary classification on communal corpus "Epidemic50noCov" and create a spreadsheet.
+1.Conduct binary classification on communal corpus "EpidemicnoCov50" and create a spreadsheet.
 
-2.Creating dictionaries for the project and searching for the test names for virus diagnosis in the scientific literature.
+2.Creating dictionaries for the project using AMI . Searching for the test names for virus diagnosis in the scientific literature.
 
 3.Dictionary:Testing and tracing Dictionary
 ( https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml )
