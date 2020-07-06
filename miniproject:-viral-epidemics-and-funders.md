@@ -43,7 +43,10 @@ None
    * This will create a subfolder of sections in each folder of the scientific paper which is there in your directory.
    * Open the folder **sections**, you will get **subfolders** as - Front, Body, Back, etc. 
    * This completes the sectioning part of my project.
-2. `KNIME` for machine learning and data mining.
-3. `R` for analysis and to display the results graphically.
 
-## constraints
+2.  `ami search`ing done, full.data.tables created for the dictionary funders.
+3. `KNIME` for machine learning and data mining.
+4. `R` for analysis and to display the results graphically.
+
+## constraints:
+  Cooccurrence folder came out empty even after successful run of `ami search `and successful creation of full.data.tables
