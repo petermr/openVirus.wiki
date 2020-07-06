@@ -8,6 +8,7 @@
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-countries
 
+**Dictionary** : https://github.com/petermr/openVirus/wiki/Dictionary:-Country
 
 ***
 
@@ -20,6 +21,9 @@
 **Collaborator** : Dheeraj Dhingani 
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-disease
+
+**Dictionary** : https://github.com/petermr/openVirus/wiki/Dictionary:-Diseases
+
 ***
 
 
@@ -30,6 +34,8 @@
 **Collaborator** : Urja Biswas
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-drugs
+
+**Dictionary** : 
 ***
 
 
@@ -40,6 +46,8 @@
 **Collaborator** : Simranleen Singh
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-funders
+
+**Dictionary** : 
 ***
 
 
@@ -50,6 +58,8 @@
 **Collaborator** : 
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-non-pharmaceutical-interventions
+
+**Dictionary** : 
 ***
 
 
@@ -60,6 +70,8 @@
 **Collaborator** : Jitu Ram Bhargav
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-viruses
+
+
 ***
 
 ### 7. Viral epidemics and zoonosis
@@ -69,6 +81,8 @@
 **Collaborator** : 
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-zoonoses
+
+**Dictionary** : 
 ***
 
 
@@ -80,5 +94,7 @@
 **Collaborator** : Om Prakash
 
 **Details** : https://github.com/petermr/openVirus/wiki/MiniProject:Testing-and-tracing-in-viral-epidemics
+
+**Dictionary** : 
 ***
 
