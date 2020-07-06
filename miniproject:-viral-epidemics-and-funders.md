@@ -45,7 +45,7 @@ Simranleen Singh
 
 
 ## dictionaries
-* Dictionary funders :   https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml
+* Dictionary funder :   https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml
 * How I created the dictionary? What source did I use?
 
  https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_dictionary.md
@@ -65,7 +65,7 @@ Simranleen Singh
    * Open the folder **sections**, you will get **subfolders** as - Front, Body, Back, etc. 
    * This completes the sectioning part of my project.
 
-2.  `ami search`ing done, full.data.tables created for the dictionary funders.
+2.  `ami search`ing done, full.data.tables created for the dictionary funder.
 3. `KNIME` for machine learning and data mining.
 4. `R` for analysis and to display the results graphically.
 
@@ -96,6 +96,6 @@ Simranleen Singh
 * Creating the corpus 950
 * Ami search on the corpus 950
 * Sectioning the corpus 950
-* Creating the dictionary FUNDERS
+* Creating the dictionary funder
 * Manual binary classification of corpus 50 "EpidemicnoCov50" 
 
