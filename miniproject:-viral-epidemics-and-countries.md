@@ -52,5 +52,7 @@ Time would be a major constraint since this must be completed within a maximum p
 6. Tested `ami section` on a corpus of 50 articles. Details: https://github.com/petermr/openVirus/wiki/ami:section
 
 7. Tested `ami search` on a corpus of 50 articles Details: https://github.com/petermr/openVirus/wiki/ami-search
+
+8. Created a corpus of 950 papers: https://github.com/petermr/openVirus/tree/master/miniproject/corpus_950_papers
  
 
