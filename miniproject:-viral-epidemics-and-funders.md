@@ -97,4 +97,5 @@ Simranleen Singh
 * Ami search on the corpus 950
 * Sectioning the corpus 950
 * Creating the dictionary FUNDERS
+* Manual binary classification of corpus 50 "EpidemicnoCov50" 
 
