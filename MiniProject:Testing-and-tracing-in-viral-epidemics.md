@@ -39,6 +39,9 @@ Usage of `knime` and `R`
 ### BLOCKED :
 1. `Ami` search , The Testing and tracing being very rarely mentioned in the papers, so it is not searching the tests, hence, not getting the data tables. But trying the same in the corpus and searching for funders or countries is giving the results. 
 
+**PMR: I agree. This is a hard search. I think we need to collect terms iteratively from Wikipedia, from papers and gradually build a multi-term query. Use Wikipedia's "Contact tracing" as a good source of words and phrases.
+
+
 ### FINISHED:
 1. Binary classification for EpidemicnoCov50 
 
