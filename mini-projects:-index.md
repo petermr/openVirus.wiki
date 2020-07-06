@@ -1,6 +1,6 @@
 ## Mini projects
 
-### 1. Viral epidemics and countries
+### 1. Viral epidemics and country
 
 **Owner** : Ambreen H 
 
