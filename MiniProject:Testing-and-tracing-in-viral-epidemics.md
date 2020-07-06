@@ -30,9 +30,11 @@ This miniproject is based on extracting information about testing and tracing do
 
 3.`KNIME, R` for analysis.
 
-### Not started :Usage of `knime` and `R`
+### Not started :
+Usage of `knime` and `R`
 
-### Started: `Ami` section for sectioning of corpus and `Ami` search for searching the tests in the corpus.
+### Started:
+`Ami` section for sectioning of corpus and `Ami` search for searching the tests in the corpus.
 
 ### BLOCKED :
 1. `Ami` search , The Testing and tracing being very rarely mentioned in the papers, so it is not searching the tests, hence, not getting the data tables. But trying the same in the corpus and searching for funders or countries is giving the results. 
