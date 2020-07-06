@@ -3,6 +3,14 @@
 ## Owner
 SANA SAIFI 
 
+***
+**NOT STARTED** : sectioning of papers and dictionary
+**STARTED** : getpapers, maven, jdk .
+**BLOCKED** : installing ami
+**FINISHED** : downloading and installing get papers, manual classification, list of zoonotic diseasess.
+
+***
+
 ## Background
 Zoonoses are diseases transmissible from animals, to Humans. Both new and old viral zoonoses are important in emerging and reemerging virus diseases leading to a epidemic. Scientists estimate that more than 6 out of every 10 known infectious diseases in people can be spread from animals, and 3 out of every 4 new or emerging infectious diseases in people come from animals.
 
