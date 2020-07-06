@@ -5,8 +5,11 @@ SANA SAIFI
 
 ***
 **NOT STARTED** : sectioning of papers and dictionary
+
 **STARTED** : getpapers, maven, jdk .
+
 **BLOCKED** : installing ami
+
 **FINISHED** : downloading and installing get papers, manual classification, list of zoonotic diseasess.
 
 ***
