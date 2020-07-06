@@ -35,7 +35,7 @@
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-drugs
 
-**Dictionary** : 
+**Dictionary** : https://github.com/petermr/openVirus/wiki/Dictionary:-Drugs
 ***
 
 
@@ -47,7 +47,7 @@
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-funders
 
-**Dictionary** : 
+**Dictionary** : https://github.com/petermr/openVirus/wiki/Dictionary:-Funders
 ***
 
 
@@ -59,7 +59,7 @@
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-non-pharmaceutical-interventions
 
-**Dictionary** : 
+**Dictionary** : https://github.com/petermr/openVirus/wiki/Dictionary:-Non--pharmaceutical-Interventions
 ***
 
 
@@ -71,7 +71,7 @@
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-viruses
 
-
+**Dictionary** : https://github.com/petermr/openVirus/wiki/Dictionary:-Viruses
 ***
 
 ### 7. Viral epidemics and zoonosis
@@ -82,7 +82,7 @@
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-zoonoses
 
-**Dictionary** : 
+**Dictionary** : https://github.com/petermr/openVirus/wiki/Dictionary:-Zoonosis
 ***
 
 
@@ -95,6 +95,6 @@
 
 **Details** : https://github.com/petermr/openVirus/wiki/MiniProject:Testing-and-tracing-in-viral-epidemics
 
-**Dictionary** : 
+**Dictionary** : https://github.com/petermr/openVirus/wiki/Dictionary:-Testing-and-Tracing
 ***
 
