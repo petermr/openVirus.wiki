@@ -45,10 +45,10 @@ Simranleen Singh
 
 
 ## dictionaries
-* Dictionary funder :   https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml
-* How I created the dictionary? What source did I use?
+* Dictionary funder :  ** https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml**
+* How I created the dictionary? What source did I use? Overview to my dictionary?
 
- https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_dictionary.md
+ **https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_dictionary.md**
 
 ***
 
