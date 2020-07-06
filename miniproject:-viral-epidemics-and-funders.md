@@ -29,7 +29,9 @@ Simranleen Singh
 
 ## dictionaries
 * Dictionary funders :   https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml
-* How I created the dictionary? : https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_dictionary.md
+* How I created the dictionary? What source did I use?
+
+ https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_dictionary.md
 
 # software:
 1. `ami` for the creation of dictionary, sectioning for precision:**
