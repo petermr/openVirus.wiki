@@ -275,5 +275,5 @@ It may be possible to commit the material in small amounts - e.g. chunks of 300 
 ## How do I fix: "[Github gives: ]"Permission denied (publickey)."?
 There may be multiple reasons for this error while you are making a pull request on GitHub. 
 1. You can try clearing your credentials (windows PC): https://stackoverflow.com/questions/15381198/remove-credentials-from-git and then try signing in again. 
-2. You can also clone the entire repository in a separate location and try again.  
+2. In case there are some cached credentials in that repo that became invalid, you can also clone the entire repository in a separate location and try again.  
 
