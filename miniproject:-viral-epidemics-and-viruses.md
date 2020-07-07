@@ -6,6 +6,12 @@ Kareena Singh
 ## Collaborators:
 Jitu Ram Bhargav
 
+## INITIAL SUMMARY BY INYAS COLLABORATOR
+
+
+
+
+
 ## miniproject summary
 #### Objective
 - To achieve the target  “Which viruses are reported as being involved in causing viral epidemics?” 
@@ -62,3 +68,5 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 
 
 ## Constraints
+
+
