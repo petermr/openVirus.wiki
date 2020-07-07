@@ -72,7 +72,7 @@ See 'git help git' for an overview of the system.
 # Using Git
 Git is first and foremost a _collaboration tool_.  If you have many people working on a complex software project, you need to ensure that they can do so without 'treading on each others' toes'.  Collaborators need to be able to work independently, at their own pace, and commit their work frequently and in a way that doesn't interfere with others.  Git makes this possible.  It also keeps a complete history of all work done, so mistakes can be easily recovered from.
 
-Git's working model is distributed.  Everyone keeps a complete copy of a 'repo' that hold all the project's work.  As users make changes, they **commit** them to the repo locally.  Then they synchronize their changes with that of a central repo using **pull** and **push**.
+Git's working model is distributed.  Everyone keeps a complete copy of a 'repo' (repository) that hold all the project's work.  As users make changes, they **commit** them to the repo locally.  Then they synchronize their changes with that of a central repo using **pull** and **push**.
 
 The process for getting started with a remote Git repo is simple:
 
@@ -115,3 +115,41 @@ git push
 then pushes your changes up to the remote repo.  
 
 **Commit and synchronize frequently. This avoids Git getting into the situation where it cannot reconcile changes.  It also helps to pull down changes before starting on any new work.**
+
+# Independent Working
+## Branches
+Whenever you work with Git, you are working with a _branch_.  Branches are simply independent streams of development.  They can be created and deleted at will.  Think of them like railway lines where work can go on unimpeded.  Changes made in one branch are not reflected in other branches until you do a **merge** operation.  You can **pull** into, **push** from and **commit** within a branch without affecting any other branch.  This shows how branches work:
+<div>
+<pre>          A---B---C topic
+         /
+    D---E---F---G master</pre>
+</div>
+
+There is always at least one branch in a Git repo, and this is generally called **master**.  It is OK to work directly on the **master **branch, but it's much better to create and manage your own branches.  Then when you have finished, **merge** your changes back into **master** before **push**ing.
+
+## Creating a branch
+This is a good idea when you are starting a major piece of work that could stretch over several days.  Create a branch called, say **task-101** with the command
+```bash
+git branch task101
+``` 
+from the current master.
+Then switch to the new branch with
+```bash
+git checkout task101
+```
+Make your changes and **commit** as usual.
+## Merging
+Switch back to the master branch with
+```bash
+git checkout master
+```
+Then merge in the changes from your work branch:
+```bash
+git merge task 101
+```
+
+## Good practice
+### Avoid Staircase Branching
+You can probably work out what this means.  A staircase branch structure is when you create branches from branches from branches.  This can cause great difficulties when merging.  Keep to one branch at a time from **master** and merge that back in when you've finished your work.
+### Name branches meaningfully
+If you have a task or bug code , then name the branch after it, e.g: **task-567* or **bug-323**
