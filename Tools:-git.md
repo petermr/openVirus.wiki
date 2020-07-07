@@ -154,4 +154,4 @@ You can probably work out what this means.  A staircase branch structure is when
 ### Name branches meaningfully
 If you have a task or bug code , then name the branch after it, e.g: **task-567** or **bug-323**
 ### Keep branches short if you can
-Long lived branches can cause problems as they can easily get irretrievably out of sync.  Make sure that you **pull **changes frequently down to your repo, and clean up old branches with `git branch -d`.
+Long lived branches can cause problems as they can easily get irretrievably out of sync.  Make sure that you **pull** changes frequently down to your repo, and clean up old branches with `git branch -d`.
