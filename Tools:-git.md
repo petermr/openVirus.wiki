@@ -125,7 +125,8 @@ Whenever you work with Git, you are working with a _branch_.  Branches are simpl
     D---E---F---G master</pre>
 </div>
 
-There is always at least one branch in a Git repo, and this is generally called **master**.  It is OK to work directly on the **master **branch, but it's much better to create and manage your own branches.  Then when you have finished, **merge** your changes back into **master** before **push**ing.
+There is always at least one branch in a Git repo, and this is generally called **master**.  It is OK to work directly on the **master** branch, but it's much better to create and manage your own branches.  Then when you have finished, **merge** your changes back into **master** before **push**ing.
+You will be working with **master** by default.  
 
 ## Creating a branch
 This is a good idea when you are starting a major piece of work that could stretch over several days.  Create a branch called, say **task-101** with the command
