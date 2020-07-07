@@ -129,7 +129,7 @@ There is always at least one branch in a Git repo, and this is generally called 
 You will be working with **master** by default.  
 
 ## Creating a branch
-This is a good idea when you are starting a major piece of work that could stretch over several days.  Create a branch called, say **task-101** with the command
+This is a good idea when you are starting any discrete task.  _It is near essential if it's a major piece of work that could stretch over several days._  Create a branch called, say **task-101** with the command
 ```bash
 git branch task101
 ``` 
