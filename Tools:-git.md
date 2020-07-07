@@ -145,11 +145,13 @@ git checkout master
 ```
 Then merge in the changes from your work branch:
 ```bash
-git merge task 101
+git merge task101
 ```
 
 ## Good practice
 ### Avoid Staircase Branching
 You can probably work out what this means.  A staircase branch structure is when you create branches from branches from branches.  This can cause great difficulties when merging.  Keep to one branch at a time from **master** and merge that back in when you've finished your work.
 ### Name branches meaningfully
-If you have a task or bug code , then name the branch after it, e.g: **task-567* or **bug-323**
+If you have a task or bug code , then name the branch after it, e.g: **task-567** or **bug-323**
+### Keep branches short if you can
+Long lived branches can cause problems as they can easily get irretrievably out of sync.  Make sure that you **pull **changes frequently down to your repo, and clean up old branches with `git branch -d`.
