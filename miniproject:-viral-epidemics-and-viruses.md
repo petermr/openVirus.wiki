@@ -7,7 +7,17 @@ Kareena Singh
 Jitu Ram Bhargav
 
 ## INITIAL SUMMARY BY INYAS COLLABORATOR
+### Why I am working on this project?
+- I am an MSc student and want to pursue PhD in related field.
+- Helpful in understanding the current scenerio in virus epidemics.
+- Give an idea about accesssing the online stored data and how to use the stored information for our reasearch.
+- This project will help me in understanding the research methodology by using computational biology and bioinformatics
+### What is my Dictionary and where it come from?
+- My dictionary is wikidata and this come from ami.
+### What is in my corpus 950?
+- It consists of 950 articles which are taken from European PibMedCenteral.
 
+ 
 
 
 
