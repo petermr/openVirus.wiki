@@ -43,7 +43,7 @@ My path includes ```home/my/software/ami3/target/appassembler/bin```
 # Updating ami3 
 ### (AMIDICT VALIDATION)
 
-1. In command prompt/terminal, navigate to your cloned repo `ami3` and give the command `git pull`.
+1. In command prompt/terminal, navigate to your cloned repo `ami3` using the command `cd ami3` and give the command `git pull`.
 2. Then give the command `mvn clean install -DskipTests`.
 3. Now, give the command `amidict --dictionary dictionarydir -v display --fields --validate`,where dictionarydir is the PARENT directory of your dictionary file. The following output will be shown :
 
@@ -80,4 +80,4 @@ dictionaries from C:\Users\admin\ContentMine\dictionaries
 If it again ends with `BUILD FAILURE` error,
 * Is there another Command Prompt window still open? Try closing all windows and try again. If that doesn’t work, you may need to reboot your computer.
 
-*That other Command Prompt probably had a process running that was using that jar file, so it couldn’t be deleted and ends in `BUILD FAILURE`.
+* That other Command Prompt probably had a process running that was using that jar file, so it couldn’t be deleted and ends in `BUILD FAILURE` as mentioned in [FAQ](https://github.com/petermr/openVirus/wiki/FAQ)
