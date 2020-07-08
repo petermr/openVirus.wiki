@@ -70,9 +70,9 @@ See 'git help git' for an overview of the system.
 ```
 
 # Using Git
-Git is first and foremost a _collaboration tool_.  If you have many people working on a complex software project, you need to ensure that they can do so without 'treading on each others' toes'.  Collaborators need to be able to work independently, at their own pace, and commit their work frequently and in a way that doesn't interfere with others.  Git makes this possible.  It also keeps a complete history of all work done, so mistakes can be easily recovered from.
+Git is first and foremost a _collaboration tool_.  If many people work on a complex software project, they must do so without disrupting the work of others.  Collaborators need to be able to work independently, at their own pace, and commit their work frequently and in a way that doesn't interfere with others.  Git makes this possible.  It also keeps a complete history of all work done, so mistakes can be easily recovered from.
 
-Git's working model is distributed.  Everyone keeps a complete copy of a 'repo' (repository) that hold all the project's work.  As users make changes, they **commit** them to the repo locally.  Then they synchronize their changes with that of a central repo using **pull** and **push**.
+Git's working model is _distributed_.  _Everyone _keeps a complete copy of a 'repo' (repository) that hold all the project's work.  As users make changes, they **commit** them to the repo locally.  Then they synchronize their changes with that of a central repo using **pull** and **push**.
 
 The process for getting started with a remote Git repo is simple:
 
@@ -118,12 +118,13 @@ then pushes your changes up to the remote repo.
 
 # Independent Working
 ## Branches
-Whenever you work with Git, you are working with a _branch_.  Branches are simply independent streams of development.  They can be created and deleted at will.  Think of them like railway lines where work can go on unimpeded.  Changes made in one branch are not reflected in other branches until you do a **merge** operation.  You can **pull** into, **push** from and **commit** within a branch without affecting any other branch.  This shows how branches work:
+Whenever you work with Git, you are working with a _branch_.  Branches are simply independent streams of development.  They can be created and deleted at will.  Think of them like parallel railway lines where work can go on unimpeded.  Changes made in one branch are not reflected in other branches until you do a **merge** operation.  You can **pull** into, **push** from and **commit** within a branch without affecting any other branch.  This shows how branches work:
 <div>
 <pre>          A---B---C topic
          /
     D---E---F---G master</pre>
 </div>
+The **topic** branch has been created from **master** after commit **E**.  Two more commits have happened on **master** since the branch was created.
 
 There is always at least one branch in a Git repo, and this is generally called **master**.  It is OK to work directly on the **master** branch, but it's much better to create and manage your own branches.  Then when you have finished, **merge** your changes back into **master** before **push**ing.
 You will be working with **master** by default.  
