@@ -54,5 +54,22 @@ Time would be a major constraint since this must be completed within a maximum p
 7. Tested `ami search` on a corpus of 50 articles Details: https://github.com/petermr/openVirus/wiki/ami-search
 
 8. Created a corpus of 950 papers: https://github.com/petermr/openVirus/tree/master/miniproject/corpus_950_papers
+
+## Update 2: Created a communal corpus and pushed it to GitHub: 
+This was accomplished by:
+* Downloading and installing Visual Studio Code: https://code.visualstudio.com/download
+* Next Steps: 
+1 : Install git on your system
+2 : Clone your repository using `git clone https://github.com/petermr/openVirus.git`
+3 : Remember the location of your cloned document. Add folders in the specified location. 
+4 : Go to the VS Code and open the folder where you cloned the repository. (Check git is enabled from settings)
+5 : Go to source control section & click on git icon
+6 : Give commit message & Commit the changes
+7 : Add remote repo (Github repo)
+8 : Push committed changes to GitHub repo
+9 : Check changes on GitHub repo
+
+
+
  
 
