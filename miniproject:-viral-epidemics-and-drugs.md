@@ -37,7 +37,7 @@ The command executed will be :
 # ![alt text](https://github.com/urja1129/learningGitHub/blob/master/Webp.net-resizeimage.png) Drugs Dictionary
 Wikidata is an open-source database containing information stored semantically. Thus, applications of softwares could help us relate various properties of similar drugs and use it constructively. So, we will be creating a `dictionary` with an attempt to simplify the downloaded 950 articles and relate drugs with its usage. This would require application of 'machine learning' to achieve the same.
 
-## *Course of Action* :
+### *Course of Action* :
 When all the files are downloaded and succesfully stored in our `dir_corpus950` directory, our next task is to generate the dictionary using `ami` tools. We will use the follwing command:
 
 `ami -p dir_corpus950 search --dictionary drugs`
