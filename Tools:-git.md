@@ -124,6 +124,7 @@ Whenever you work with Git, you are working with a _branch_.  Branches are simpl
          /
     D---E---F---G master</pre>
 </div>
+
 The **topic** branch has been created from **master** after commit **E**.  Two more commits have happened on **master** since the branch was created.
 
 There is always at least one branch in a Git repo, and this is generally called **master**.  It is OK to work directly on the **master** branch, but it's much better to create and manage your own branches.  Then when you have finished, **merge** your changes back into **master** before **push**ing.
