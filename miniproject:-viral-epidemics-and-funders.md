@@ -103,3 +103,19 @@ Simranleen Singh
 * Creating the dictionary funder
 * Manual binary classification of corpus 50 "EpidemicnoCov50" 
 
+# Summary
+## Submitted by-
+   Simranleen Singh
+## Introduction
+The theme of this project is to accumulate all the scientific data on Viral epidemic and funder under one and simply it so that it is easily accessible and understandable for all.
+## Preliminary work
+### Installation of getpapers
+Getpapers is a necessary software for this project as we have to download papers and then segregate it on basis of our necessity.
+So i started the process of downloading getpapers by the link and information provided by my mentor.
+I am stuck on downloading getpapers.
+But Node has been successfully installed.
+Currently me and my mentor is solving the issue.
+### Current work
+Currently i am working on manual editing of dictionaries of funders till my issue get solved.
+
+Further work will be updated soon.
