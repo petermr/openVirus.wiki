@@ -79,3 +79,5 @@ dictionaries from C:\Users\admin\ContentMine\dictionaries
 
 If it again ends with `BUILD FAILURE` error,
 * Is there another Command Prompt window still open? Try closing all windows and try again. If that doesn’t work, you may need to reboot your computer.
+
+*That other Command Prompt probably had a process running that was using that jar file, so it couldn’t be deleted and ends in `BUILD FAILURE`.
