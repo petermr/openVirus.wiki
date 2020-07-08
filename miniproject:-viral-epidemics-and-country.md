@@ -62,8 +62,8 @@ Time would be a major constraint since this must be completed within a maximum p
 08/07/2020
 
 ### Created a communal corpus and pushed it to GitHub.  This was accomplished by:
-* Downloading and installing Visual Studio Code: https://code.visualstudio.com/download
-* Next Steps: 
+Downloading and installing Visual Studio Code: https://code.visualstudio.com/download
+Next Steps: 
 
 1. Install git on your system
 
@@ -97,7 +97,8 @@ The project is all about viral epidemics with respect to different countries. Th
 Initially for getting started need to install all the necessary software. what I have done so far is here below:
      
 1. Installed `getpapers`:
-installed getpapers with using information provided here: https://github.com/ContentMine/getpapers/blob/master/README.md
+
+installed `getpapers `with using the information provided here: https://github.com/ContentMine/getpapers/blob/master/README.md
 
 * went to the download page and installed `nvm-setup-zip`
 * run the nvm-setup-zip and installed included installer.
