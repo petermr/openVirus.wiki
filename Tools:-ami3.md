@@ -23,13 +23,14 @@ We may change this to use Github in a better way.
 
 ## How do I build / install `ami`?
 
-You will need Maven installed. Assume `ami3` has been cloned to `home/my/software/ami3` (you don't have to use these names)
+You will need Maven installed. Assume `ami3` has been cloned to `home/my/software/ami3` (you don't have to use these names).
+**Note that you should always `clean install` (some of the earlier documentation missed this)**
   
 Then 
 ```
 cd home/my/software/ami3
 git pull 
-mvn install -Dmaven.test.skip=true 
+mvn clean install -Dmaven.test.skip=true 
 ```
 
 #### setting the path
