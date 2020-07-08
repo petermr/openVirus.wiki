@@ -14,11 +14,6 @@ It's a collection of tolls and resources to help generate knowledge from the pub
 * Andy Jackson BL blog: https://blogs.bl.uk/digital-scholarship/2020/05/searching-etheses-for-the-openvirus-project.html 
 * Andy Jackson: https://blogs.bl.uk/digital-scholarship/2020/05/bringing-metadata-full-text-together.html
 
-## Cannot run AMI: `ami is not recognised as an internal or external command, operable program or batch file.`
-
-This probably means you haven't got a JAR file for `ami` or haven't set the PATH to point to it.
-See https://github.com/petermr/openVirus/wiki/INSTALLING-ami3 for help (there are indications of how to set your path).
-
 
 
 
@@ -290,3 +285,9 @@ There may be multiple reasons for this error while you are making a pull request
 * This happens sometimes on **Windows OS** . One thing to try is closing the Command Prompt window where you’re running the command and try again in a new window.
 * If again in new command prompt BUILD FAILED with the same error ,try closing all windows and try again. If that doesn’t work you may need to reboot your computer.
 * It was due to that **other Command Prompt probably had a process running that was using that jar file** , so the old version couldn’t be deleted.
+
+## Cannot run AMI: `ami is not recognised as an internal or external command, operable program or batch file.`
+
+This probably means you haven't got a JAR file for `ami` or haven't set the PATH to point to it.
+See https://github.com/petermr/openVirus/wiki/INSTALLING-ami3 for help (there are indications of how to set your path).
+
