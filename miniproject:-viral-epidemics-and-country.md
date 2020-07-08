@@ -68,6 +68,8 @@ This was accomplished by:
 7 : Add remote repo (Github repo)
 8 : Push committed changes to GitHub repo
 9 : Check changes on GitHub repo
+For Trouble shooting, check [FAQ](https://github.com/petermr/openVirus/wiki/FAQ)
+
 
 
 
