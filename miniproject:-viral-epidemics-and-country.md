@@ -38,6 +38,8 @@ Ambreen H
 Time would be a major constraint since this must be completed within a maximum period of 6 weeks.
 
 ## Update 1: 
+06/07/2020
+
 1. Updated ami
 2. Created the country dictionary using the following function:
 
@@ -55,8 +57,10 @@ Time would be a major constraint since this must be completed within a maximum p
 
 8. Created a corpus of 950 papers: https://github.com/petermr/openVirus/tree/master/miniproject/corpus_950_papers
 
-## Update 2: Created a communal corpus and pushed it to GitHub: 
-This was accomplished by:
+## Update 2: 
+08/07/2020
+
+### Created a communal corpus and pushed it to GitHub.  This was accomplished by:
 * Downloading and installing Visual Studio Code: https://code.visualstudio.com/download
 * Next Steps: 
 
@@ -79,6 +83,8 @@ This was accomplished by:
 9: Check changes on GitHub repo
 
 For Troubleshooting, check [FAQ](https://github.com/petermr/openVirus/wiki/FAQ)
+
+
 
 
 
