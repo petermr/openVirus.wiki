@@ -277,3 +277,8 @@ There may be multiple reasons for this error while you are making a pull request
 1. You can try clearing your credentials (windows PC): https://stackoverflow.com/questions/15381198/remove-credentials-from-git and then try signing in again. 
 2. In case there are some cached credentials in that repo that became invalid, you can also clone the entire repository in a separate location and try again.  
 
+## Why does BUILD FAILURE occurs when updating ami3?
+* This error occurs while trying to update `ami3`, which was installed using maven. When using the command `mvn clean install -DskipTests`, the BUILD FAILURE error occurs.
+* This happens sometimes on **Windows OS** . One thing to try is closing the Command Prompt window where you’re running the command and try again in a new window.
+* If again in new command prompt BUILD FAILED with the same error ,try closing all windows and try again. If that doesn’t work you may need to reboot your computer.
+* It was due to that **other Command Prompt probably had a process running that was using that jar file** , so the old version couldn’t be deleted.
