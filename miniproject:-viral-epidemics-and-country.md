@@ -2,39 +2,7 @@
 
 ## owner:  
 Ambreen H
-## collaborators:POOJA PAAREEK
-## INITIAL SUMMARY: 
-    The project is all about viral epidemics with respect to different countries. The purpose of doing the project is putting all essential data in one page with dictionary so it will be easy to understand each and everyone.
-    ## initial work:
-       initially for getting started need to install all the necessary software. what i have done so far is here below:
-     
-1. INSTALLED GETPAPERS: 
-   installed getpapers with the help of https://github.com/ContentMine/getpapers/blob/master/README.md
- steps: went to the download page and installed nvm-setup-zip
-       run the nvm-setup-zip and installed included installer.
-installed NODE by using command prompt and the command one after another 
-       nvm install 7
-       nvm use 7.10.1
-
-tested installation by
-      node --version
-
-run the command npm inatall --globle getpapers get papers install sucessfully.
-
-2. INSTALLING ami:
- with the help of https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
- 
-installed java by the link.
-test java by command java -version
-and got the java version 1.8
-
-installed JDK by the link.
-set the path as said in the instruction.
-
-installing git
- downloaded git by the link
- launch git bash
-[further work on progress with the help of mentor Ambreen H]
+## collaborators:POOJA PAAREEK   
 
 ## miniproject summary
 
@@ -115,6 +83,43 @@ Time would be a major constraint since this must be completed within a maximum p
 9: Check changes on GitHub repo
 
 For Troubleshooting, check [FAQ](https://github.com/petermr/openVirus/wiki/FAQ)
+
+***
+***
+
+## Initial Summary
+Submitter: **Pooja Paareek**
+
+The project is all about viral epidemics with respect to different countries. The purpose of doing the project is putting all essential data in one place with the dictionary, country so it will be easy to understand each and every one. 
+
+### Initia work:
+Initially for getting started need to install all the necessary software. what I have done so far is here below:
+     
+1. Installed `getpapers`:
+installed getpapers with using information provided here: https://github.com/ContentMine/getpapers/blob/master/README.md
+
+* went to the download page and installed `nvm-setup-zip`
+* run the nvm-setup-zip and installed included installer.
+* installed NODE by using command prompt and the command one after another 
+       `nvm install 7`
+       `nvm use 7.10.1`
+* tested installation by
+     ` node --version`
+* ran the command `npm install --global getpapers`  and get papers was installed successfully.
+
+2. Installed `ami`:
+* with the help of https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
+* installed java.
+* tested java installation by command `java -version` and got the java version 1.8
+* installed JDK.
+* set the path as per instruction.
+
+3. Installed git
+* downloaded git
+* launched git bash
+
+
+[further work in progress with the help of mentor Ambreen H]
 
 
 
