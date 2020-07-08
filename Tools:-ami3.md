@@ -37,4 +37,45 @@ mvn install -Dmaven.test.skip=true
 Set the path for `ami3/target/appassembler/bin` and `ami3/target/appassembler/repo` in your system that are build in `ami3` cloned repo folder.
 
 My path includes ```home/my/software/ami3/target/appassembler/bin```
-(NOTE : The path varies according to the directory where you have cloned your `ami3` repo)
+
+(_NOTE_ : The path varies according to the directory where you have cloned your `ami3` repo)
+
+# Updating ami3 
+### (AMIDICT VALIDATION)
+
+1. In command prompt/terminal, navigate to your cloned repo `ami3` and give the command `git pull`.
+2. Then give the command `mvn clean install -DskipTests`.
+3. Now, give the command `amidict --dictionary dictionarydir -v display --fields --validate`,where dictionarydir is the PARENT directory of your dictionary file. The following output will be shown :
+
+```
+Generic values (DictionaryDisplayTool)
+======================================
+--teststring    : d    null
+--wikilinks     : d [Lorg.contentmine.ami.tools.AbstractAMIDictTool$WikiLink;@1654521
+--fields        : m    []
+--files         : d    []
+--maxEntries    : d     3
+--remote        : d [https://github.com/petermr/dictionary]
+--validate      : m    true
+--help          : d    false
+--version       : d    false
+--dictionary    : d [dictionary]
+--directory     : d    null
+Specific values (DictionaryDisplayTool)
+=======================================
+list all fields
+dictionaries from C:\Users\admin\ContentMine\dictionaries
+```
+
+**For Windows:** If the command `mvn clean install -DskipTests`, shows the following error:
+```
+[...]   BUILD FAILURE 
+.
+.
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-clean-plugin:2.6.1:clean (default-clean) on project ami3: Failed to clean project: Failed to delete C:\Users\admin\ami3\target\appassembler\repo\zt-process-killer-1.10.jar -> [Help 1]
+[...]
+```
+* Try closing the Command Prompt window, where you’re running the command and try again in a new window.
+
+If it again ends with `BUILD FAILURE` error,
+* Is there another Command Prompt window still open? Try closing all windows and try again. If that doesn’t work, you may need to reboot your computer.
