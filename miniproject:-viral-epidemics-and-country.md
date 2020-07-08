@@ -14,9 +14,9 @@ Pooja Paareek
         * Create the **country dictionary** using `amidict`:  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED
 4.	Using ami search to get information about the countries where such epidemics are most likely to occur. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
 5.	Test sectioning on `epidemic50noCov/` to extract only those modules where the information about countries is most likely to be present. Annotation with dictionaries to create ami dataTables shall also be done. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED`
-5.	For ML techniques this shall be split into training, validation and test sets. ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
-6.	Use relevant machine learning techniques for the classification of data based on whether the papers are related to viral epidemics and the countries where the viral epidemics were reported. This shall primarily be done using Python. ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED`
-7.	The model shall be validated using the accuracy obtained when testing it upon the test data.  ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
+5.	For ML techniques this shall be split into training, validation and test sets. ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
+6.	Use relevant machine learning techniques for the classification of data based on whether the papers are related to viral epidemics and the countries where the viral epidemics were reported. This shall primarily be done using Python. ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED`
+7.	The model shall be validated using the accuracy obtained when testing it upon the test data.  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
 
 **outcomes**
 1. Development of relevant spreadsheets as well as graphs with regards to the countries where the viral epidemics were reported and their respective frequencies. 
@@ -61,9 +61,8 @@ Time would be a major constraint since this must be completed within a maximum p
 ## update 2: 
 08/07/2020
 
-### Created a communal corpus and pushed it to GitHub.  This was accomplished by:
-Downloading and installing Visual Studio Code: https://code.visualstudio.com/download
-Next Steps: 
+**Created a communal corpus and pushed it to GitHub.** This was accomplished by downloading and installing Visual Studio Code: https://code.visualstudio.com/download
+Next Steps (for reference): 
 
 1. Install git on your system
 
@@ -84,6 +83,21 @@ Next Steps:
 9. Check changes on GitHub repo
 
 For Troubleshooting, check [FAQ](https://github.com/petermr/openVirus/wiki/FAQ)
+
+
+**Updated `ami` by**: 
+
+1. Navigating to the `ami3` folder on command prompt using `cd path/to/ami3`
+2. Running the commands: `git pull` and `mvn install`
+
+Tried to **convert SPARQL query results to XML format** using the following command: ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `BLOCKED`  
+``` 
+amidict -p country_project -v --dictionary country --directory=target/dictionary 
+    --input=country_SPARQL.xml
+     create
+     --informat=wikisparqlxml 
+```
+
 
 ***
 ***
