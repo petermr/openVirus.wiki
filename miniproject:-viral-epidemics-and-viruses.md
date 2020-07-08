@@ -19,6 +19,15 @@ Jitu Ram Bhargav
 ## Bugs
 - Downloding or accessing problems and issues
 - Hoping that by communicating with the alloted mentor and members of OpenVirus group the problems can be solved till the completion of my four weeks programme
+## From the project I learnt and understood that
+- I learnt about introductory basics of getpapers, ami, corpus 950 etc.
+- I understood how to update and edit pages on GitHub.
+- I came to know that from where I can collect the articles.
+## Getpapers
+- An overall information of specific work on which an individual is working on.
+- It consists of the work done till date and tells that what will be the possibilities of further research in the topic under limits or beyond limits.
+## Ami
+- An editing, analysing plateform for the processed documents and papers and also used for uploading data and create dictionaries.
 
  
 
