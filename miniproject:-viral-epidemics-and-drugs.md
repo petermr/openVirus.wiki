@@ -44,7 +44,7 @@ When all the files are downloaded and succesfully stored in our `dir_corpus950` 
 
 `ami` will initiate the ami function and `-p` will set the path to `dir_corpus950`. Then `search --dictionary drugs` will search drugs from the dictionary and create an html file consisting of the data in a tabular form.
 
-## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/Webp.net-resizeimage.png) Goals
+# ![alt text](https://github.com/urja1129/learningGitHub/blob/master/Webp.net-resizeimage.png) Goals
 1. To differentiate false positive and true positive, i.e to find papers that are related to "viral epidemic and drugs" and remove unnecessary ones.
 2. To find relationship between drugs, this may help in suggesting alternative drug for an epidemic.
 3. To segregate drugs that take action against the virus and the drugs that suppresses only the symptoms.
