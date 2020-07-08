@@ -93,7 +93,7 @@ Submitter: **Pooja Paareek**
 
 The project is all about viral epidemics with respect to different countries. The purpose of doing the project is putting all essential data in one place with the dictionary, country so it will be easy to understand each and every one. 
 
-### Initia work:
+### Initial work:
 Initially for getting started need to install all the necessary software. what I have done so far is here below:
      
 1. Installed `getpapers`:
