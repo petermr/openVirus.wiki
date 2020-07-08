@@ -14,6 +14,14 @@ It's a collection of tolls and resources to help generate knowledge from the pub
 * Andy Jackson BL blog: https://blogs.bl.uk/digital-scholarship/2020/05/searching-etheses-for-the-openvirus-project.html 
 * Andy Jackson: https://blogs.bl.uk/digital-scholarship/2020/05/bringing-metadata-full-text-together.html
 
+## Cannot run AMI: `ami is not recognised as an internal or external command, operable program or batch file.`
+
+This probably means you haven't got a JAR file for `ami` or haven't set the PATH to point to it.
+See https://github.com/petermr/openVirus/wiki/INSTALLING-ami3 for help (there are indications of how to set your path).
+
+
+
+
 ## what's the software?
 
 * getpapers queries scientific repositories
