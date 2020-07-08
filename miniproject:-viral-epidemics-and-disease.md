@@ -33,20 +33,24 @@ Dheeraj
 
 ## constraints
 
+## Initial Summary
+(by collaborator Dheeraj)
+
+
 ## Progress done
 1. The 50 articles in communal corpus `epidemic50noCov` were binary classified as true and false positives manually and a spreadsheet was developed.
 2. `ami search` was used in the corpus of 50 articles and the html DataTables on `disease` dictionary were created.
 3. The corpus was sectioned using `ami section` as per the reference from https://github.com/petermr/openVirus/wiki/ami:section.
-4. `getpapers` was used to create a corpus of `950` articles regarding human viral epidemics(expect COVID-19) by the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o mpc -f mpc/log.txt -k 950 -x -p`. XML -`949` files & PDF -`902` files were created.
+4. `getpapers` was used to create a corpus of `950` articles regarding human viral epidemics(expect COVID-19) by the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o mpc -f mpc/log.txt -k 950 -x -p`. JATS - `950` files, a `log` text document, XML -`949` files & PDF -`903` files were created.
+5. `ami search` was used successfully in the 950 article corpus, which was segmented into 4 folders each containing 200-250 articles.
+6. The 950 article corpus was sectioned successfully using `ami section`.
 
 ## Things need to be done
 (in the 950 article corpus)
-1. `ami search` need to be used. Issue rectified(progressing).
-2. After ami search, `ami section` is to be done.
-3. To upload the `950` article corpus in `GitHub`.
-4. To binary classify true and false positives manually.
-5. To use `KNIME` software for binary classification.
-6. To test the data classification on accuracy.
+1. To upload the `950` article corpus in `GitHub`(Issue rectifying).
+2. To binary classify true and false positives manually.
+3. To use `KNIME` software for binary classification.
+4. To test the data classification on accuracy.
 
 ## Blocking
 1. Learning `KNIME` to use in binary classification.
