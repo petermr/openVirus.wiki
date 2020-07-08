@@ -2,7 +2,8 @@
 
 ## owner:  
 Ambreen H
-## collaborators:POOJA PAAREEK   
+## collaborators:
+Pooja Paareek   
 
 ## miniproject summary
 
@@ -37,7 +38,7 @@ Ambreen H
 ## constraints
 Time would be a major constraint since this must be completed within a maximum period of 6 weeks.
 
-## Update 1: 
+## update 1: 
 06/07/2020
 
 1. Updated ami
@@ -57,7 +58,7 @@ Time would be a major constraint since this must be completed within a maximum p
 
 8. Created a corpus of 950 papers: https://github.com/petermr/openVirus/tree/master/miniproject/corpus_950_papers
 
-## Update 2: 
+## update 2: 
 08/07/2020
 
 ### Created a communal corpus and pushed it to GitHub.  This was accomplished by:
