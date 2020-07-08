@@ -22,7 +22,7 @@ A viral epidemic poses a threat to human life and the last resort to tackle it, 
 This comprises of top 950 articles retrieved from EuroPMC which is a platform that provides free acces to million of articles related to biomedical science. getpapers will be used to search and download these articles. The processing of the software is very quick (approx 10 minutes) which  which when downloaded individually could have taken 'n' number of hours. In this project such articles will be downloaded to study drugs related to viral epidemics.
 
 The other advantage of this project is we dont have to go through all the papers to understand the gist instead with the help of `ami : section` the papers are tabulated/sectioned  and one can go through all without reading them all and select the ones that is of interest. 
-## *Course of Action* :
+### *Course of Action* :
 For this purpose, the following command will be executed :
 
 `getpapers -q "viral epidemics and drugs" -o dir_corpus950 -x -p -k 1000`
