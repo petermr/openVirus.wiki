@@ -38,6 +38,8 @@ Pooja Paareek
 ## constraints
 Time would be a major constraint since this must be completed within a maximum period of 6 weeks.
 
+***
+***
 ## update 1: 
 06/07/2020
 
@@ -45,6 +47,7 @@ Time would be a major constraint since this must be completed within a maximum p
 2. Created the country dictionary using the following function:
 
 `amidict -v --dictionary country --directory country --input country.txt create --informat list --outformats xml,html --wikilinks wikipedia, wikidata`
+
 
 3. Further details on dictionary creation: https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_dict.md
 
@@ -56,12 +59,18 @@ Time would be a major constraint since this must be completed within a maximum p
 
 7. Tested `ami search` on a corpus of 50 articles Details: https://github.com/petermr/openVirus/wiki/ami-search
 
-8. 
+
+***
+***
+
 
 ## update 2: 
 08/07/2020
 
-**Created a communal corpus and pushed it to GitHub.** This was accomplished by downloading and installing Visual Studio Code: https://code.visualstudio.com/download
+
+### CORPUS_950
+
+Created a communal corpus and pushed it to GitHub. This was accomplished by downloading and installing Visual Studio Code: https://code.visualstudio.com/download
 Next Steps (for reference): 
 
 1. Install git on your system
@@ -83,20 +92,26 @@ Next Steps (for reference):
 9. Check changes on GitHub repo
 
 For Troubleshooting, check [FAQ](https://github.com/petermr/openVirus/wiki/FAQ)
+**Pushed the corpus of 950 papers to GitHub** : https://github.com/petermr/openVirus/tree/master/miniproject/corpus_950_papers
 
+### ami
 
-**Updated `ami` by**: 
+Updated `ami` by: 
 
 1. Navigating to the `ami3` folder on command prompt using `cd path/to/ami3`
 2. Running the commands: `git pull` and `mvn clean install -DskipTests`
 
-**Converted SPARQL query results to XML format** using the following command: 
+### Dictionary
+
+Converted SPARQL query results to XML format using the following command: 
 ``` 
 amidict -p country_project -v --dictionary country --directory=target/dictionary --input=country_wikidata.xml create --informat=wikisparqlxml 
 ```
 Reference Dictionary: [country_converted](https://github.com/petermr/openVirus/blob/master/dictionaries/test/country_converted.xml)
  
-**Pushed the corpus of 950 papers to GitHub** : https://github.com/petermr/openVirus/tree/master/miniproject/corpus_950_papers
+### Blocker
+
+None at the moment
 
 ***
 ***
