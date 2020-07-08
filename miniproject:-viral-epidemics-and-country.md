@@ -40,7 +40,7 @@ Time would be a major constraint since this must be completed within a maximum p
 
 ***
 ***
-## update 1: 
+##  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Update 1:`
 06/07/2020
 
 1. Updated ami
@@ -64,7 +64,7 @@ Time would be a major constraint since this must be completed within a maximum p
 ***
 
 
-## update 2: 
+## ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) ``Update 2:``
 08/07/2020
 
 
@@ -109,7 +109,7 @@ amidict -p country_project -v --dictionary country --directory=target/dictionary
 ```
 Reference Dictionary: [country_converted](https://github.com/petermr/openVirus/blob/master/dictionaries/test/country_converted.xml)
  
-### Blocker
+###  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `Blocker:`
 
 None at the moment
 
