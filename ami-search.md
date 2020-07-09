@@ -67,5 +67,6 @@ PMC7259790 java.lang.reflect.InvocationTargetException
 [...]
 ```
 
-2. To rectify the `OutOfMemoryError`, the Cproject (mpc) was segmented into 4 subfolders, each consisting of 200-250 Ctree folders.
-3. Then, the above syntax was used on each subfolders.
+2. To rectify the `OutOfMemoryError`, set the environment variable MAVEN_OPTS using the command `set MAVEN_OPTS =-Xmx512m -XX:MaxPermSize=128m`.
+3. The Cproject (mpc) was segmented into 4 subfolders, each consisting of 200-250 Ctree folders.
+4. Then, the above syntax was used on each subfolders.
