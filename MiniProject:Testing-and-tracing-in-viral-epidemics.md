@@ -13,11 +13,15 @@ The project aims to extract the information about various "Tests" to diagnose th
 
 The goals of contact tracing are:
 
-Interrupting ongoing transmission and reduce the spread of an infection
-Alerting contacts to the possibility of infection and offer preventive services or prophylactic care
-To offer diagnosis, counseling and treatment to already infected individuals
-If the infection is treatable, helping prevent reinfection of the originally infected patient
-To learn about the epidemiology of a disease in a particular population
+Interrupting ongoing transmission and reduce the spread of an infection.
+
+Alerting contacts to the possibility of infection and offer preventive services.
+
+To offer diagnosis, counseling and treatment to already infected individuals.
+
+If the infection is treatable, helping prevent reinfection of the originally infected patient.
+
+To learn about the epidemiology of a disease in a particular population.
 
 
 ### Objective:
