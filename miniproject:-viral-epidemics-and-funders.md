@@ -108,27 +108,40 @@ Simranleen Singh
 
 ***
 
+***
+
+
 # Summary
 ## Submitted by-
    Simranleen Singh
+***
+
 ## Introduction:
-The theme of this project is to accumulate all the scientific data on Viral epidemic and funder under one and simply it so that it is easily accessible and understandable for all.
+* Under this project we are collecting useful data from authentic and global websites which are easily accessible and tabulating data so that it is clear to all that visits it.
+* My miniproject is on Viral Epidemic and funders. So, It will be dealing with all the Funders from all over the world that provide funds to viral epidemic.
+***
+
 ## Preliminary work:
-
-I had to install several programs for the miniproject.
+* My work would be first downloading useful software which will provide me easy access to the data which i am looking for and i will be able to download it and seggregate it whether it is useful to me or not.
+initially we have to install node for the framework of installing other softwares.
 One of them is getpapers using the link and information provided by my mentor(given below in the reference)
-### Installation of getpapers:
+***
 
-Getpapers is a necessary software for this project as we have to download papers and then segregate it on basis of our necessity.
+### Installation of getpapers:
+Getpapers is a necessary software for this project as we have to download papers(of our need and subject) several paper in one go and here Getpapers helps us downloading that. 
+***
 
 ## Blockers:
 Installing getpapers.
+***
 
 ##  Work done:
 But Node has been successfully installed.
 Reference : https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
+***
+
 ### Current work
-Currently i am working on manual maintaining the dictionary funder till my issue get solved.
-Currently me and my mentor is solving the issue.
+Currently i am maintaining the dictionary of funders manually till my issue get solved.
+
 
                                    ***************Further work will be updated soon.***************
