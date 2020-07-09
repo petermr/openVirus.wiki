@@ -45,7 +45,16 @@ My path includes ```home/my/software/ami3/target/appassembler/bin```
 ### (AMIDICT VALIDATION)
 
 1. In command prompt/terminal, navigate to your cloned repo `ami3` using the command `cd ami3` and give the command `git pull`.
-2. Then give the command `mvn clean install -DskipTests`.
+2. Then run the command `mvn clean install -DskipTests` and it should show the following output : 
+```
+[INFO] Installing C:\Users\admin\ami3\target\ami3-0.1-SNAPSHOT-jar-with-dependencies.jar to C:\Users\admin\repository\org\contentmine\ami3\0.1-SNAPSHOT\ami3-0.1-SNAPSHOT-jar-with-dependencies.jar
+[INFO] --------------------------------------------------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] --------------------------------------------------------------------------------------------------------------------
+[INFO] Total time: 15:14 min
+[INFO] Finished at: 2020-07-08T16:09:45+05:30
+[INFO] --------------------------------------------------------------------------------------------------------------------
+```
 3. Now, give the command `amidict --dictionary dictionarydir -v display --fields --validate`,where dictionarydir is the PARENT directory of your dictionary file. The following output will be shown :
 
 ```
@@ -68,7 +77,7 @@ list all fields
 dictionaries from C:\Users\admin\ContentMine\dictionaries
 ```
 
-**For Windows:** If the command `mvn clean install -DskipTests`, shows the following error:
+**For Windows:** If the command `mvn clean install -DskipTests`, shows the following **error** :
 ```
 [...]   BUILD FAILURE 
 .
@@ -81,4 +90,4 @@ dictionaries from C:\Users\admin\ContentMine\dictionaries
 If it again ends with `BUILD FAILURE` error,
 * Is there another Command Prompt window still open? Try closing all windows and try again. If that doesn’t work, you may need to reboot your computer.
 
-* That other Command Prompt probably had a process running that was using that jar file, so it couldn’t be deleted and ends in `BUILD FAILURE` as mentioned in [FAQ](https://github.com/petermr/openVirus/wiki/FAQ)
+* That other Command Prompt probably had a process running that was using that jar file, so it couldn’t be deleted and ends in `BUILD FAILURE` ( also see [FAQ](https://github.com/petermr/openVirus/wiki/FAQ) )
