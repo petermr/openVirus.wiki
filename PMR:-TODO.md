@@ -11,3 +11,12 @@ This is not part of openVirus but will be synergistic.
 Need to extract these from Wikidata (where they occur)
 
 ## update dictionaries
+
+## getpapers timeout
+Charles posted Issue
+<add link>
+
+## paths for ami/maven
+post Issue
+
+<add link>
