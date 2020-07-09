@@ -11,7 +11,7 @@ Pooja Paareek
 1.	Use the communal corpus of 50 articles on _viral epidemics_.  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
 2.	Meticulously scrutinize the corpus to detect true positives and false positive articles ie whether the articles are really on viral epidemics or not ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
 3.	Refine and rerun the query to create a corpus of 950 articles. This shall be the dataset for further metanalysis.![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
-        * Create the **country dictionary** using `amidict`:  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED
+        * Create the **country dictionary** using `amidict`:  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
 4.	Using ami search to get information about the countries where such epidemics are most likely to occur. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
 5.	Test sectioning on `epidemic50noCov/` to extract only those modules where the information about countries is most likely to be present. Annotation with dictionaries to create ami dataTables shall also be done. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED`
 5.	For ML techniques this shall be split into training, validation and test sets. ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
