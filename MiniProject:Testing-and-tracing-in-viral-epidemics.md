@@ -29,6 +29,7 @@ This miniproject is based on extracting information about testing and tracing do
 2.Creating dictionaries for the project using `AMI` . Searching for the test names for disease diagnosis in the scientific literature.
 
 3.Dictionary:Testing and tracing Dictionary
+
 ( https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml )
 
 4.Downloading a corpus of 950 articles using getpapers and using the `ami` section for the Sectioning of the papers.
