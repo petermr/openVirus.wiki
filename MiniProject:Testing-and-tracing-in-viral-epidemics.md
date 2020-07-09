@@ -9,6 +9,16 @@ Om Prakash
 
 ### Summary:
 The project aims to extract the information about various "Tests" to diagnose the viral infections during the epidemic and also to encircle the ways to prevent its further spread.
+"Contact tracing" is the process of identification of persons who may have come into contact with an infected person ("contacts") and subsequent collection of further information about these contacts.
+
+The goals of contact tracing are:
+
+Interrupting ongoing transmission and reduce the spread of an infection
+Alerting contacts to the possibility of infection and offer preventive services or prophylactic care
+To offer diagnosis, counseling and treatment to already infected individuals
+If the infection is treatable, helping prevent reinfection of the originally infected patient
+To learn about the epidemiology of a disease in a particular population
+
 
 ### Objective:
 This miniproject is based on extracting information about testing and tracing done in the viral epidemics.
@@ -22,6 +32,16 @@ This miniproject is based on extracting information about testing and tracing do
 ( https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml )
 
 4.Downloading a corpus of 950 articles using getpapers and using the `ami` section for the Sectioning of the papers.
+
+### How I created my dictionary:
+
+* Create a text file (.txt) containing a list of Terms related to "Testing and contact tracing"(From wikipedia or through research papers.)
+* Meanwhile, create a directory by giving command in the command prompt as : mkdir mydictionaries This is the ouput directory where you are going to get the dictionary.
+* Open the command prompt and give the command as: amidict -v --dictionary testing_and_tracing --directory mydictionaries --input test_trace.txt create --informat list --outformats xml,html
+
+* The input file in the syntax is the file which was downloaded in Step 1.
+* After giving the command in Step 4, it took a while to create the dictionary.
+* Open the folder 'mydictionaries' in the system, the dictionary is created as both xml and html file.
 
 ### Softwares used:
 1.`AMI `for creating dictionary and sectioning the corpus.
