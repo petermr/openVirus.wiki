@@ -121,6 +121,6 @@ I am stuck on downloading getpapers.
 But Node has been successfully installed.
 Currently me and my mentor is solving the issue.
 ### Current work
-Currently i am working on manual editing of dictionaries of funders till my issue get solved.
+Currently i am working on manual maintaining the dictionaries of funder till my issue get solved.
 
 Further work will be updated soon.
