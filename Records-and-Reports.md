@@ -455,6 +455,43 @@ PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha+Sana+INYAS interns
 - Allocating INYAS interns to their miniprojects.
 - Review of PMC papers to explain the interns about sectioning and output of xml files.
 
+### Meeting Record 11 
+#### Date 6th July 2020 Monday
+
+
+- HACKATHON over slack #coordination
+- Review of all miniprojects and progress made by mentors and their mentees 
+#### Summary
+- each INYAS student and their mentor should discuss how to create a single page , in Markdown,  **for Thursday** which reports the work to their classmates. The INYAS student should create this but ask for help whenever they need it. It can address:
+- what is the aim of the miniproject?
+- what resources are you using (don't just give a list; try to write something they would understand).
+- what has been done so far (again in terms they would understand)
+- mentors now each have a miniproject and a dictionary (possibly two). These should all have the same format and be organized in a consistent directory structure. Work between yourselves to ensure this (i.e. look at each others' miniprojects and dictionaries).
+
+### Meeting Record 12
+
+#### Date
+8th July 2020
+
+#### Participants
+PMR,Priya,Kareena,Rajan,Ambreen,Sana,Vaishali,Vanisha,Charles,INYAS interns
+
+#### Agenda
+- Record of last hackathon
+- Standup by each intern
+- INYAS presentations 1-page summary of the project (by INYAS) intern
+
+
+- summary of progress (by mentor) on (miniproject page)
+#### Priorities
+- KNIME
+- ami section/search/amidict
+- machine-learning
+
+
+
+
+
 
 
 
