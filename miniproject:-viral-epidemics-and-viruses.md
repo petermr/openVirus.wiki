@@ -9,25 +9,24 @@ Jitu Ram Bhargav
 ## INITIAL SUMMARY BY INYAS COLLABORATOR
 ### Why I am working on this project?
 - I am an MSc student and want to pursue PhD in related field.
-- Helpful in understanding the current scenerio in virus epidemics.
-- Give an idea about accesssing the online stored data and how to use the stored information for our reasearch.
+- Helpful in understanding the current scenario in viral epidemics.
+- Give an idea about accesssing the online stored data and how to use the stored information for our research.
 - This project will help me in understanding the research methodology by using computational biology and bioinformatics
 ### What is my Dictionary and where it come from?
-- My dictionary is wikidata and this come from ami.
+- My dictionary is `virus` created from wikidata using the software `ami`.
 ### What is in my corpus 950?
-- It consists of 950 articles which are taken from European PubMedCenteral.
+- It consists of 950 articles which are taken from European PubMedCentral.
 ## Bugs
-- Downloding or accessing problems and issues
-- Hoping that by communicating with the alloted mentor and members of OpenVirus group the problems can be solved till the completion of my four weeks programme
+- No bugs or issues faced till now,  Hoping that by communicating with the allocated mentor and members of OpenVirus group the problems can be solved till the completion of my four weeks programme
 ## From the project I learnt and understood that
-- I learnt about introductory basics of getpapers, ami, corpus 950 etc.
+- I learnt about purpose and usage of `getpapers`, `ami`, corpus 950 etc.
 - I understood how to update and edit pages on GitHub.
 - I came to know that from where I can collect the articles.
 ## Getpapers
 - An overall information of specific work on which an individual is working on.
 - It consists of the work done till date and tells that what will be the possibilities of further research in the topic under limits or beyond limits.
 ## Ami
-- An editing, analysing plateform for the processed documents and papers and also used for uploading data and create dictionaries.
+- An editing, analysing platform for the processed documents and papers and also used for uploading data and create dictionaries.
 
  
 
