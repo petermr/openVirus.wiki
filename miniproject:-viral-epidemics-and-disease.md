@@ -33,6 +33,8 @@ Dheeraj kumar
 
 ## constraints
 
+* * *
+
 ## Initial Summary
 (by collaborator Dheeraj)
 ### The aim of the mini-project
@@ -47,6 +49,8 @@ This is a group of 950 articles that have been downloaded from EuPMC via getpape
 * I am reading wikidata and learning how to update the dictionary.
 ### My goal
 * In this mini-project my main goal is that updating dictionary with ICD-10 using Wikidata.
+
+* * *
 
 ## Progress done
 1. The 50 articles in communal corpus `epidemic50noCov` were binary classified as true and false positives manually and a spreadsheet was developed.
