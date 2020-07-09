@@ -15,7 +15,7 @@ Jitu Ram Bhargav
 ### What is my Dictionary and where it come from?
 - My dictionary is wikidata and this come from ami.
 ### What is in my corpus 950?
-- It consists of 950 articles which are taken from European PibMedCenteral.
+- It consists of 950 articles which are taken from European PubMedCenteral.
 ## Bugs
 - Downloding or accessing problems and issues
 - Hoping that by communicating with the alloted mentor and members of OpenVirus group the problems can be solved till the completion of my four weeks programme
