@@ -3,7 +3,7 @@
 ## owner: 
 Priya
 ## collaborators:
-Dheeraj
+Dheeraj kumar
 
 ## miniproject summary
 #### proposed activities
