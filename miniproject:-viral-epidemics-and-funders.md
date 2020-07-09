@@ -111,17 +111,24 @@ Simranleen Singh
 # Summary
 ## Submitted by-
    Simranleen Singh
-## Introduction
+## Introduction:
 The theme of this project is to accumulate all the scientific data on Viral epidemic and funder under one and simply it so that it is easily accessible and understandable for all.
-## Preliminary work
-### Installation of getpapers
+## Preliminary work:
+
+I had to install several programs for the miniproject.
+One of them is getpapers using the link and information provided by my mentor(given below in the reference)
+### Installation of getpapers:
+
 Getpapers is a necessary software for this project as we have to download papers and then segregate it on basis of our necessity.
-So i started the process of downloading getpapers by the link and information provided by my mentor.
-I am stuck on downloading getpapers.
+
+## Blockers:
+Installing getpapers.
+
+##  Work done:
 But Node has been successfully installed.
-Currently me and my mentor is solving the issue.
 Reference : https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
 ### Current work
-Currently i am working on manual maintaining the dictionaries of funder till my issue get solved.
+Currently i am working on manual maintaining the dictionary funder till my issue get solved.
+Currently me and my mentor is solving the issue.
 
-Further work will be updated soon.
+                                   ***************Further work will be updated soon.***************
