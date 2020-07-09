@@ -123,8 +123,9 @@ Simranleen Singh
 
 ## Preliminary work:
 * My work would be first downloading useful software which will provide me easy access to the data which i am looking for and i will be able to download it and seggregate it whether it is useful to me or not.
-initially we have to install node for the framework of installing other softwares.
-One of them is getpapers using the link and information provided by my mentor(given below in the reference)
+* initially I have to installed node for the framework of installing other softwares.
+* One of them is getpapers using the link and information provided by my mentor(given below in the reference)
+Reference : https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
 ***
 
 ### Installation of getpapers:
@@ -133,11 +134,6 @@ Getpapers is a necessary software for this project as we have to download papers
 
 ## Blockers:
 Installing getpapers.
-***
-
-##  Work done:
-But Node has been successfully installed.
-Reference : https://github.com/petermr/tigr2ess/blob/master/installation/INSTALLATION.md
 ***
 
 ### Current work
