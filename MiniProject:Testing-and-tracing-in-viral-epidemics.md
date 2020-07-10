@@ -25,7 +25,7 @@ To learn about the epidemiology of a disease in a particular population.
 
 
 ### Objective:
-This miniproject is based on extracting information about testing and tracing done in the viral epidemics.
+This miniproject is based on extracting information about testing and tracing done in the viral epidemics the main objective of this project is to establish measures for vigilance and prevention of disease in people through the investigation and treatment of serious diseases spreading as well as to detect and treat various types of diseases through different type of testing collecting data
 
 ### Methodology:
 1.Conduct binary classification on communal corpus "EpidemicnoCov50" and create a spreadsheet.
