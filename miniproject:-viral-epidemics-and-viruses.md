@@ -67,20 +67,37 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 ***
 ***
 
-## INITIAL SUMMARY BY INYAS COLLABORATOR
-#### Why I am working on this project?
+### INITIAL SUMMARY BY INYAS COLLABORATOR
+## Why I am working on this project?
 - I am an MSc student and want to pursue PhD in related field.
 - Helpful in understanding the current scenario in viral epidemics.
 - Give an idea about accesssing the online stored data and how to use the stored information for our research.
 - This project will help me in understanding the research methodology by using computational biology and bioinformatics
-#### What is this miniproject about?
+
+## What is this miniproject about? Purpose and Goals
 (give details about the purpose of this project)
+
+## What are the different tools required in this miniproject?
+- `getpapers`
+- `ami`
+- `ami search` 
+- `ami section` 
+- `amidict` 
+
+## Overview of usage and significance of `getpapers` ?
+- An overall information of specific work on which an individual is working on.
+- It consists of the work done till date and tells that what will be the possibilities of further research in the topic under limits or beyond limits.
+
+## Overview of usage and significance of `ami`?
+- An editing, analysing platform for the processed documents and papers and also used for uploading data and create dictionaries.
+
 
 #### What is the meaning and purpose of a dictionary? How is it created?
 - My dictionary is `virus` created from wikidata using the software `ami`.
 
 #### What is in my corpus 950? How was it created?
 - It consists of 950 articles which are taken from European PubMedCentral.
+
 #### Bugs or issues
 - No bugs or issues faced till now,  Hoping that by communicating with the allocated mentor and members of openVirus group the problems can be solved till the completion of my four weeks programme
 
@@ -89,12 +106,6 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 - I understood how to update and edit pages on GitHub.
 - I came to know that from where I can collect the articles.
 
-#### Overview of usage and significance of `getpapers` ?
-- An overall information of specific work on which an individual is working on.
-- It consists of the work done till date and tells that what will be the possibilities of further research in the topic under limits or beyond limits.
-
-#### Overview of usage and significance of `ami`?
-- An editing, analysing platform for the processed documents and papers and also used for uploading data and create dictionaries.
 
 ***
 ***
