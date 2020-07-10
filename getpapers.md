@@ -119,10 +119,10 @@ version 11.11.0
 https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
 
 #### installation steps
-Run the following command at command prompt:
+- Run the following command at command prompt:
+`npm install --global getpapers`
 
-npm install --global getpapers
-Now run the command getpapers at the command prompt, and you should see something as below:
+- Now run the command `getpapers` at the command prompt, and you should see something as below:
 
 ![](https://user-images.githubusercontent.com/65625564/82546656-15a80300-9b76-11ea-8da6-1ad307dd3125.png)
 
