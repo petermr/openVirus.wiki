@@ -82,8 +82,8 @@ https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATIO
 #### steps of installation
 Open your command prompt, and run the following commands one after the other.
 
-nvm install 7
-nvm use 7.10.1
+- `nvm install 7`
+- `nvm use 7.10.1`
 
 #### installation of node
 successful
@@ -132,9 +132,9 @@ none reported
 
 #### test of installation
 
-You can run the test of installation by putting the command getpapers --version
-If you get the following, then installation is succesful.
-0.4.17
+You can run the test of installation by putting the command `getpapers --version`
+If you get the following, then installation is successful.
+`0.4.17`
 
 
 ### Tester 2
