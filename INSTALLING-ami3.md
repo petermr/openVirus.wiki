@@ -251,7 +251,7 @@ Reference: https://git-scm.com/downloads
 Check in Command Prompt: `git -version`
 
 ## 4. Open your Command Prompt and type:
-        `gitclone https://github.com/petermr/ami3.git`
+        `git clone https://github.com/petermr/ami3.git`
         `cd ami 3 `
         `mvn install -Dmaven.test.skip=true`
 
