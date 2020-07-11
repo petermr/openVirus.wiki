@@ -471,22 +471,32 @@ PMR+P+K+Rajan+Ambreen+Vaishali+Vanisha+Sana+INYAS interns
 ### Meeting Record 12
 
 #### Date
-8th July 2020
+9th July 2020 Thursday
 
 #### Participants
-PMR,Priya,Kareena,Rajan,Ambreen,Sana,Vaishali,Vanisha,Charles,INYAS interns
+PMR,Priya,Kareena,Rajan,Ambreen,Sana,Vaishali,Vanisha,Charles,INYAS interns,GY
 
 #### Agenda
 - Record of last hackathon
 - Standup by each intern
 - INYAS presentations 1-page summary of the project (by INYAS) intern
-
-
 - summary of progress (by mentor) on (miniproject page)
 #### Priorities
 - KNIME
 - ami section/search/amidict
 - machine-learning
+
+### Key Points
+- Allocation of regular responsibilities: Kareena (records and reports), Priya(software management), Rajan (technical management), Ambreen (miniproject management), Vaishali (dictionary management), Sana ( Managing and coordination INYAS interns), Vanisha (managing mini hackathon), Charles (???)
+- Presentation by each INYAS intern on Monday, To present their review in such a way so that their classmates are able to understand it. 
+- Rajan to coordinate with people using different OS (Windows10, Mac/Unix, Windows7, Mobile etc). INYAS interns Dheeraj and Om to create a wiki page summarizing the mobile properties (Github and Slack)
+- Review of each miniproject (update your project pages with progress made, Create pages for tools which you use) 
+- Everyone to commit their miniproject data on Github
+- Everyone to identify true negatives manually (papers not about viral epidemics)
+- Update your `ami` problems on PMR TODO for PMR to take action.
+
+
+  
 
 
 
