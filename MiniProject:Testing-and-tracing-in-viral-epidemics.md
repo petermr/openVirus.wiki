@@ -69,4 +69,4 @@ Usage of `knime` and `R`
 3. Dictionary for the Miniproject :
 https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml
 
-4.`AMI` sectioning
+4. `AMI` sectioning
