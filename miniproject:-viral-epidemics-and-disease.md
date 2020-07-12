@@ -47,6 +47,8 @@ In this mini project, we will be able to find diseases with the help of dictiona
 #### Corpus 950
 * This is a group of articles which based on epidemics and diseases. These articles contain information regarding diseases which are to be simplified.
 * This is a group of 950 articles that have been downloaded from EuPMC via getpapers.
+#### Eupmc
+This is an article website with a lot of knowledge.  There are millions of articles on it.  We are analyzing some of these and with the help of these articles, we are also creating a dictionary.
 ### Tools
 #### getpapers
 * It is a computer software capable of downloading a large number of articles from Eupmc and other sites.
@@ -64,6 +66,7 @@ Like in this mini project, we have created a dictionary of disease by this.
 * I have read about getpapers and EuPMC and also I have read about advanced search in EuPMC and Reading its articles too.
 * I am reading wikidata and learning how to update the dictionary.
 ### My goal
+* As we said that if diseases are known, then we can give medicines accordingly.  Therefore, our main goal will be to find out the names and diseases of them.
 * In this mini-project my main goal is that updating dictionary with ICD-10 using Wikidata.
 
 * * *
