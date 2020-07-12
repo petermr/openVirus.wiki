@@ -51,6 +51,20 @@ This Mini Project is set to find, How and which zoonotic diseases lead to the Vi
 
 ◾ `ami` for sectioning and searching.
 
+   **SECTIONING** : Sectioning of the dataset is usually done for greater precision.
+
+   1. downloaded the corpus of 950 papers using getpapers in XML, PDF and JSON file.
+
+                           getpapers -q "Zoonoses in Viral epidemics" -k 950 -o viral epidemics -x -p
+
+   2. To easy the process, made 5 subfolders of 200 corpus.
+
+   3. To divide the content of papers into sections of front, body, back and float groups, again open the Command Prompt and give the syntax:
+
+                                ami -p <name of directory> section
+
+   4. This will create a _subfolder of sections_ in each folder of the scientific paper which is there in your directory.
+
 ◾ `amidict` will be used for creating dictionaries, search and sectioning.
 
 ◾ `R` for data analysis / `KNIME` 
