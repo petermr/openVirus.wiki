@@ -64,20 +64,21 @@ This Mini Project is set to find, How and which zoonotic diseases lead to the Vi
                                 ami -p <name of directory> section
 
    4. This will create a _subfolder of sections_ in each folder of the scientific paper which is there in your directory.
+    
 
-◾ `amidict` will be used for creating dictionaries, search and sectioning.
+◾ `amidict` will be used for creating dictionaries.
 
 ◾ `R` for data analysis / `KNIME` 
 
 
 ***
- ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) **NOT STARTED** : sectioning of papers 
+ ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) **NOT STARTED** : KNIME, Keras, R 
 
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) **STARTED** :  dictionary   
 
 ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) **BLOCKED** : .
 
-![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) **FINISHED** : downloading and installing get papers, manual classification, list of zoonotic diseases, installing ami, getpapers, maven, jdk.
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) **FINISHED** : downloading and installing get papers, manual classification, list of zoonotic diseases, installing ami, getpapers, maven, jdk, sectioning of corpus950 
 
 
 
