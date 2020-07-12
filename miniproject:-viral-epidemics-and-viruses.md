@@ -99,7 +99,8 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 - My dictionary is `virus` created from wikidata using the software `ami`.
 
 #### What is in my corpus 950? How was it created?
-- It consists of 950 articles which are taken from European PubMedCentral.
+- It consists of 950 articles which are taken from European PubMedCentral with help of getpapers.
+- EuPMC is a collection of journals literature and research articles related to life sciences around the globe.
 
 #### Bugs or issues
 - No bugs or issues faced till now,  Hoping that by communicating with the allocated mentor and members of openVirus group the problems can be solved till the completion of my four weeks programme
