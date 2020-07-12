@@ -75,14 +75,17 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 - This project will help me in understanding the research methodology by using computational biology and bioinformatics
 
 ## What is this miniproject about? Purpose and Goals
-(give details about the purpose of this project)
+- To create and maintain a dictionary for viruses which are responsible for causing viral epidemic.
+- To find the papers and articles that are related to viruses and viral epidemic.
+- To identify the different types of viruses which causing viral epidemic around the globe.
+- To collect updated data from trusted sources which are related to viruses and viral epidemic.
 
 ## What are the different tools required in this miniproject?
-- `getpapers`
-- `ami`
-- `ami search` 
-- `ami section` 
-- `amidict` 
+- `getpapers`to obtain papers
+- `ami`for to create and maintain dictionary
+- `ami search`use for testing the dictionary 
+- `ami section`use for a document sectioning  
+- `amidict`tool for creating dictionary 
 
 ## Overview of usage and significance of `getpapers` ?
 - An overall information of specific work on which an individual is working on.
