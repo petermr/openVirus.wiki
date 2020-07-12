@@ -47,6 +47,19 @@ In this mini project, we will be able to find diseases with the help of dictiona
 #### Corpus 950
 * This is a group of articles which based on epidemics and diseases. These articles contain information regarding diseases which are to be simplified.
 * This is a group of 950 articles that have been downloaded from EuPMC via getpapers.
+### Tools
+#### getpapers
+* It is a computer software capable of downloading a large number of articles from Eupmc and other sites.
+* The following step is to install it in the computer.
+ 1. Install nvm
+ 2. Install node
+ 3. Install getpapers
+For more information see the following link.
+(https://github.com/petermr/openVirus/wiki/getpapers)
+#### ami
+* It is also a computer software, but it is useful for editing downloaded articles and gathering information from them and it also makes a dictionary.
+Like in this mini project, we have created a dictionary of disease by this.
+
 ### Work done
 * I have read about getpapers and EuPMC and also I have read about advanced search in EuPMC and Reading its articles too.
 * I am reading wikidata and learning how to update the dictionary.
