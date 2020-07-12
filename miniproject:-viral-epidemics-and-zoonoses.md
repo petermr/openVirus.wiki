@@ -41,7 +41,7 @@ This Mini Project is set to find, How and which zoonotic diseases lead to the Vi
 
 ◾ Downloaded the corpus of 950 articles using getpapers with the syntax:
 
-                    getpapers -q viral epidemics -k 950 -o viral epidemics -x -p
+                    getpapers -q "Zoonoses in Viral epidemics" -k 950 -o viral epidemics -x -p
 
 ## Software Used:
 
