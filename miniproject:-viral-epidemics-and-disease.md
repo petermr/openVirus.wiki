@@ -38,12 +38,15 @@ Dheeraj kumar
 ## Initial Summary
 (by collaborator Dheeraj)
 ### The aim of the mini-project
-The objective of this mini project is to find the diseases with the help of the dictionary while the viral pandemic spreads by using ContentMine software ( getpapers and ami)
+What is our aim first of all, that if we recognize diseases, then we will be able to give medicines for it.
+In this mini project, we will be able to find diseases with the help of dictionary in times of "viral epidemic" by using ContentMine software ( getpapers and ami)
 ### Resources
 #### Dictionary
-It's source is ICD-10(by WHO) and Wikidata Query Service and it was created using ami.
+* The names of all diseases are written in the dictionary of diseases, just like the dictionary contains a store of words.
+* It's source is ICD-10(by WHO) and Wikidata Query Service and it was created using ami.
 #### Corpus 950
-This is a group of 950 articles that have been downloaded from EuPMC via getpapers.
+* This is a group of articles which based on epidemics and diseases. These articles contain information regarding diseases which are to be simplified.
+* This is a group of 950 articles that have been downloaded from EuPMC via getpapers.
 ### Work done
 * I have read about getpapers and EuPMC and also I have read about advanced search in EuPMC and Reading its articles too.
 * I am reading wikidata and learning how to update the dictionary.
