@@ -147,9 +147,9 @@ dictionaries from C:\Users\ContentMine\dictionaries
 
 ### Smoke-Test for Machine Learning:
 
-1. Downloaded the requisite libraries in **Python** : _TensorFlow, Seaborn, NumPy, pandas, os_
+1. Downloaded the requisite libraries in **Python** : _TensorFlow, Seaborn, NumPy, pandas_
 2. Sorted out false positives from the corpus for a sample of 100 papers.
-3. Used python for XML parsing and converting it to text. This was done by importing: `xml.etree.ElementTree` library
+3. Used python for XML parsing and converting it to text. This was done by importing: _xml.etree.ElementTree_ library and using _Python loops_ to loop through all .xml files for extraction of abstracts as well as for conversion into .text (Library required: _os_ )
 4. For the Smoke test, this was only done for the abstracts within the paper.
 5. Prepared a rough layout for the classification within python. 
 
@@ -157,8 +157,9 @@ dictionaries from C:\Users\ContentMine\dictionaries
 
 ###  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `Up Next:`
 
-1. Finalize the code for binary classification in Python
-2. Run the smoke test for a sample of hundred papers
+1. Create separate text files for each paper. Split it into training and testing datasets. 
+2. Finalize the code for binary classification in Python
+3. Run the smoke test for a sample of hundred papers
 
 
 ***
