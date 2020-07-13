@@ -147,10 +147,11 @@ dictionaries from C:\Users\ContentMine\dictionaries
 
 ### Smoke-Test for Machine Learning:
 
-1. Sorted out false positives from the corpus for a sample of 100 papers.
-2. Used python for XML parsing and converting it to text. This was done by importing: `xml.etree.ElementTree` library
-3. For the Smoke test, this was only done for the abstracts within the paper.
-4. Prepared a rough layout for the classification within python. 
+1. Downloaded the requisite libraries in **Python** : _TensorFlow, Seaborn, NumPy, pandas, os_
+2. Sorted out false positives from the corpus for a sample of 100 papers.
+3. Used python for XML parsing and converting it to text. This was done by importing: `xml.etree.ElementTree` library
+4. For the Smoke test, this was only done for the abstracts within the paper.
+5. Prepared a rough layout for the classification within python. 
 
 ***
 
