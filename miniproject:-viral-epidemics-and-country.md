@@ -45,20 +45,12 @@ Time would be a major constraint since this must be completed within a maximum p
 
 1. Updated ami
 2. Created the country dictionary using the following function:
-
 `amidict -v --dictionary country --directory country --input country.txt create --informat list --outformats xml,html --wikilinks wikipedia, wikidata`
-
-
 3. Further details on dictionary creation: https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_dict.md
-
 4. Link to the created dictionary: https://github.com/petermr/openVirus/blob/master/dictionaries/test/country_new.xml
-
 5. Started the creation of a  spreadsheet of true and false positives for classification using both the _communal corpus_ as well as _Europe PMC search_
-
 6. Tested `ami section` on a corpus of 50 articles. Details: https://github.com/petermr/openVirus/wiki/ami:section
-
 7. Tested `ami search` on a corpus of 50 articles Details: https://github.com/petermr/openVirus/wiki/ami-search
-
 
 ***
 ***
@@ -74,21 +66,13 @@ Created a communal corpus and pushed it to GitHub. This was accomplished by down
 Next Steps (for reference): 
 
 1. Install git on your system
-
 2. Clone your repository using `git clone https://github.com/petermr/openVirus.git`
-
 3. Remember the location of your cloned document. Add folders in the specified location. 
-
 4. Go to the VS Code and open the folder where you cloned the repository. (Check git is enabled from settings)
-
 5. Go to source control section & click on git icon
-
 6. Give commit message & Commit the changes
-
 7. Add remote repo (Github repo)
-
 8. Push committed changes to GitHub repo
-
 9. Check changes on GitHub repo
 
 For Troubleshooting, check [FAQ](https://github.com/petermr/openVirus/wiki/FAQ)
