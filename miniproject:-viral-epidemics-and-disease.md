@@ -35,39 +35,38 @@ Dheeraj kumar
 
 * * *
 
+* * *
+
 ## Initial Summary
 (by collaborator Dheeraj)
 ### The aim of the mini-project
 What is our aim first of all, that if we recognize diseases, then we will be able to give medicines for it.
-In this mini project, we will be able to find diseases with the help of dictionary in times of "viral epidemic" by using ContentMine software ( getpapers and ami)
+In this mini project, we will be able to find diseases with the help of `disease` dictionary in times of "viral epidemic" by using ContentMine software ( getpapers and ami)
 ### Resources
 #### Dictionary
-* The names of all diseases are written in the dictionary of diseases, just like the dictionary contains a store of words.
-* It's source is ICD-10(by WHO) and Wikidata Query Service and it was created using ami.
+* The names of all diseases are updated in the dictionary of diseases which are helpful in searching particular diseases' words in the articles, just like the dictionary contains a store of words.
+* It's source is ICD-10(by WHO) and Wikidata and it was created using ami.
 #### Corpus 950
-* This is a group of articles which based on epidemics and diseases. These articles contain information regarding diseases which are to be simplified.
+* This is a group of articles which is based on viral epidemics and diseases. These articles contain information regarding diseases which are to be simplified.
 * This is a group of 950 articles that have been downloaded from EuPMC via getpapers.
 #### Eupmc
-This is an article website with a lot of knowledge.  There are millions of articles on it.  We are analyzing some of these and with the help of these articles, we are also creating a dictionary.
+This is a Pub Med Central website with a lot of scientific research knowledge articles. We are analyzing some of these articles for our mini-project, which are downloaded using getpapers.
 ### Tools
 #### getpapers
-* It is a computer software capable of downloading a large number of articles from Eupmc and other sites.
-* The following step is to install it in the computer.
- 1. Install nvm
- 2. Install node
- 3. Install getpapers
-For more information see the following link.
-(https://github.com/petermr/openVirus/wiki/getpapers)
+* It is a ContentMine software capable of downloading large number of articles from Eupmc.
+* See https://github.com/petermr/openVirus/wiki/getpapers for using.
 #### ami
-* It is also a computer software, but it is useful for editing downloaded articles and gathering information from them and it also makes a dictionary.
-Like in this mini project, we have created a dictionary of disease by this.
+* It is also a ContentMine software. It is used in creating a dictionary. It is useful for searching particular diseases' words that are updated in dictionary, sectioning downloaded articles and gathering information from them.
+* Like in this, we have created a dictionary of disease.
 
 ### Work done
 * I have read about getpapers and EuPMC and also I have read about advanced search in EuPMC and Reading its articles too.
 * I am reading wikidata and learning how to update the dictionary.
 ### My goal
-* As we said that if diseases are known, then we can give medicines accordingly.  Therefore, our main goal will be to find out the names and diseases of them.
+* As we said that if diseases are known, then we can give medicines accordingly.  Therefore, our main goal will be to find out the names of diseases that co-occur during viral epidemics.
 * In this mini-project my main goal is that updating dictionary with ICD-10 using Wikidata.
+
+* * *
 
 * * *
 
@@ -78,13 +77,23 @@ Like in this mini project, we have created a dictionary of disease by this.
 4. `getpapers` was used to create a corpus of `950` articles regarding human viral epidemics(expect COVID-19) by the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o mpc -f mpc/log.txt -k 950 -x -p`. JATS - `950` files, a `log` text document, XML -`949` files & PDF -`903` files were created.
 5. `ami search` was used successfully in the 950 article corpus, which was segmented into 4 folders each containing 200-250 articles.
 6. The 950 article corpus was sectioned successfully using `ami section`.
+7. The 950 article corpus was uploaded in GitHub (Thanks to Ambreen).
 
 ## Things need to be done
 (in the 950 article corpus)
-1. To upload the `950` article corpus in `GitHub`(Issue rectifying).
-2. To binary classify true and false positives manually.
-3. To use `KNIME` software for binary classification.
-4. To test the data classification on accuracy.
+1. To binary classify true and false positives manually (progressing).
+2. To use `KNIME` software for binary classification.
+3. To test the data classification on accuracy.
 
 ## Blocking
 1. Learning `KNIME` to use in binary classification.
+
+### Update
+#### Uploading corpus to GitHub
+(Reference from [Ambreen's update](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-country#-update-2) )
+1. Download VS code and clone the openVirus repository into your system.
+2. Open the `openVirus` folder in VS code (don't close it).
+3. Now open your openVirus folder in your directory and make your changes in it.
+4. Reopen the VS code that was minimized. Now commit the changes by selecting the commit symbol. It might take time with respect to your size of uploading files.
+5. After adding the remote repository, push the changes to GitHub.
+See [this video](https://www.youtube.com/watch?v=Fk12ELJ9Bww) for other clarification.
