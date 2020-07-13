@@ -20,3 +20,10 @@ Charles posted Issue
 post Issue
 
 <add link>
+
+## July 13,2020 :
+### Dictionaries :
+ 
+* Merging the country dictionaries available at : https://github.com/petermr/openVirus/tree/master/dictionaries/test
+* Builiding a software to recover names in the SPARQL dictionary funder(to amidict format)
+     :https://github.com/petermr/openVirus/blob/master/dictionaries/funders/sparql%20(4)
