@@ -109,6 +109,7 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 - I learnt about purpose and usage of `getpapers`, `ami`, corpus 950 etc.
 - I understood how to update and edit pages on GitHub.
 - I came to know that from where I can collect the articles.
+- I also understood about how to download and install software from GitHub.
 
 
 ***
