@@ -15,7 +15,7 @@ Pooja Paareek
 4.	Using ami search to get information about the countries where such epidemics are most likely to occur. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
 5.	Test sectioning on `epidemic50noCov/` to extract only those modules where the information about countries is most likely to be present. Annotation with dictionaries to create ami dataTables shall also be done. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED`
 5.	For ML techniques this shall be split into training, validation and test sets. ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
-6.	Use relevant machine learning techniques for the classification of data based on whether the papers are related to viral epidemics and the countries where the viral epidemics were reported. This shall primarily be done using Python. ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED`
+6.	Use relevant machine learning techniques for the classification of data based on whether the papers are related to viral epidemics and the countries where the viral epidemics were reported. This shall primarily be done using Python. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
 7.	The model shall be validated using the accuracy obtained when testing it upon the test data.  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
 
 **outcomes**
@@ -108,10 +108,57 @@ Converted SPARQL query results to XML format using the following command:
 amidict -p country_project -v --dictionary country --directory=target/dictionary --input=country_wikidata.xml create --informat=wikisparqlxml 
 ```
 Reference Dictionary: [country_converted](https://github.com/petermr/openVirus/blob/master/dictionaries/test/country_converted.xml)
- 
-###  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `Blocker:`
 
-None at the moment
+***
+***
+
+##  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Update 3:`
+13/07/2020
+
+### Dictionary validation:
+
+Used `amidict --validate` command to validate the dictionary: 
+
+1. Updated `ami`  
+2. Used the following code for dictionary validation: 
+`amidict --dictionary path/to/mydictionary -v display --fields --validate` 
+3. Result: 
+
+```
+Generic values (DictionaryDisplayTool)
+================================
+--testString        : d      null
+--wikilinks         : d [Lorg.contentmine.ami.tools.AbstractAMIDictTool$WikiLink;@2631f68c
+--fields            : m        []
+--files             : d        []
+--maxEntries        : d         3
+--remote            : d [https://github.com/petermr/dictionary]
+--validate          : m      true
+--help              : d     false
+--version           : d     false
+--dictionary        : d [C:\Users\eless\country_2]
+--directory         : d      null
+
+Specific values (DictionaryDisplayTool)
+================================
+list all fields
+dictionaries from C:\Users\ContentMine\dictionaries
+`````
+
+### Smoke-Test for Machine Learning:
+
+1. Sorted out false positives from the corpus for a sample of 100 papers.
+2. Used python for XML parsing and converting it to text. This was done by importing: `xml.etree.ElementTree` library
+3. For the Smoke test, this was only done for the abstracts within the paper.
+4. Prepared a rough layout for the classification within python. 
+
+***
+
+###  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `Up Next:`
+
+1. Finalize the code for binary classification in Python
+2. Run the smoke test for a sample of hundred papers
+
 
 ***
 ***
