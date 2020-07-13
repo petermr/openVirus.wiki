@@ -495,6 +495,24 @@ PMR,Priya,Kareena,Rajan,Ambreen,Sana,Vaishali,Vanisha,Charles,INYAS interns,GY
 - Everyone to identify true negatives manually (papers not about viral epidemics)
 - Update your `ami` problems on PMR TODO for PMR to take action.
 
+### Meeting Record 13
+
+#### Date
+13th july 2020 Monday
+
+#### Participants
+PMR,priya,kareena,rajan,ambreen,sana,vaishali,vanisha,charles,INYAS students (6),Clyde
+
+#### Agenda
+- Allocation of regular responsibilities: Kareena (records and reports), Priya(software management), Rajan (technical management), Ambreen (miniproject management), Vaishali (dictionary management), Sana ( Managing and coordination INYAS interns), Vanisha (managing mini hackathon), Charles (???)
+- Record of last meeting
+- Standup by each intern
+
+#### Key Points
+- Review of all dictionaries by core miniproject owners given together here https://github.com/petermr/openVirus/tree/master/dictionaries/test
+- Review of all miniprojects and the progress made (release of dictionary, release of corpus950, release of full.data.Tables using `amisearch` )
+
+ 
 
   
 
