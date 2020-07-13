@@ -64,7 +64,16 @@ This Mini Project is set to find, How and which zoonotic diseases lead to the Vi
                                 ami -p <name of directory> section
 
    4. This will create a _subfolder of sections_ in each folder of the scientific paper which is there in your directory.
+
+ **SEARCHING**
     
+   1. downloaded the corpus of 950 papers using the above same syntax in XML, PDF and JSON file.
+   
+   2. to search the dictionary of country drugs funders diseases, open the command prompt and give syntax:
+        
+                          ami -p <name of directory> search --dictionary country drugs funders diseases 
+   
+  3. open the directory and at the end of folder you will find various HTML Document.  
 
 ◾ `amidict` will be used for creating dictionaries.
 
@@ -78,7 +87,7 @@ This Mini Project is set to find, How and which zoonotic diseases lead to the Vi
 
 ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) **BLOCKED** : .
 
-![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) **FINISHED** : downloading and installing get papers, manual classification, list of zoonotic diseases, installing ami, getpapers, maven, jdk, sectioning of corpus950 
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) **FINISHED** : downloading and installing get papers, manual classification, list of zoonotic diseases, installing ami, getpapers, maven, jdk, sectioning of corpus950, ami search of corpus 950.
 
 
 
