@@ -55,7 +55,7 @@ My path includes ```home/my/software/ami3/target/appassembler/bin```
 [INFO] Finished at: 2020-07-08T16:09:45+05:30
 [INFO] --------------------------------------------------------------------------------------------------------------------
 ```
-3. Now, give the command `amidict --dictionary dictionarydir -v display --fields --validate`,where dictionarydir is the PARENT directory of your dictionary file. The following output will be shown :
+3. Now, for dictionary validation give the command `amidict --dictionary dictionarydir -v display --fields --validate`. This command can only be used after updating successfully,where `dictionarydir` is the `PARENT directory` of your dictionary file. The following output will be shown :
 
 ```
 Generic values (DictionaryDisplayTool)
