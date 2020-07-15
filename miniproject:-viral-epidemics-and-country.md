@@ -180,7 +180,30 @@ installed `getpapers `with using the information provided here: https://github.c
 3. Installed git
 * downloaded git
 * launched git bash
+* tested the installation by giving command `git --version` and got the `git version 2.27.0`
 
+4. Installed maven
+* download the maven by using https://maven.apache.org/install.html
+* download apache-maven-3.6.3-bin.tar.gz or apache-maven-3.6.3-bin.zip
+* extracted all files
+* set the path variable
+* test installation using `mvn -version` and got `apache maven version 3.6.3`
+
+5. open the command prompt and enter the following command one after another
+```
+git clone https://github.com/petermr/ami3.git
+
+cd ami3
+
+mvn install -Dmaven.test.skip=true
+```
+
++ tested the installation by using `ami --help` 
+* ami has installed sucessfully 
+* set the path for ami3
+* tried to run the `ami search` and `ami section` for initially 20 papers. 
+
+[`error : java should point to the jdk not jrk`]
 
 [further work in progress with the help of mentor Ambreen H]
 
