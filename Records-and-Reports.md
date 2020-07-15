@@ -511,6 +511,10 @@ PMR,priya,kareena,rajan,ambreen,sana,vaishali,vanisha,charles,INYAS students (6)
 #### Key Points
 - Review of all dictionaries by core miniproject owners given together here https://github.com/petermr/openVirus/tree/master/dictionaries/test
 - Review of all miniprojects and the progress made (release of dictionary, release of corpus950, release of full.data.Tables using `amisearch` )
+- Discussion on bringing up a communal project for all INYAS students to create a new dictionary of Indian geo-names (states, cities, etc.) . This will allow us to pinpoint papers describing viral epidemics in Indian regions. Vanisha and Sana will coordinate this. The resulting dictionary will have permanent value as it can support a wide range of projects (e.g. TIGR2ESS crops, climate change, etc.) INYAS students will also continue to be associated with their core project.
+
+
+
 
  
 
