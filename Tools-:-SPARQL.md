@@ -27,6 +27,14 @@
 * Reference TUTORIAL for creating queries : https://www.youtube.com/watch?v=kJph4q0Im98
 
 
+## adding labels
+We often need the human-readable labels for an Item. Almost all items have labels. However you have to use a `label SERVICE` for this:
+```
+SELECT ?funder ?funderLabel WHERE {
+  ?funder wdt:P3153 ?crossrefid .
+SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+}
+```
 
 
 
