@@ -36,5 +36,12 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en".
 }
 ```
 
+Every item has a `label` defined by adding `Label` as a suffix. So `funder` has `funderLabel` . The label is not a property but has to be *generated*. This is through a `SERVICE`
+```
+SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+```
+This is not easy to remember.
+
+
 
 
