@@ -42,7 +42,13 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en".
 ```
 This is not easy to remember. It will generate labels for all the variables (i.e. `?foo`) in the SELECT.
 
-
+Here's the first part of my output:
+```
+funder.         funderLabel
+ wd:Q750619	Chugai Pharmaceutical Co.
+ wd:Q746879	British Medical Research Council
+ wd:Q782600	Linköping University
+```
 
 
 
