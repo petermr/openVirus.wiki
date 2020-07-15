@@ -50,10 +50,3 @@ funder.         funderLabel
  wd:Q782600	Linköping University
 ```
 
-I have been using the same as : `SELECT ?item ?Crossref_funder_ID ?Crossref_funder_IDLabel WHERE {`
-  `SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }`
-  `OPTIONAL { ?item wdt:P3153 ?Crossref_funder_ID. }`
-`}`
-`LIMIT 100`
-
-What query did you run?
