@@ -40,7 +40,8 @@ Every item has a `label` defined by adding `Label` as a suffix. So `funder` has 
 ```
 SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
 ```
-This is not easy to remember.
+This is not easy to remember. It will generate labels for all the variables (i.e. `?foo`) in the SELECT.
+
 
 
 
