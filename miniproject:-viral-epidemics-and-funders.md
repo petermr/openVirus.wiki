@@ -73,7 +73,7 @@ Simranleen Singh
 
 
 ## Blockers:
-  _Cooccurrence folder came out empty even after successful run of `ami search ` when run with funders and country dictionary but successfully created full.data.tables
+ * ** _Cooccurrence folder** came out empty even after successful run of `ami search ` when run with funders and country dictionary but successfully created full.data.tables
 
 ** PMR the file should be **`full.dataTables.html`** - the precise names matter. Check that you have the former**
 
@@ -85,6 +85,8 @@ Simranleen Singh
 
 ## Constraints:
 
+Absence of a stable Internet connection
+
 ***
 
 **NOT STARTED:**
@@ -92,18 +94,19 @@ Simranleen Singh
 
 **STARTED**:
 * Working on usage of` KNIME `by looking into YouTube tutorials
-* Maintaining the dictionary FUNDERS
+* Maintaining the dictionary FUNDERS so that merging of the dictionaries could become easier
 
 **BLOCKED:**
 * Amisearch "_cooccurrence" not showing any data.
 * SPARQL2ami conversion of dictionary funder
-* Commiting the corpus 950 to Github 
+* Commiting the corpus 950 to Github
 
 **FINISHED:**
 * Creating the corpus 950
 * Ami search on the corpus 950
 * Sectioning the corpus 950
 * Creating the dictionary funder
+* Creating the SPARQL dictionary funder
 * Manual binary classification of corpus 50 "EpidemicnoCov50" 
 
 ***
