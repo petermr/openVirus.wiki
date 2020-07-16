@@ -30,6 +30,7 @@ Dheeraj kumar
 * `AMI` for creating and using dictionaries, sectioning.
 * `SPARQL` for creating dictionaries.
 * `KNIME` for workflow and analytics. 
+* `keras` for binary classification.
 
 ## constraints
 
@@ -78,6 +79,7 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 5. `ami search` was used successfully in the 950 article corpus, which was segmented into 4 folders each containing 200-250 articles.
 6. The 950 article corpus was sectioned successfully using `ami section`.
 7. The 950 article corpus was uploaded in GitHub (Thanks to Ambreen).
+8. Another `disease` dictionary was created with synonyms.
 
 ## Things need to be done
 (in the 950 article corpus)
@@ -86,10 +88,10 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 3. To test the data classification on accuracy.
 
 ## Blocking
-1. Learning `KNIME` to use in binary classification.
+1. Learning `KNIME` and `Keras` to use in binary classification.
 
-### Update
-#### Uploading corpus to GitHub
+## Update
+### Uploading corpus to GitHub
 (Reference from [Ambreen's update](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-country#-update-2) )
 1. Download VS code and clone the openVirus repository into your system.
 2. Open the `openVirus` folder in VS code (don't close it).
