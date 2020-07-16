@@ -82,7 +82,21 @@ Simranleen Singh
 
 ***
 
+## Software usage: 
 
+1. Core softwares:
+
+  * Node
+  * getpapers
+  * Java jdk
+  * Maven
+  * ami
+2. Optional softwares:
+
+  * KNIME
+  * R graphics
+  * Github desktop
+ 
 ## Constraints:
 
 Absence of a stable Internet connection
@@ -105,7 +119,7 @@ Absence of a stable Internet connection
 * Creating the corpus 950
 * Ami search on the corpus 950
 * Sectioning the corpus 950
-* Creating the dictionary funder
+* Creating the ami dictionary funder
 * Creating the SPARQL dictionary funder
 * Manual binary classification of corpus 50 "EpidemicnoCov50" 
 
