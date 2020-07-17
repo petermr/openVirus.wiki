@@ -71,6 +71,21 @@ Simranleen Singh
 
 ***
 
+## Committing the corpus 950 using Github desktop :
+
+* Installed Github desktop from : https://desktop.github.com
+* Cloned the repository openVirus into my system using Gitbash commandline : git clone https://github.com/petermr/openVirus.git
+* Open the folder where you want to upload your **CProject**.
+* Paste your project to the folder in **openVirus repository**(our remote repository) where you want to commit the files.
+* Open the Github desktop.
+* Go to '**File**', then '**Add Local Repository**'.
+* Now, choose the openVirus repository from your system.
+* Add a commit message and go to '**Commit to master**'.
+* After committing, go to '**Push to origin**'.
+* After completion of pushing the repository, your uploaded files can be viewed on the Github repository.
+
+
+***
 
 ## Blockers:
  * ** _Cooccurrence folder** came out empty even after successful run of `ami search ` when run with funders and country dictionary but successfully created full.data.tables
@@ -99,7 +114,6 @@ Simranleen Singh
  
 ## Constraints:
 
-Absence of a stable Internet connection
 
 ***
 
@@ -113,7 +127,6 @@ Absence of a stable Internet connection
 **BLOCKED:**
 * Amisearch "_cooccurrence" not showing any data.
 * SPARQL2ami conversion of dictionary funder
-* Commiting the corpus 950 to Github
 
 **FINISHED:**
 * Creating the corpus 950
@@ -122,6 +135,8 @@ Absence of a stable Internet connection
 * Creating the ami dictionary funder
 * Creating the SPARQL dictionary funder
 * Manual binary classification of corpus 50 "EpidemicnoCov50" 
+* Corpus 950 released
+* Dictionary funder released
 
 ***
 
