@@ -513,6 +513,27 @@ PMR,priya,kareena,rajan,ambreen,sana,vaishali,vanisha,charles,INYAS students (6)
 - Review of all miniprojects and the progress made (release of dictionary, release of corpus950, release of full.data.Tables using `amisearch` )
 - Discussion on bringing up a communal project for all INYAS students to create a new dictionary of Indian geo-names (states, cities, etc.) . This will allow us to pinpoint papers describing viral epidemics in Indian regions. Vanisha and Sana will coordinate this. The resulting dictionary will have permanent value as it can support a wide range of projects (e.g. TIGR2ESS crops, climate change, etc.) INYAS students will also continue to be associated with their core project.
 
+### Meeting Record 14
+
+#### Date
+16th July 2020 Thursday
+
+#### Participants
+PMR,priya,kareena,rajan,sana,vaishali,vanisha,charles,INYAS interns
+
+#### Key Points
+- Allocation of regular responsibilities: Kareena (records and reports), Priya(software management), Rajan (technical management), Ambreen (miniproject management), Vaishali (dictionary management), Sana ( Managing and coordination INYAS interns), Vanisha (managing mini hackathon), Charles (???)
+- Record of last meeting
+- Standup by each core intern + inyas intern
+- Discussion on Wikidata volunteers, for starting communication with wikipedia people and editing page(that means getting a wikpedia name)
+- Dheeraj, Jitu and Om - to create a wiki page on using software on mobile. Priya to coordinate with them.
+- SPARQL and Wikidata issues (if any) and progress made by interns
+- Use of wikibase language and label
+- Sparql tutorial to be created by all the interns who have used it.
+- any other technical issues faced by anyone
+
+
+
 
 
 
