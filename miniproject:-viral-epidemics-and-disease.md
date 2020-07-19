@@ -99,3 +99,5 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 4. Reopen the VS code that was minimized. Now commit the changes by selecting the commit symbol. It might take time with respect to your size of uploading files.
 5. After adding the remote repository, push the changes to GitHub.
 See [this video](https://www.youtube.com/watch?v=Fk12ELJ9Bww) for other clarification.
+
+_NOTE_ : If already had cloned the repository, first **pull** the repo and then push the changes.
