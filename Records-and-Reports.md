@@ -532,6 +532,10 @@ PMR,priya,kareena,rajan,sana,vaishali,vanisha,charles,INYAS interns
 - Sparql tutorial to be created by all the interns who have used it.
 - any other technical issues faced by anyone
 
+### Midweek update (debug)
+- For all those who faced issue with empty cooccurence (bug) after running `ami search` on corpus, To Re-run `git pull` and re-install `ami` for getting the desired output in cooccurence. 
+
+
 
 
 
