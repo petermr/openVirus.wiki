@@ -50,6 +50,9 @@ Simranleen Singh
 
 * Corpus 950 is now available at : https://github.com/petermr/openVirus/tree/master/miniproject/funder
 
+❓ How I committing my corpus 950 :
+
+  Scroll down and see **committing the corpus 950 to github**.
 
 ***
 
@@ -106,21 +109,21 @@ Simranleen Singh
 * After committing, go to '**Push to origin**'.
 * After completion of pushing the repository, your uploaded files can be viewed on the Github repository.
 
-
+💡 Tip : Committing the corpus in parts of five will make the uploading easy.
 ***
 
 ## Updating ami : 🟩`DONE`
 
 * Open command prompt and type : 
 
-`cd ami3`
-`git pull`
-`mvn clean install -Dmaven.test.skip=true `
+       `cd ami3`
+       `git pull`
+       `mvn clean install -Dmaven.test.skip=true `
 
 * Wait for sometime till the command runs.
 * A BUILD SUCCESS message comes out in the command prompt.
 
-💡Tip: If you are getting BUILD FAILURE, then close if any other command prompt is open on your system.
+💡 Tip: If you are getting BUILD FAILURE, then close if any other command prompt is open on your system.
 
 ## Blockers: 🟥`BLOCKED ON`
 
