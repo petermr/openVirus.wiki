@@ -123,7 +123,7 @@ Simranleen Singh
 * Wait for sometime till the command runs.
 * A BUILD SUCCESS message comes out in the command prompt.
 
-💡 Tip: If you are getting BUILD FAILURE, then close if any other command prompt is open on your system.
+💡 Tip: If you are getting BUILD FAILURE, then close the other command prompt if it is open on your system.
 
 ## Blockers: 🟥`BLOCKED ON`
 
