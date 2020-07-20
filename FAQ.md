@@ -291,3 +291,6 @@ There may be multiple reasons for this error while you are making a pull request
 This probably means you haven't got a JAR file for `ami` or haven't set the PATH to point to it.
 See https://github.com/petermr/openVirus/wiki/INSTALLING-ami3 for help (there are indications of how to set your path).
 
+## "`fatal: the remote end hung up unexpectedly`", why does it occur?
+* It is due to the **low network connectivity** problem while cloning large repository like `ami3` repository.
+* See https://github.com/petermr/openVirus/wiki/Tools:-ami3#where-do-i-get-ami to rectify the error.
