@@ -145,6 +145,15 @@ dictionaries from C:\Users\ContentMine\dictionaries
 2. Finalize the code for binary classification in Python
 3. Run the smoke test for a sample of hundred papers
 
+##  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Update 3:`
+20/07/2020
+
+### Ami search for cooccurrence:
+1. Updated 'ami`
+2. Ran `ami search` again for getting the coocurrence on the corpus of 950 papers downloaded using getpapers
+3. Resuls: 
+* __cooccurrence folder containing 2 subfolders country, country-country, allPlots.svg (Each folder contains non-empty files)
+
 
 ***
 ***
