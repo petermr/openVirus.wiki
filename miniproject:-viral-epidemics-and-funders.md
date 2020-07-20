@@ -88,7 +88,7 @@ Simranleen Singh
 ***
 
 ## Blockers:
- 
+ SPARQL2 AMI conversion
 
 ***
 
