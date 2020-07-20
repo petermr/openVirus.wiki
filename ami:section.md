@@ -280,6 +280,34 @@ titles and adds counts. Preliminary results for 950 "viral epidemics" (without t
 
 https://github.com/petermr/openVirus/tree/master/viral_epidemics
 
+(some common titles - see link for better display)
+<pre>
+cTree 950
+eupmc_result.json 950
+results 950
+search 950
+country 950
+drugs 950
+funders 950
+word 806
+frequencies 806
+sections 806
+floats-group 806
+front 806
+article-meta 806
+UNKspan 4
+journal-meta 806
+body 782
+introduction 337
+protein__and_peptide_base 4
+discussion 206
+limitations 4
+results 184
+contribution_of_all_virus 3
+deficiency_of_hif_1α_in_a 3
+phylogenetic_analysis_of 3
+symbolic_transfer_entropy 3
+</pre>
 
 
 
