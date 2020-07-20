@@ -19,7 +19,13 @@ This miniproject is set to find, in literature, whether the reported NPIs have a
 
 ## Software
 * `amidict` will be used for creating dictionaries
+** `amidict` installation failed due to objective errors. `SPARQL` is then opted. 
+** Current step: merging multiple SPARQL queries
+
 * `getpapers` for retrieving papers in new corpora
+** `getpapers` paper retrieving failed due to proxy server.
+** Current step: Attempts of reducing corpus size/ work locally.
+
 * `KNIME` for data flow
 * `R` for data analyses and visualisation
 
