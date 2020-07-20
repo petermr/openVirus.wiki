@@ -270,6 +270,17 @@ AMISectionTool cTree: PMC7300792 ...
 
 
 
+# hypertree
+(UNTESTED)
+
+```ami -p <project> section --hypertree mincount=2
+```
+generates files `hypertree.html` and `hypertree.xml` as `CProject` children . This aggregates all the sections with common 
+titles and adds counts. Preliminary results for 950 "viral epidemics" (without the documents) gives
+
+https://github.com/petermr/openVirus/tree/master/viral_epidemics
+
+
 
 
 
