@@ -3,7 +3,9 @@ Priya
 ### Dictionary :
 Disease
 ### Find here :
-https://github.com/petermr/openVirus/tree/master/dictionaries/diseases
+https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_new.xml
+### Creation : 
+https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease.md
 ### Overview : 
 This dictionary contains the names of diseases that commonly occur and the names of co-occuring diseases during a viral epidemic.
 
