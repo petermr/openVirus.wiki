@@ -139,21 +139,44 @@ dictionaries from C:\Users\ContentMine\dictionaries
 
 ***
 
-###  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `Up Next:`
-
-1. Create separate text files for each paper. Split it into training and testing datasets. 
-2. Finalize the code for binary classification in Python
-3. Run the smoke test for a sample of hundred papers
-
 ##  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Update 3:`
 20/07/2020
 
 ### Ami search for cooccurrence:
 1. Updated 'ami`
-2. Ran `ami search` again for getting the coocurrence on the corpus of 950 papers downloaded using getpapers
-3. Resuls: 
+2. Ran `ami search` again for getting the coocurrence on the corpus of 950 papers downloaded using `getpapers`
+3. Results: 
 * __cooccurrence folder containing 2 subfolders country, country-country, allPlots.svg (Each folder contains non-empty files)
+* errrors may arise due to a faulty dictionary
 
+
+### Refining the country dictionary:
+1. Updated the wikidata query to remove irrelevant names from the country dictionary and also to sort it by country names:
+2. Query used: 
+
+```
+#Find ISO 3166-1 alpha-2 country codes
+SELECT ?country ?countryLabel ?code ?wikipedia ?countryAltLabel
+WHERE
+{  ?country wdt:P297 ?code .
+   
+ OPTIONAL { ?wikipedia schema:about ?country .
+ ?wikipedia schema:isPartOf <https://en.wikipedia.org/>.
+} .
+ SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en"
+                         
+}
+}
+
+ORDER BY (?countryLabel)
+```
+
+###  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `Up Next:`
+
+1. Create separate text files for each paper. Split it into training and testing datasets. 
+2. Finalize the code for binary classification in Python
+3. Run the smoke test for a sample of hundred papers
+4. Remove flags from the dictionary
 
 ***
 ***
