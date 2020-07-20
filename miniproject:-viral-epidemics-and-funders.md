@@ -88,12 +88,7 @@ Simranleen Singh
 ***
 
 ## Blockers:
- * ** _Cooccurrence folder** came out empty even after successful run of `ami search ` when run with funders and country dictionary but successfully created full.data.tables
-
-** PMR the file should be **`full.dataTables.html`** - the precise names matter. Check that you have the former**
-
-**PMR: Did you get populated columns for `country` and `funders` in your `full.dataTables.html` ?**  
-----------------Yes, they are pretty much populated.-------------------------------------------
+ 
 
 ***
 
@@ -125,7 +120,6 @@ Simranleen Singh
 * Maintaining the dictionary FUNDERS so that merging of the dictionaries could become easier
 
 **BLOCKED:**
-* Amisearch "_cooccurrence" not showing any data.
 * SPARQL2ami conversion of dictionary funder
 
 **FINISHED:**
