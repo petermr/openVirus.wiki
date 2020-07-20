@@ -15,6 +15,25 @@ You will need `git` installed. Clone it using
 git clone https://github.com/petermr/ami3.git
 ```
 
+**For Windows:** If you get the following error:
+```
+Cloning into ami3...
+remote : Enumerate objects: 1936, done
+remote : Counting objects: 100% (1936/1936), done.
+remote : Compressing objects: 100% (1155/1155), done.
+error: RPC failed; curl 18 transfer closed with outstanding read data
+fatal: the remote end hung up unexpectedly
+fatal: early EOF
+fatal: index-pack failed
+```
+Use the following commands step-by-step:
+```
+git clone https://github.com/petermr/ami3 --depth 1
+cd ami3
+git fetch --unshallow
+```
+See [FAQ](https://github.com/petermr/openVirus/wiki/FAQ) for reason.
+
 ### running from jar files
 The repository is at: https://github.com/petermr/ami3-jars .
 
