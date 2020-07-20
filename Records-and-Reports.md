@@ -533,32 +533,22 @@ PMR,priya,kareena,rajan,sana,vaishali,vanisha,charles,INYAS interns
 - any other technical issues faced by anyone
 
 ### Midweek update (debug)
-- For all those who faced issue with empty cooccurence (bug) after running `ami search` on corpus, To Re-run `git pull` and re-install `ami` for getting the desired output in cooccurence. 
+- For all those who faced issue with empty cooccurence (bug) after running `ami search` on corpus, To Re-run `git pull` and re-install `ami` for getting the desired output in cooccurence.
 
+### Meeting Record 15
 
+#### Date
+20th July 2020 Monday
 
+#### Participants
+PMR,Priya,Ambreen,Vaishali,Charles,Sana,INYAS interns(Urja,Dheeraj,Pooja,Simranleen)
 
-
-
-
- 
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
+#### Key points
+1. Reviewing each of their mini-projects by interns => Project review (similar to Code review). The other attendees critiqued the wiki and the presentation.
+2. Ambreen and PMR explained the importance and use of Smoke test and ML technique in mini-projects. 
+3. Vaishali and Priya done Smoke test for KNIME. Ambreen pursuing with ML technique for her mini-project.
+4. A separate project for the INYAS interns was called off and were told to pursue with their mentors in their mini-projects.
+5. Standups given by INYAS interns. They are evolved as "middle management" and the **beta-testers** in their mini-projects.
+6. The issues regarding dictionaries were reported.
+7. Needs for additional tools, especially (AMI, AMIDict) <---> toolBox (Jupyter, R, KNIME) as feature requests will be submitted as Issues.
+8. The presentations are considered to make as short video clips as part of the output.
