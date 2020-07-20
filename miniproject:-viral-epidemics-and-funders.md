@@ -20,19 +20,20 @@ Simranleen Singh
 
 
 ## Methodology:
-* Using the communal corpus `Epidemic50noCov` on 50 articles.
-* Subjecting them to binary Classification based on various parameters- related to viral epidemic or not, funders named or not and so on.
-* Rerunning the query to get a corpus of 950 articles.
-* Work on sectioning to filter the module of Acknowledgement or Funding in the paper, as it is the sole part of a scientific paper where Funders are more likely to occur.
-* Using Machine Learning tools for entity extraction so that we can look for particular and very specific phrases, words and regex in those scientific papers.
-* Subjecting the spreadsheets to analysis in order to find which funders are the most active.  
+* Using the communal corpus `Epidemic50noCov` on 50 articles.  🟩`DONE`
+* Subjecting them to binary Classification based on various parameters- related to viral epidemic or not, funders named or not and so on.  🟩`DONE`
+* Rerunning the query to get a corpus of 950 articles.  🟩`DONE`
+* Work on sectioning to filter the module of Acknowledgement or Funding in the paper, as it is the sole part of a scientific paper where Funders are more likely to occur. 🟩`DONE`
+* Creating dictionary Funder using ami and SPARQL/Wikidata Query Service. 🟩`DONE`
+* Using Machine Learning tools for entity extraction so that we can look for particular and very specific phrases, words and regex in those scientific papers. 🟪`NOT STARTED`
+* Subjecting the spreadsheets to analysis in order to find which funders are the most active. 🟪`NOT STARTED`
 
 ***
 
  
 
 
-## corpora:
+## Corpora: 
 * Initial Commmunal Corpus named `Epidemic50noCov `for 50 articles.
 * Next, a new corpus of **950 articles** using the Dictionary funders.
 * Downloaded the corpus of 950 articles using getpapers with the syntax:
@@ -44,7 +45,7 @@ Simranleen Singh
 
 
 
-## dictionaries
+## Dictionaries: 
 * Dictionary funder :   https://github.com/petermr/openVirus/blob/master/dictionaries/test/funder.xml
  How I created the dictionary? What source did I use? Overview to my dictionary?
 
@@ -52,11 +53,11 @@ Simranleen Singh
 
 ***
 
-# software:
-1. `ami` for the creation of dictionary, sectioning for precision:**
+# Software:
 
+1. `ami` for the creation of dictionary, sectioning for precision:  🟩`DONE`
 
-   * To download my corpus of 950 articles in XML format in the directory miniproject.
+ * To download my corpus of 950 articles in XML format in the directory miniproject:
    * Open the Command Prompt and give the syntax: 
           `getpapers -q "Funders in viral epidemics" -o miniproject -f mycorpus/log.txt -k 950 -x -p`
    * To divide the content of your papers into sections, again open the Command Prompt and give the syntax: 
@@ -65,14 +66,12 @@ Simranleen Singh
    * Open the folder **sections**, you will get **subfolders** as - Front, Body, Back, etc. 
    * This completes the sectioning part of my project.
 
-2.  `ami search`ing done, full.data.tables created for the dictionary funder.
-3. `KNIME` for machine learning and data mining.
-4. `R` for analysis and to display the results graphically.
-
+2.  `ami search`ing, full.data.tables and `_cooccurrence` created for the dictionary funder. 🟩`DONE`
+3. `KNIME` for machine learning and data mining. 🟪`NOT STARTED`
+4. `R` for analysis and to display the results graphically. 🟪`NOT STARTED`
 ***
 
-## Committing the corpus 950 using Github desktop :
-
+## Committing the corpus 950 using Github desktop : 🟩`DONE`
 * Installed Github desktop from : https://desktop.github.com
 * Cloned the repository openVirus into my system using Gitbash commandline : git clone https://github.com/petermr/openVirus.git
 * Open the folder where you want to upload your **CProject**.
@@ -87,8 +86,22 @@ Simranleen Singh
 
 ***
 
-## Blockers:
- SPARQL2 AMI conversion of dictionary Funder
+## Updating ami : 🟩`DONE`
+
+* Open command prompt and type : 
+
+`cd ami3`
+`git pull`
+`mvn clean install -Dmaven.test.skip=true `
+
+* Wait for sometime till the command runs.
+* A BUILD SUCCESS message comes out in the command prompt.
+
+💡Tip: If you are getting BUILD FAILURE, then close if any other command prompt is open on your system.
+
+## Blockers: 🟥`BLOCKED ON`
+
+SPARQL2 AMI conversion of dictionary Funder
 
 ***
 
@@ -101,6 +114,7 @@ Simranleen Singh
   * Java jdk
   * Maven
   * ami
+
 2. Optional softwares:
 
   * KNIME
@@ -112,17 +126,17 @@ Simranleen Singh
 
 ***
 
-**NOT STARTED:**
+### NOT STARTED:🟪
 * Binary classification using `KNIME`
 
-**STARTED**:
-* Working on usage of` KNIME `by looking into YouTube tutorials
+### STARTED:🟨
+*  Working on usage of` KNIME `by looking into YouTube tutorials
 * Maintaining the dictionary FUNDERS so that merging of the dictionaries could become easier
 
-**BLOCKED:**
-* SPARQL2ami conversion of dictionary funder
+### BLOCKED:🟥
+*  SPARQL2ami conversion of dictionary funder
 
-**FINISHED:**
+### FINISHED:🟩
 * Creating the corpus 950
 * Ami search on the corpus 950
 * Sectioning the corpus 950
