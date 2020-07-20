@@ -20,7 +20,7 @@ This miniproject is set to find, in literature, whether the reported NPIs have a
 ## Software
 * `amidict` will be used for creating dictionaries
 
-   `amidict` installation failed due to objective errors. `SPARQL` is then opted. 
+   `ami` installation failed due to objective errors. `SPARQL` is then opted. 
 
    Current step: merging multiple SPARQL queries
 
