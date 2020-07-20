@@ -67,28 +67,30 @@ Simranleen Singh
 
 # Software:
 
-1. `ami` for the creation of dictionary, sectioning for precision:  🟩`DONE`
+**1.** `ami` for the creation of dictionary, sectioning for precision:  🟩`DONE`
 
- * To download my corpus of 950 articles in XML format in the directory miniproject:
+* To download my corpus of 950 articles in XML format in the directory miniproject:
 
-   * Open the Command Prompt and give the syntax: 
+* Open the Command Prompt and give the syntax: 
 
           `getpapers -q "Funders in viral epidemics" -o miniproject -f mycorpus/log.txt -k 950 `
 
-   * To divide the CProject into sections, again open the Command Prompt and give the syntax in the Command prompt: 
+* To divide the CProject into sections, again open the Command Prompt and give the syntax in the Command prompt: 
 
              `ami -p miniproject section`
 
-   * This will create a subfolder of sections in each folder of the scientific paper which is there in your directory.
+* This will create a subfolder of sections in each folder of the scientific paper which is there in your directory.
 
-   * Open the folder **sections**, you will get **subfolders** as - Front, Body, Back, etc. 
+* Open the folder **sections**, you will get **subfolders** as - Front, Body, Back, etc. 
 
-   * This completes the sectioning part of my project.
+* This completes the sectioning part of my project.
 
 
-2.  `ami search`ing, full.data.tables and `_cooccurrence` created for the dictionary funder. 🟩`DONE`
-3. `KNIME` for machine learning and data mining. 🟪`NOT STARTED`
-4. `R` for analysis and to display the results graphically. 🟪`NOT STARTED`
+**2.**  `ami search`ing, full.data.tables and `_cooccurrence` created for the dictionary funder. 🟩`DONE`
+
+**3.** `KNIME` for machine learning and data mining. 🟪`NOT STARTED`
+
+**4.** `R` for analysis and to display the results graphically. 🟪`NOT STARTED`
 
 ***
 
