@@ -22,6 +22,35 @@ Easy if I had done it carefully. I now have a virtual Python environment `my_env
 
 
 
+## ML Toolkits
+
+### Sci-Kit Learn
+Sci-Kit Learn (sklearn) is arguably the most used python library for machine learning applications. It has functionalities that enable every popular application of ML algorithms. There are a number of powerful ML models that can be used through this platform ranging from simple supervised methods, such as regression; slightly more complex supervised models, such as support vector machines; advanced supervised models, such as neural networks; and unsupervised methods, such as PCA or K-means clustering.
+
+
+#### Installation
+This is a standard python library and can, therefore, be installed through pip on the command line. This can be done by typing: 
+
+`pip3 install sklearn`
+
+#### Feature Extraction with sklearn
+Sklearn incorporates many tools to convert image and text files to meaningful numerical representations. All pre-processing is performed with the same basic methodology. 
+
+
+1. You import and instantiate the method you wish to use to represent your data (In this case it would convert text to a TF-IDF vector representation).
+
+`from sklearn.feature_extraction.text import TfidfVectorizer`
+
+`vectorizer = TfidfVectorizer()`
+
+2. You feed this feature extraction method your data using the 'fit_transform' method. It will then construct your representation for you.
+
+`mydata = ['mystring1', 'mystring2', 'mystring3']`
+
+`tfidf_matrix = vectorizer.fit_transform(mydata)`
+
+
+The output is then a matrix consisting of TF-IDF vectors with one row for every document in your corpus. This same workflow can be applied to pretty much any pre-processing step using this library.
 
 
 ## Tutorials
