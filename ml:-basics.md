@@ -37,6 +37,21 @@ Most algorithms describe an individual instance whose category is to be predicte
 
 PMR: My experience is that it pays to have good feature extraction before the ML. That's why dictionaries and sectioning are so important. For example if you do word frequency analysis on our current corpora the commonest words in section titles are likely to be "Introduction"  , "methods", etc. This would be useful to distinguish our corpus from  sports reports ("Teams", "Fixtures") but for science they occur in  most papers so there is a lot of  "noise".  However it might help to distinguish articles from reviews.
 
+## precision and recall
+
+(True/False)(Positive/Negative). https://en.wikipedia.org/wiki/Precision_and_recall . This is the basis of measurement of how well your methods are working.  Note that at the start we do not have any negative measure. We cannot tell whether `getpapers` missed articles. However once you have classified your corpus (or a section of it) you will know whether your methods have missed documents or sections. That is why you need the human-intensive process of annotation. 
+
+**There is no magic!**
+
+from Wikipedia
+
+<blockquote>
+Precision and recall
+
+In pattern recognition, information retrieval and classification (machine learning), precision (also called positive predictive value) is the fraction of relevant instances among the retrieved instances, while recall (also known as sensitivity) is the fraction of the total amount of relevant instances that were actually retrieved. Both precision and recall are therefore based on an understanding and measure of relevance.
+Suppose a computer program for recognizing dogs in photographs identifies 8 dogs in a picture containing 12 dogs and some cats. Of the 8 identified as dogs, 5 actually are dogs (true positives), while the rest are cats (false positives). The program's precision is 5/8 while i… 
+</blockquote>
+
 ### Feature creation tools
 
 AMI itself extracts the features and deliberately leaves it to other tools to do the analysis. The results subtree (e.g. `results.xml`) can be mined for words and you will probably want to investigate how to extract these.
