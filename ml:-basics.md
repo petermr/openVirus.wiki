@@ -37,3 +37,18 @@ Most algorithms describe an individual instance whose category is to be predicte
 
 PMR: My experience is that it pays to have good feature extraction before the ML. That's why dictionaries and sectioning are so important. For example if you do word frequency analysis on our current corpora the commonest words in section titles are likely to be "Introduction"  , "methods", etc. This would be useful to distinguish our corpus from  sports reports ("Teams", "Fixtures") but for science they occur in  most papers so there is a lot of  "noise".  However it might help to distinguish articles from reviews.
 
+### Feature creation tools
+
+AMI itself extracts the features and deliberately leaves it to other tools to do the analysis. The results subtree (e.g. `results.xml`) can be mined for words and you will probably want to investigate how to extract these.
+
+NOTE. do not start writing code without posting your ideas. It is likely that someone has already written tools to do similar jobs and that KNIME, Jupyter, R etc. can do this with little effort. So please post your requirements first.
+
+Some of this overlaps with Natural Language Processing (NLP). Again KNIME, Jupyter and other tools can do everything you are likely to need in the next month.
+
+Among the techniques you may need are:
+
+* **regular expressions.**
+ There are many good interactive tutorials and you can learn the basics in 30 minutes. (at random: https://regexone.com/ , https://regexr.com/) Note that wildcards in filenames are not regular expressions. However they are not a golden hammer [ Geek humour if you like that (https://xkcd.com/208/ ) . (https://blog.codinghorror.com/regular-expressions-now-you-have-two-problems/ ). And NEVER use regexes for HTML or XML. (https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1733489#1733489 - first answer)
+* **xpath.**
+ https://en.wikipedia.org/wiki/XPath#Examples - the rest is a bit heavy . Or https://www.baeldung.com/java-xpath . We use xpath in navigating the CProject trees . You'll find it in some ami commands. (You only have to create the expression, not the code).
+
