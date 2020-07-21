@@ -52,6 +52,19 @@ Sklearn incorporates many tools to convert image and text files to meaningful nu
 
 The output is then a matrix consisting of TF-IDF vectors with one row for every document in your corpus. This same workflow can be applied to pretty much any pre-processing step using this library.
 
+#### Classification with sklearn
+
+There are a wide range of classification algorithms available for use within this toolkit. Links to the more popular models for classification can be found below. There are comprehensive descriptions of the mathematics/working principles of these models to be found through the same links.
+
+* [Linear Models](https://scikit-learn.org/stable/modules/linear_model.html) 
+* [Support Vector Machines](https://scikit-learn.org/stable/modules/svm.html)
+* [Supervised Neural Networks](https://scikit-learn.org/stable/modules/neural_networks_supervised.html)
+
+#### Potentially Useful Functions of sklearn
+
+* [Latent Dirichlet Allocation](https://scikit-learn.org/stable/modules/decomposition.html#latent-dirichlet-allocation-lda)
+* [Standardization and Normalization](https://scikit-learn.org/stable/modules/preprocessing.html)
+* [Classification Metrics (F1 score, precision/recall, accuracy etc.)](https://scikit-learn.org/stable/modules/model_evaluation.html)
 
 ## Tutorials
 
