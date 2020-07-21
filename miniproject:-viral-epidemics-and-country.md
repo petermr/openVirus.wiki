@@ -171,6 +171,52 @@ WHERE
 ORDER BY (?countryLabel)
 ```
 
+3. One issue faced in the country dictionary was the occurrence of flags within synonyms. This was sorted out using Python. 
+* The `SRARQL `endpoint file was first converted into the standard format using `amidict `( for reference see above) 
+* The new XML file was imported into python and all characters within the grandchild elements (ie synonyms) were converted to `ASCII`. This emptied the synonym elements
+
+*PYTHON CODE*
+
+```
+import re
+iname = "E:\\ami_try\\Dictionaries\\country_converted.xml"
+oname = "E:\\ami_try\\Dictionaries\\country_converted2.xml"
+pat = re.compile('(\s*<synonym>)(.*?)(</synonym>\s*)', re.U)
+with open(iname, "rb") as fin:
+    with open(oname, "wb") as fout:
+        for line in fin:
+            #line = line.decode('utf-8')
+            line = line.decode('ascii', errors='ignore')
+            m = pat.search(line)
+            if m:
+                g = m.groups()
+                line = g[0].lower() + g[1].lower() + g[2].lower()
+            fout.write(line.encode('utf-8'))
+```
+
+
+* The empty elements were then deleted using python to create a new .xml file with all synonyms except the flags.
+
+*PYTHON CODE*
+```
+from lxml import etree
+def remove_empty_tag(tag, original_file, new_file):
+    root = etree.parse(original_file)
+    for element in root.xpath(f".//*[self::{tag} and not(node())]"):
+        element.getparent().remove(element)
+    # Serialize "root" and create a new tree using an XMLParser to clean up
+    # formatting caused by removing elements.
+    parser = etree.XMLParser(remove_blank_text=True)
+    tree = etree.fromstring(etree.tostring(root), parser=parser)
+    # Write to new file.
+    etree.ElementTree(tree).write(new_file, pretty_print=True, xml_declaration=True, encoding="utf-8")
+remove_empty_tag("synonym", "E:\\ami_try\\Dictionaries\\country_converted2.xml", "E:\\ami_try\\Dictionaries\\country_converted3.xml")
+```
+**All code is reusable with a little modification**
+
+**[New dictionary for reference ](https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_converted3.xml)**
+
+
 ###  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `Up Next:`
 
 1. Create separate text files for each paper. Split it into training and testing datasets. 
