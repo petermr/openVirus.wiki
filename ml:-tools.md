@@ -34,7 +34,7 @@ This is a standard python library and can, therefore, be installed through pip o
 `pip3 install sklearn`
 
 #### Feature Extraction with sklearn
-Sklearn incorporates many tools to convert image and text files to meaningful numerical representations. All pre-processing is performed with the same basic methodology. 
+Sklearn incorporates many tools to convert image and text files to meaningful numerical representations. All pre-processing is performed with the same basic methodology. A comprehensive list of pre-processing tools available for use can be found [here.](https://scikit-learn.org/stable/modules/feature_extraction.html)
 
 
 1. You import and instantiate the method you wish to use to represent your data (In this case it would convert text to a TF-IDF vector representation).
