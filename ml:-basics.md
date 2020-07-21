@@ -23,6 +23,7 @@ Often, the individual observations are analyzed into a set of quantifiable prope
 An algorithm that implements classification, especially in a concrete implementation, is known as a classifier. The term "classifier" sometimes also refers to the mathematical function, implemented by a classification algorithm, that maps input data to a category.
 </blockquote>
 
+We are likely to start with binary classification ("viral-epidemic" true/false) and move on to categorical (e.g. type of section). 
 
 
 ## Features
