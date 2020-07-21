@@ -4,6 +4,26 @@ collect your experiences here. This should include how to install the tool, what
 
 People learn in different ways. I often like to start with a tutorial , make sure it works , and then gradually migrate from their data / features to my data and features. Some people like to start with the theory. Others start with the manual and build their own implementation. 
 
+## Frameworks
+### Python
+Explored by PMR:
+#### installation
+Hmm. I thought I had Python installed and wasted 10 minutes before I realised I didn't. I tried `pip` and only later realised that we now need `pip3`
+
+**Moral**. **READ THE DOCS FROM THE START.** I found https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-macos (there are similar tutorials for other OS's).
+It also explained `my_env`. Note try to find a *recent* tutorial. Many systems are still fluid.
+
+#### installation (second time)
+Time: ca 20 minutes (includes reading the docs! and checking before issuing commands (typos in installation can be a nightmare)
+
+#### conclusion
+Easy if I had done it carefully. I now have a virtual Python environment `my_env/`.
+
+
+
+
+
+
 ## Tutorials
 
 ### Sci-kit learn
