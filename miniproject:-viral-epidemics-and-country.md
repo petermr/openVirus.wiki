@@ -217,12 +217,14 @@ remove_empty_tag("synonym", "E:\\ami_try\\Dictionaries\\country_converted2.xml",
 **[New dictionary for reference ](https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_converted3.xml)**
 
 
+***
+
 ###  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `Up Next:`
 
 1. Create separate text files for each paper. Split it into training and testing datasets. 
 2. Finalize the code for binary classification in Python
 3. Run the smoke test for a sample of hundred papers
-4. Remove flags from the dictionary
+
 
 ***
 ***
