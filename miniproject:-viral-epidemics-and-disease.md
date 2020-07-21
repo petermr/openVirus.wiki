@@ -8,31 +8,46 @@ Dheeraj kumar
 ## miniproject summary
 #### proposed activities
 * Use the communal corpus `epidemic50noCov` consisting of 50 articles.
-* Scrutinizing the 50 articles to know the true positives and false positives, that is, whether the articles are about viral epidemic or not.
-* Using `ami search` to find whether the articles mentioned any comorbidity in a viral epidemic or not. 
-* Sectioning the articles using `ami:section` to extract the relevant information on comorbidity. Annotating with dictionaries to create ami DataTables.
+* Scrutinizing the 50 articles to know the true positives and false positives, that is, whether the articles are about viral epidemic or not. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
+* Using `ami search` to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
+* Sectioning the articles using `ami:section` to extract the relevant information on comorbidity. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
 * Refining and rerunning the query to get a corpus of 950 articles.
-* Using relevant ML technique for the classification of data whether the articles are based on viral epidemic and the diseases/disorders that co-occur.
+* Scrutinizing the 950 articles for true positives and false positives and creating a spreadsheet.  ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `PROGRESSING`
+* Using `ami search` to create DataTables and `ami section` for sectioning the 950 articles. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
+* Using relevant ML technique for the classification of data whether the articles are based on viral epidemic and the diseases/disorders that co-occur.  ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED` 
+* Creating a dashboard of knowledge, especially with an annotated map. ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED`
 
 #### outcomes
-* A spreadsheet as well as a graph will be developed based on the comorbidity during a viral epidemic and their count.
-* Development of the ML model for data classification on accuracy.
+* A spreadsheet will be developed based on the comorbidity during a viral epidemic and their count;
+1. for 50 articles in `epidemic50noCov`. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
+2. for 950 articles in `disease` corpus.  ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `PROGRESSING`
+* Development of the ML model for data classification on accuracy.  ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED`
+* Annotated map with the obtained data.  ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED`
 
-## corpora
-* Initially the communal corpus `epidemic50noCov` will be used.
-* Later a corpus of 950 articles will be created.
+## corpora ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) `CREATED`
+* Initially the communal corpus `epidemic50noCov` will be used. (A small test corpus for using the large corpus `disease`)
+* Later a corpus of 950 articles created in `disease` corpus, using the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o disease -f disease/log.txt -k 950 -x -p`, will be used.
 
 ## dictionaries
-* Disease (https://github.com/petermr/openVirus/wiki/Dictionary:-Diseases)
+* Disease (Details at https://github.com/petermr/openVirus/wiki/Dictionary:-Diseases)
 
 ## software
 * `getpapers` to create the corpus of 950 articles from `EuPMC`.
-* `AMI` for creating and using dictionaries, sectioning.
+* `AMI` for creating DataTables, creating and using dictionaries, sectioning.
 * `SPARQL` for creating dictionaries.
 * `KNIME` for workflow and analytics. 
 * `keras` for binary classification.
 
 ## constraints
+
+## Respective pages ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+)
+1. 50 articles corpus `epidemic50noCov` at - https://github.com/petermr/openVirus/tree/master/miniproject/epidemic50noCov
+2. for `getpapers` - https://github.com/petermr/openVirus/wiki/getpapers
+3. for installing & updating `ami` - https://github.com/petermr/openVirus/wiki/Tools:-ami3
+4. for `ami search` - https://github.com/petermr/openVirus/wiki/ami-search
+5. for `ami section` - https://github.com/petermr/openVirus/wiki/ami:section
+6. for `SPARQL` - https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL
+7. 950 articles corpus `disease` at - https://github.com/petermr/openVirus/tree/master/miniproject/disease
 
 * * *
 
@@ -60,37 +75,33 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 * It is also a ContentMine software. It is used in creating a dictionary. It is useful for searching particular diseases' words that are updated in dictionary, sectioning downloaded articles and gathering information from them.
 * Like in this, we have created a dictionary of disease.
 
-### Work done
+### Work done ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) 
 * I have read about getpapers and EuPMC and also I have read about advanced search in EuPMC and Reading its articles too.
 * I am reading wikidata and learning how to update the dictionary.
-### My goal
+### My goal   ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+)
 * As we said that if diseases are known, then we can give medicines accordingly.  Therefore, our main goal will be to find out the names of diseases that co-occur during viral epidemics.
 * In this mini-project my main goal is that updating dictionary with ICD-10 using Wikidata.
+* Also to create a `disease` dictionary in Hindi.
 
 * * *
 
 * * *
 
-## Progress done
-1. The 50 articles in communal corpus `epidemic50noCov` were binary classified as true and false positives manually and a spreadsheet was developed.
-2. `ami search` was used in the corpus of 50 articles and the html DataTables on `disease` dictionary were created.
-3. The corpus was sectioned using `ami section` as per the reference from https://github.com/petermr/openVirus/wiki/ami:section.
-4. `getpapers` was used to create a corpus of `950` articles regarding human viral epidemics(expect COVID-19) by the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o mpc -f mpc/log.txt -k 950 -x -p`. JATS - `950` files, a `log` text document, XML -`949` files & PDF -`903` files were created.
-5. `ami search` was used successfully in the 950 article corpus, which was segmented into 4 folders each containing 200-250 articles.
-6. The 950 article corpus was sectioned successfully using `ami section`.
-7. The 950 article corpus was uploaded in GitHub (Thanks to Ambreen).
-8. Another `disease` dictionary was created with synonyms.
+## Blocking ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) 
+1. Learning `KNIME` for workflow and analytics.
+2. Learning `Keras` to use in binary classification.
 
-## Things need to be done
-(in the 950 article corpus)
-1. To binary classify true and false positives manually (progressing).
-2. To use `KNIME` software for binary classification.
-3. To test the data classification on accuracy.
+## Issue Rectification ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+)
+### Splitting 950 corpus for `ami search`
+1. The 950 article corpus was large in size and hence using `ami search` popped the [OutOfMemoryError](https://github.com/petermr/openVirus/issues/73).
+2. Hence, the `disease` corpus (Cproject) was split into 4-parts consisting of 200-250 Ctrees.
+3. Then, `ami search` was used in each parts successfully, which created DataTables.
+### `_cooccurence` folder
+1. Primarily in Windows `amisearch` created an empty `_cooccurence` folder.
+2. After debugging, AMI was [updated](https://github.com/petermr/openVirus/wiki/Tools:-ami3#updating-ami3) which gave the desired result in `_cooccurence` folder.
+3. Thus the error was rectified.
 
-## Blocking
-1. Learning `KNIME` and `Keras` to use in binary classification.
-
-## Update
+## Update  ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+)
 ### Uploading corpus to GitHub
 (Reference from [Ambreen's update](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-country#-update-2) )
 1. Download VS code and clone the openVirus repository into your system.
