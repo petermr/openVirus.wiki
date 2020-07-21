@@ -33,7 +33,7 @@ Explored by PMR:
 * Python 3
 * Jupyter Notebook
 #### Experience
-* Time
-* problems
+* **Time.** about 20 minutes. Because you are able to `Copy` from the instructions we avoid mistakes, but we also can avoid thinking. 
+* **problems** I was a bit rusty on how to run Notebooks and spent a bit of time working out how to make a Notebook and rename it; and to Run each cell. 
 
 
