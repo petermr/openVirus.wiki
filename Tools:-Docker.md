@@ -132,7 +132,7 @@ In order to run the image we will run docker using the following format
 
 ```
 docker run -it --rm --name test-ami3 \
- -v $(pwd)/<folder>:<folder> \
+ -v $(pwd)/<tree-folder>:<tree-folder> \
 ami3 \
 ami <ami_command>
 ```
