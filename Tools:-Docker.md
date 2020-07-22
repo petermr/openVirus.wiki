@@ -114,3 +114,34 @@ docker run -it --rm --name get-papers \
 ```
 
 Here the query is set by `docker run`. This also sets the folder the results will be stored in using the mounted volume. This allows for queries to be run automatically if desired.
+
+
+### Running ami using Docker
+
+First step is to build the clone the ami repository
+
+`git clone https://github.com/petermr/openVirus.git`
+
+Then you will need to move into the freshly cloned repo and build the docker image using the command
+
+`docker build -t ami3 .`
+
+This might take a bit of time since its quite a complicated image. Now we can start using the image.
+
+In order to run the image we will run docker using the following format
+
+```
+docker run -it --rm --name test-ami3 \
+ -v $(pwd)/<folder>:<folder> \
+ami3 \
+ami <ami_command>
+```
+
+for example if we have written our downloaded files into `$(pwd)/xml_results`
+
+```
+docker run -it --rm --name test-ami3 \
+ -v $(pwd)/../scraper/xml_results:/xml_results \
+ ami3 \
+ami -p ./xml_results pdfbox
+```
