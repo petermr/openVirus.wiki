@@ -141,7 +141,7 @@ for example if we have written our downloaded files into `$(pwd)/xml_results`
 
 ```
 docker run -it --rm --name test-ami3 \
- -v $(pwd)/../scraper/xml_results:/xml_results \
+ -v $(pwd)/xml_results:/xml_results \
  ami3 \
 ami -p ./xml_results pdfbox
 ```
