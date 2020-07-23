@@ -216,7 +216,11 @@ remove_empty_tag("synonym", "E:\\ami_try\\Dictionaries\\country_converted2.xml",
 
 **[New dictionary for reference ](https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_converted3.xml)**
 
+4. A simpler approach in the modification of the SPARQL code was also tried which eliminated the need for a lot of work. 
 
+[Detailed Tutorial for the QUERY](https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL#sparql-query-for-creating-the-country-dictionary)
+
+[SPARQL dictionary witout flags](https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_without_flags.xml)
 ***
 
 ###  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `Up Next:`
