@@ -7,11 +7,11 @@ Dheeraj kumar
 
 ## miniproject summary
 #### proposed activities
-* Use the communal corpus `epidemic50noCov` consisting of 50 articles.
+* Use the communal corpus `epidemic50noCov` consisting of 50 articles. ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) `CREATED`
 * Scrutinizing the 50 articles to know the true positives and false positives, that is, whether the articles are about viral epidemic or not. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
 * Using `ami search` to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
 * Sectioning the articles using `ami:section` to extract the relevant information on comorbidity. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
-* Refining and rerunning the query to get a corpus of 950 articles.
+* Refining and rerunning the query to get a corpus of 950 articles. ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) `CREATED`
 * Scrutinizing the 950 articles for true positives and false positives and creating a spreadsheet.  ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `PROGRESSING`
 * Using `ami search` to create DataTables and `ami section` for sectioning the 950 articles. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
 * Using relevant ML technique for the classification of data whether the articles are based on viral epidemic and the diseases/disorders that co-occur.  ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED` 
