@@ -57,8 +57,10 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 3. Downloaded a corpus of 950 articles on viruses using `getpapers` Finished
 4. Sectioning of corpus 950 using `ami section`. Finished
 5. Created a test dictionary (link above) with 30 entries on human viruses using a test file containing a list of names of human viruses. Using `ami dict` . Finished.
-6. Started creating a Dictionary using Wikidata Query Service and SPARQL. (Not finished) 
-7. Blocked at uploading the corpus 950 on GitHub.
+6. Created Dictionary using Wikidata Query Service and SPARQL. (Finished) 
+7. Run `ami search` on corpus 950 and recieved cooccurrence. (Finished)
+8. Committed the corpus 950 on GitHub. (Finished) 
+9. Installation of Jupyter notebook as a machine learning tool. (Not Finished)
 
 
 ## Constraints
@@ -95,17 +97,17 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 - An editing, analysing platform for the processed documents and papers and also used for uploading data and create dictionaries.
 
 
-#### What is the meaning and purpose of a dictionary? How is it created?
+## What is the meaning and purpose of a dictionary? How is it created?
 - My dictionary is `virus` created from wikidata using the software `ami`.
 
-#### What is in my corpus 950? How was it created?
-- It consists of 950 articles which are taken from European PubMedCentral with help of getpapers.
+## What is in my corpus 950? How was it created?
+- It consists of 950 articles which are taken from European PubMedCentral with help of `getpapers`
 - EuPMC is a collection of journals literature and research articles related to life sciences around the globe.
 
-#### Bugs or issues
+## Bugs or issues
 - No bugs or issues faced till now,  Hoping that by communicating with the allocated mentor and members of openVirus group the problems can be solved till the completion of my four weeks programme
 
-#### What have you learnt and understood in this project?
+## What have you learnt and understood in this project?
 - I learnt about purpose and usage of `getpapers`, `ami`, corpus 950 etc.
 - I understood how to update and edit pages on GitHub.
 - I came to know that from where I can collect the articles.
@@ -116,3 +118,4 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 ***
 
 
+``
