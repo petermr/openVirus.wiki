@@ -552,3 +552,17 @@ PMR,Priya,Ambreen,Vaishali,Charles,Sana,INYAS interns(Urja,Dheeraj,Pooja,Simranl
 6. The issues regarding dictionaries were reported.
 7. Needs for additional tools, especially (AMI, AMIDict) <---> toolBox (Jupyter, R, KNIME) as feature requests will be submitted as Issues.
 8. The presentations are considered to make as short video clips as part of the output.
+
+### Meeting Record 16
+
+#### Date
+23rd July 2020 Thursday
+
+#### Participants
+PMR,GY,priya,kareena,rajan,ambreen,sana,vaishali,vanisha,inyas interns(dheeraj,pooja,jitu,simranleen)
+
+#### Key Points
+- Brief project review by PMR to GY regarding the progress made and upcoming tasks. Each intern to record a 2 minute clip on his/her miniproject and their learning experiences after they joined openVirus. To describe the work they did in this project and how it can help the world. Planning to conduct a live video con session on youtube.
+- Review by each core intern and inyas interns about their experiences and ideas if any
+- Discussion and solving `ami` issues faced by few
+- Discussion on SPARQL queries and downloading the .xml file
