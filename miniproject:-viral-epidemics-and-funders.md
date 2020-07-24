@@ -2,12 +2,14 @@
 ***
 # What organisations fund research on viral epidemics?
 
-## owner: 
+
+
+## Owner: 
 Vaishali Arora
 
 ***
 
-## collaborators:
+## Collaborators:
 Simranleen Singh
 
 ***
