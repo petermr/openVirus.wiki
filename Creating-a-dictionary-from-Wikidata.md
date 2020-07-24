@@ -24,7 +24,7 @@ We'll take "funders" .
      your search, then test it by running the query and so on.
 * Wikidata Query Service provides various tools to build a SPARQL Query. One of them is Wikidata Query Builder : 
      
-      https://tools.wmflabs.org/wd-query-builder/
+      https://wd-query-builder.toolforge.org/
 
 * Just do the related search and Click on 'Show Query', this has built a SPARQL Query for you. eg. in my case, the property is Crossref Funder ID (P3153).
 * Set the limit of your results, it is by default 20, you can change it by clicking on to 'Query Options', I changed it to 20000 and got 13442 results.
