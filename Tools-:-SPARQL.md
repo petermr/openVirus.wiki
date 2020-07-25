@@ -94,7 +94,7 @@ Results: [Country Dictionary SPARQL without flags](https://github.com/petermr/op
 
 ## SPARQL query for "Diseases name in Hindi"
 
-By: Dheeraj kumar with the help of mentor "Priya J"
+By: Dheeraj kumar with the help of mentor "Lakshmi Devi Priya"
 
 * This wiki data query has been created so that we can get the names of diseases in Hindi.
 
