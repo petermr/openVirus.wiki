@@ -90,3 +90,24 @@ QUERY: [SPARQL Query](https://query.wikidata.org/#%23%23%20Select%20Query%20was%
 Results: [Country Dictionary SPARQL without flags](https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_without_flags.xml)
 
 (PMR comment; The "letters" in the replacement of the flags are NOT the normal characters A-Z. Do not try to type them. Also if you cut and paste make sure that your tools' charset uses "UTF-8" as otherwise they might be corrupted.
+
+
+## SPARQL query for "Diseases name in Hindi"
+
+By: Dheeraj kumar with the help of mentor "Priya J"
+
+* This wiki data query has been created so that we can get the names of diseases in Hindi.
+
+* It is to be noted here that the language should be "hi".
+
+* The following is all the commands to get it.
+
+ 1.First write item itemAltLabel itemDescripation in "SELECT" ie select your query.
+"SELECT ?item ?itemAltLabel ?itemDescription"
+
+ 2.Now provide information about your item (where "P31" for "instance of" and "Q12136" for "diseases")
+"WHERE {
+  ?item wdt:P31 wd:Q12136."
+ 3.Now you select the language(Ex:- "en" for English and "hi" for Hindi).
+"SERVICE wikibase:label { bd:serviceParam wikibase:language "hi". }
+}".
