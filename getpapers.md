@@ -38,6 +38,33 @@ help in downloading large files with full text content in bulk at a short time d
 ### Installation problems
 Users can face various problems during the installation process of `getpapers`. They may encounter errors in their process. Follow the instructions and in case of any installation problem, post an issue about the same in the issue section, or refer to an existing issue if it matches the problem.
 
+### Alternate installation using Docker
+If you have Docker installed you may skip the preceding steps and use get_papers using the following Dockerfile
+
+```
+FROM node:slim
+
+WORKDIR /usr/src/app
+
+RUN npm install --global getpapers
+```
+
+This may be built into an image labeled as `paper_getter` using the following Docker command
+
+```
+docker build -t paper_getter .
+```
+
+A search may then be performed dropping the results into a given folder (here labeled as `results`) using the following Docker run command (here searching for the term `c4 photosynthesis flaveria`
+
+```
+docker run -it \
+ -v $(pwd)/results:/results \
+ paper_getter \
+ getpapers -p -x -o /results --query 'c4 photosynthesis flaveria'
+```
+
+This command will mount the folder `results` into the Docker container as it runs the image `paper_getter` and the command is written so as to place the results in this folder.
 
 ### Usage problems
 For users facing any usage problems in `getpapers` they can create an issue regarding the same or may refer the existing ones.
