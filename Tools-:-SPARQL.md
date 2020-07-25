@@ -117,3 +117,9 @@ By: Dheeraj kumar with the help of mentor "Lakshmi Devi Priya"
 }".
 And following is the link to sparql query.
 (https://w.wiki/Xp6).
+
+* Full query as follows.
+
+  "SELECT ?item ?itemAltLabel ?itemDescription WHERE{
+      ?item wdt:P31 wd:Q12136.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "hi". } }"
