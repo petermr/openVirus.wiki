@@ -114,3 +114,5 @@ By: Dheeraj kumar with the help of mentor "Priya J"
 
 "SERVICE wikibase:label { bd:serviceParam wikibase:language "hi". }
 }".
+And following is the link to sparql query.
+(https://w.wiki/Xp6).
