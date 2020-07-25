@@ -145,3 +145,14 @@ docker run -it --rm --name test-ami3 \
  ami3 \
 ami -p ./xml_results pdfbox
 ```
+
+Running a ami-search using Docker
+
+```
+docker run -it --rm --name test-ami3 \
+ -v $(pwd)/../scraper/xml_results:/xml_results \
+ -v $(pwd)/output:/output \
+ -v $(pwd)/logs:/logs \
+ ami3 \
+ami -p xml_results/ search --dictionary country
+```
