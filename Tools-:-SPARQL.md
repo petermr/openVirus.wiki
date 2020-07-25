@@ -103,11 +103,14 @@ By: Dheeraj kumar with the help of mentor "Priya J"
 * The following is all the commands to get it.
 
  1.First write item itemAltLabel itemDescripation in "SELECT" ie select your query.
+
 "SELECT ?item ?itemAltLabel ?itemDescription"
 
- 2.Now provide information about your item (where "P31" for "instance of" and "Q12136" for "diseases")
+ 2.Now provide information about your item (where "P31" for "instance of" and "Q12136" for "diseases").
+
 "WHERE {
   ?item wdt:P31 wd:Q12136."
  3.Now you select the language(Ex:- "en" for English and "hi" for Hindi).
+
 "SERVICE wikibase:label { bd:serviceParam wikibase:language "hi". }
 }".
