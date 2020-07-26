@@ -6,7 +6,7 @@
 
 ## where do I get `ami`
 
-### building from package (recommended)
+### Download the latest pre-built package (recommended)
 
 _By Remko Popma:_ You can use this instead of building from source.
 
@@ -20,10 +20,11 @@ Please take a look at the updated ami documentation:
 * [INSTALL](https://github.com/petermr/ami3/blob/master/INSTALL.md)
 * [BUILDING](https://github.com/petermr/ami3/blob/master/BUILDING.md)
 
-_NOTE:_ That last “test/run” part of `INSTALL.md` is old and outdated. I think the command should be `ami pdfbox`, not `ami-pdf`. But the fact that `ami -h` and `ami -V` work correctly means that the installation was successful. 
 
+### Building Locally
 
-### building locally
+See detailed instructions in https://github.com/petermr/ami3/blob/master/BUILDING.md. Some of these instructions are repeated below.
+
 If building locally, follow all the below steps. 
 
 The repository is at: https://github.com/petermr/ami3 
@@ -51,11 +52,6 @@ cd ami3
 git fetch --unshallow
 ```
 See [FAQ](https://github.com/petermr/openVirus/wiki/FAQ) for reason.
-
-### running from jar files
-The repository is at: https://github.com/petermr/ami3-jars .
-
-We may change this to use Github in a better way. 
 
 
 ## How do I build / install `ami`?
