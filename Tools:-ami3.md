@@ -8,7 +8,7 @@
 
 ### building from package (recommended)
 
-_By Rempko Pompa:_ You can use this instead of building from source.
+_By Remko Pompa:_ You can use this instead of building from source.
 
 * :loudspeaker: Announcement: `ami` is now available as a binary distribution.:tada:
 * 🛠️ No need to build ami from source with `git pull & mvn clean package` any more.
