@@ -6,7 +6,25 @@
 
 ## where do I get `ami`
 
-### building locally (recommended)
+### building from package (recommended)
+
+_By Rempko Pompa:_ You can use this instead of building from source.
+
+* :loudspeaker: Announcement: `ami` is now available as a binary distribution.:tada:
+* 🛠️ No need to build ami from source with `git pull & mvn clean package` any more.
+* :gift: Package contents are the same as `target/appassembler/` when building from source.
+* :envelope_with_arrow: Download the `zip` or `bz2` archive with all jars and launcher scripts from https://github.com/petermr/ami3/packages/
+
+Please take a look at the updated ami documentation:
+* [README](https://github.com/petermr/ami3/blob/master/README.md)
+* [INSTALL](https://github.com/petermr/ami3/blob/master/INSTALL.md)
+* [BUILDING](https://github.com/petermr/ami3/blob/master/BUILDING.md)
+
+_NOTE:_ That last “test/run” part of `INSTALL.md` is old and outdated. I think the command should be `ami pdfbox`, not `ami-pdf`. But the fact that `ami -h` and `ami -V` work correctly means that the installation was successful. 
+
+
+### building locally
+If building locally, follow all the below steps. 
 
 The repository is at: https://github.com/petermr/ami3 
 
