@@ -35,6 +35,48 @@ We'll take "funders" .
 * Reference TUTORIAL for creating queries : https://www.youtube.com/watch?v=kJph4q0Im98
 
 
+## Syntax for creating dictionary from Wikipedia
 
+**Being Developed by PMR**
 
+PMR : I'm creating the map from:
+```
+		<variable name='DiseaseLabel'/>
+		<variable name='instanceofLabel'/>
+		<variable name='DiseaseAltLabel'/>
+		<variable name='Disease'/>
+		<variable name='ICDcode'/>
+```
+to
 
+```
+--map wikidataID=DiseaseLabel,w_instanceOf=instanceof,wikidataAltLabel=DiseaseAltLabel,term=DiseaseLabel,name=DiseaseLabel,_ICDCode=ICDCode
+```
+The uncontrolled names are:
+* `w_` for Wikidata Properties (we might change this to add the WD identifier)
+* `_` for completely uncontrolled names
+My current commandline is:
+```
+		String cmd = "-vvv"
+				+ " --dictionary " + dictionary
+				+ " --directory=" + outputDir
+				+ " --input=" + inputFile
+				+ " create"
+				+ " --informat=wikisparqlxml"
+				+ " --sparqlmap "
+				+ "wikidata=Disease,"
+				+ "w_instanceOf=instanceof,"
+				+ "term=DiseaseLabel,"
+				+ "name=DiseaseLabel,"
+				+ "_ICD10=ICDCode"
+				+ " --synonyms=DiseaseAltLabel"
+				;
+```
+This maps from Wikidata-SPARQL names to amiNames . This means that the user has to create the --sparqlmap values. 
+
+Note that:
+* more than one `amiTerm` can map to a `WikidataSparql` (it's usually `name` and `term`)
+* there is a special Option `synonyms` for retrieving the (not very well structured) list of `AltLabel` (it's a mess when they contain  commas).
+* `p_foo` represents a Wikidata property _e.g. `P31` `instance of`
+* `q_foo` represents a a Wikidata item
+* `_foo` represents a dictionary-specific name that can be ignored by other dictionaries.  (e.g. `_icd10`)
