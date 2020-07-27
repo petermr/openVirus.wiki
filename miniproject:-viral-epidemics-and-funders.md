@@ -173,6 +173,8 @@ SPARQL2 AMI conversion of dictionary Funder
 * Manual binary classification of corpus 50 "EpidemicnoCov50" 
 * Corpus 950 released
 * Dictionary funder released
+* Classified first 50 papers from corpus 950
+
 
 ***
 
