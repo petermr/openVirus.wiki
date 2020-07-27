@@ -1,7 +1,7 @@
 # Which viruses are responsible for causing viral epidemics?
 
 ## Owner: 
-Kareena Singh ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Write anything here`
+Kareena Singh 
 
 ## Collaborator:
 Jitu Ram Bhargav
@@ -9,7 +9,8 @@ Jitu Ram Bhargav
 ## Miniproject Summary
 #### Objective
 - To achieve the target  “Which viruses are reported as being involved in causing viral epidemics?” 
-- For better understanding, not all viruses are infectious and may lead to an epidemic or a pandemic for that matter. There are few viruses that have been reported as being involved in a viral epidemic, whereas few are not. The goal is to find out which viruses can cause or have caused an epidemic. 
+- For better understanding, not all viruses are infectious and may lead to an epidemic or a pandemic for that matter. There are few viruses that have been reported as being involved in a viral epidemic, whereas few are not. The goal is to find out which viruses can cause or have caused an epidemic outbreak. 
+
 #### Methodology
 - To create Dictionary on viruses from scratch. (viruses not builtin ami dictionary) 
 - To download a corpus of 1000 articles using `getpapers` on viruses that cause viral epidemics.
@@ -20,7 +21,8 @@ Jitu Ram Bhargav
 
 ## corpora
 - Initially the communal corpus called `epidemic50noCov` of 50 articles on viral epidemics will be created.
-- After analyzing the above corpus, we shal later come up with own individual corpus consisting of 950 papers. It shall be created using the virus dictionary.
+- After analyzing the above corpus, we shall later come up with own individual corpus consisting of 950 papers. It shall be created using the virus dictionary.
+- The corpus of 950 articles was created and committed here in 4 parts. https://github.com/petermr/openVirus/tree/master/miniproject/virus
 
 ## dictionaries
 - virus dictionary
@@ -52,22 +54,23 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 - For displaying the extracted information, we will use excel for creating spreadsheets and other forms of data display such as histograms, timeline, pie charts and graphical representations. This is called Scoping review.
 
 ## Progress made: 
-1. Analysis of the 50 papers of communal corpus `epidemic50noCov` and displayed in the form of a spreadsheet. Finished 
-2. Sectioning of the 50 papers using `ami section`  Finished 
-3. Downloaded a corpus of 950 articles on viruses using `getpapers` Finished 
-4. Sectioning of corpus 950 using `ami section`. Finished  
-5. Created a test dictionary (link above) with 30 entries on human viruses using a test file containing a list of names of human viruses. Using `ami dict` . Finished. 
-6. Created Dictionary using Wikidata Query Service and SPARQL. (Finished) 
-7. Run `ami search` on corpus 950 and recieved cooccurrence. (Finished) 
-8. Committed the corpus 950 on GitHub. (Finished)  
-9. Installation of Jupyter notebook as a machine learning tool. (Finished) 
-10. Manual classification of corpus950 (Ongoing)
+1. Analysis of the 50 papers of communal corpus `epidemic50noCov` and displayed in the form of a spreadsheet. Finished 🟢
+2. Sectioning of the 50 papers using `ami section`  Finished 🟢
+3. Downloaded a corpus of 950 articles on viruses using `getpapers` Finished 🟢
+4. Sectioning of corpus 950 using `ami section`. Finished  🟢
+5. Created a test dictionary (link above) with 30 entries on human viruses using a test file containing a list of names of human viruses. Using `ami dict` . Finished. 🟢
+6. Created Dictionary using Wikidata Query Service and SPARQL. (Finished) 🟢
+7. Run `ami search` on corpus 950 and recieved cooccurrence. (Finished) 🟢
+8. Committed the corpus 950 on GitHub. (Finished)  🟢
+9. Installation of Jupyter notebook as a machine learning tool. (Finished) 🟢
+10. Manual classification of corpus950 (Ongoing) 🔵
 
 ## How to commit your corpus950 on Github?
 - Download and Install Github Desktop from here https://desktop.github.com , Log in to your github account and Clone the repository openVirus using URL
 - Remember the folder of your system where you have cloned the repo. Open the folder of your miniproject and move your corpus950 files here. Go to github desktop and you can see the changes committed on your left
 - Add your summary like 'added files' to miniproject and commit to master. 
 - Then click on Push changes and you data will be committed. ( It will take time depending on your file size)
+- here https://github.com/petermr/openVirus/tree/master/miniproject/virus
 
 
 ## Constraints
