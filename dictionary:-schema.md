@@ -15,13 +15,28 @@ Language equivalent for term, e.g. `term.hi` for Hindi.
 
 ## wikidataID (wikidata)
 Normally a Q-number
+
 ##wikidataLabel
 Text (in EN)
+
 ##description
-Text 
+Text from Wikidata (or possibly) Wikipedia
+
 ##description.<lang>
 possible equivalent description , e.f. `description.hi`
-##wikipedia URL / page
 
+##wikipedia URL / page
+Typical URL:
+https://en.wikipedia.org/wiki/Zika_virus
+gives
+`wikipedia=Zika_virus`
 
 # optional wikidata-derived
+## Wikidata Properties
+in triple:
+```
+?subject ?property ?predicate .
+```
+we report `property` . Suggest we report this as:
+`Pddd_text`
+
