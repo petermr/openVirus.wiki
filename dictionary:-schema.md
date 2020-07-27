@@ -196,6 +196,41 @@ Better to resolve it to https://www.wikidata.org/wiki/Property:P494 and `p_494_i
 ### missing
 It would be useful to get `wikipedia` page added.
 
+## drug
+
+## funder
+
+## virus
+virus_SPARQL(.xml) 2020-07-13
+
+
+```
+	<head>
+		<variable name='virus'/>
+		<variable name='ICTV_virus_ID'/>
+	</head>
+	<results>
+		<result>
+			<binding name='virus'>
+				<uri>http://www.wikidata.org/entity/Q26770315</uri>
+			</binding>
+		</result>
+```
+### name="virus"
+Change to `wikidata`.
+
+### missing 
+add `name`, `term` , `description`, `synonym`s, `_ictv_code` or `p_` or `q_` equivalent.
+
+
+<hr/>
+
+## non_pharmaceutical
+
+## test_trace
+
+## zoonosis
+
 
 
 
