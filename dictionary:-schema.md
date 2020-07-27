@@ -74,6 +74,73 @@ Q999999999 P31 Q88888888
 `p31` `instance of`  very common.
 
 
+# examples
+
+## country
+currently 2020-07-27
+```
+<sparql xmlns="http://www.w3.org/2005/sparql-results#">
+<head>
+<variable name="wikidata"/>
+<variable name="wikidataLabel"/>
+<variable name="code"/>
+<variable name="wikipedia"/>
+<variable name="wikidataAltLabel"/>
+<variable name="alt"/>
+<variable name="term"/>
+</head>
+<results>
+<result>
+<binding name="wikidata">
+<uri>http://www.wikidata.org/entity/Q16</uri>
+</binding>
+<binding name="wikipedia">
+<uri>https://en.wikipedia.org/wiki/Canada</uri>
+</binding>
+<binding name="code">
+<literal>CA</literal>
+</binding>
+<binding name="wikidataAltLabel">
+<literal xml:lang="en">CA, ca, CDN, can, CAN, British North America, 🇨🇦, Dominion of Canada</literal>
+</binding>
+<binding name="wikidataLabel">
+<literal xml:lang="en">Canada</literal>
+</binding>
+<binding name="alt">
+<literal xml:lang="en">CA, ca, CDN, can, CAN, British North America, Dominion of Canada</literal>
+</binding>
+<binding name="term">
+<literal xml:lang="en">Canada</literal>
+</binding>
+</result>
+```
+
+Comments (PMR) 
+
+### <variable name="wikidata"/>
+OK.
+
+### <variable name="wikidataLabel"/>
+OK. This will map to the term and the name.
+
+### <variable name="code"/>
+This will be mapped to a local name `_code` and ignored by software. Better to use something like:
+`_iso3166` which is clear to the reader. Better still, use the Wikidata item as well `q106487_iso3166`
+
+### <variable name="wikipedia"/>
+OK
+
+### <variable name="wikidataAltLabel"/>
+These are raw synonyms. By default they would be mapped to `<synonym>...` and then processed which would be fine.
+
+### <variable name="alt"/>
+These are filtered synonyms. By default they would be ignored so need a `wikisparqlmap` in `ami`.
+
+### <variable name="term"/>
+OK.
+
+
+
 
 
 
