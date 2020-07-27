@@ -52,15 +52,22 @@ The `Jupyter Notebook` is an open-source web application that allows you to crea
 - For displaying the extracted information, we will use excel for creating spreadsheets and other forms of data display such as histograms, timeline, pie charts and graphical representations. This is called Scoping review.
 
 ## Progress made: 
-1. Analysis of the 50 papers of communal corpus `epidemic50noCov` and displayed in the form of a spreadsheet. Finished
-2. Sectioning of the 50 papers using `ami section`  Finished
-3. Downloaded a corpus of 950 articles on viruses using `getpapers` Finished
-4. Sectioning of corpus 950 using `ami section`. Finished
-5. Created a test dictionary (link above) with 30 entries on human viruses using a test file containing a list of names of human viruses. Using `ami dict` . Finished.
-6. Created Dictionary using Wikidata Query Service and SPARQL. (Finished) 
-7. Run `ami search` on corpus 950 and recieved cooccurrence. (Finished)
-8. Committed the corpus 950 on GitHub. (Finished) 
-9. Installation of Jupyter notebook as a machine learning tool. (Not Finished)
+1. Analysis of the 50 papers of communal corpus `epidemic50noCov` and displayed in the form of a spreadsheet. Finished  ![#C5F015]
+2. Sectioning of the 50 papers using `ami section`  Finished  ![#C5F015]
+3. Downloaded a corpus of 950 articles on viruses using `getpapers` Finished  ![#C5F015]
+4. Sectioning of corpus 950 using `ami section`. Finished  ![#C5F015]
+5. Created a test dictionary (link above) with 30 entries on human viruses using a test file containing a list of names of human viruses. Using `ami dict` . Finished.  ![#C5F015]
+6. Created Dictionary using Wikidata Query Service and SPARQL. (Finished)   ![#C5F015]
+7. Run `ami search` on corpus 950 and recieved cooccurrence. (Finished)  ![#C5F015]
+8. Committed the corpus 950 on GitHub. (Finished)   ![#C5F015]
+9. Installation of Jupyter notebook as a machine learning tool. (Finished)  ![#C5F015]
+10. Manual classification of corpus950 (Ongoing) ![#1589F0]
+
+## How to commit your corpus950 on Github?
+- Download and Install Github Desktop from here https://desktop.github.com , Log in to your github account and Clone the repository openVirus using URL
+- Remember the folder of your system where you have cloned the repo. Open the folder of your miniproject and move your corpus950 files here. Go to github desktop and you can see the changes committed on your left
+- Add your summary like 'added files' to miniproject and commit to master. 
+- Then click on Push changes and you data will be committed. ( It will take time depending on your file size)
 
 
 ## Constraints
