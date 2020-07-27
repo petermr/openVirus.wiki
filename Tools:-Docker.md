@@ -156,3 +156,16 @@ docker run -it --rm --name test-ami3 \
  ami3 \
 ami -p xml_results/ search --dictionary country
 ```
+
+Creating a library using Docker. This will put the dictionary into the folder, `target`.
+
+```
+docker run -it --rm --name test-ami3 \
+ -v $(pwd)/../scraper/xml_results:/xml_results \
+ -v $(pwd)/output:/output \
+ -v $(pwd)/logs:/logs \
+ -v $(pwd)/target:/target \
+ ami3 \
+ amidict  --dictionary myterpenes  --directory=target/dictionary/create  --inputname miniterpenes \
+create --informat list --terms thymol menthol borneol junkolol --wikilinks wikidata wikipedia --outformats xml
+```
