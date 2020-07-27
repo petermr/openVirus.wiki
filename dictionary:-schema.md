@@ -84,38 +84,38 @@ currently 2020-07-27
 ```
 <sparql xmlns="http://www.w3.org/2005/sparql-results#">
 <head>
-<variable name="wikidata"/>
-<variable name="wikidataLabel"/>
-<variable name="code"/>
-<variable name="wikipedia"/>
-<variable name="wikidataAltLabel"/>
-<variable name="alt"/>
-<variable name="term"/>
+  <variable name="wikidata"/>
+  <variable name="wikidataLabel"/>
+  <variable name="code"/>
+  <variable name="wikipedia"/>
+  <variable name="wikidataAltLabel"/>
+  <variable name="alt"/>
+  <variable name="term"/>
 </head>
 <results>
-<result>
-<binding name="wikidata">
-<uri>http://www.wikidata.org/entity/Q16</uri>
-</binding>
-<binding name="wikipedia">
-<uri>https://en.wikipedia.org/wiki/Canada</uri>
-</binding>
-<binding name="code">
-<literal>CA</literal>
-</binding>
-<binding name="wikidataAltLabel">
-<literal xml:lang="en">CA, ca, CDN, can, CAN, British North America, 🇨🇦, Dominion of Canada</literal>
-</binding>
-<binding name="wikidataLabel">
-<literal xml:lang="en">Canada</literal>
-</binding>
-<binding name="alt">
-<literal xml:lang="en">CA, ca, CDN, can, CAN, British North America, Dominion of Canada</literal>
-</binding>
-<binding name="term">
-<literal xml:lang="en">Canada</literal>
-</binding>
-</result>
+  <result>
+    <binding name="wikidata">
+      <uri>http://www.wikidata.org/entity/Q16</uri>
+    </binding>
+    <binding name="wikipedia">
+      <uri>https://en.wikipedia.org/wiki/Canada</uri>
+    </binding>
+    <binding name="code">
+      <literal>CA</literal>
+    </binding>
+    <binding name="wikidataAltLabel">
+      <literal xml:lang="en">CA, ca, CDN, can, CAN, British North America, 🇨🇦, Dominion of Canada</literal>
+    </binding>
+    <binding name="wikidataLabel">
+      <literal xml:lang="en">Canada</literal>
+    </binding>
+    <binding name="alt">
+      <literal xml:lang="en">CA, ca, CDN, can, CAN, British North America, Dominion of Canada</literal>
+    </binding>
+    <binding name="term">
+      <literal xml:lang="en">Canada</literal>
+    </binding>
+  </result>
 ```
 
 Comments (PMR) 
@@ -192,6 +192,9 @@ maps to `wikidata`
 ### name='ICDcode'
 local name. would become `_icd10code`.
 Better to resolve it to https://www.wikidata.org/wiki/Property:P494 and `p_494_icd10`. The part after the second underscore need not be controlled (may need abbreviation).
+
+### missing
+It would be useful to get `wikipedia` page added.
 
 
 
