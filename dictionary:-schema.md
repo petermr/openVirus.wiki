@@ -8,7 +8,7 @@ Label to present to humans. Often the same as `term`, but could be different for
 ## term
 Used for searching. Normally EN.
 
-## term.lang
+## term.lang
 Language equivalent for term, e.g. `term.hi` for Hindi.
 
 # SPARQL-derived
