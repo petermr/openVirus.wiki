@@ -8,7 +8,7 @@ Label to present to humans. Often the same as `term`, but could be different for
 ## term
 Used for searching. Normally EN.
 
-## term.<lang>
+## term.lang
 Language equivalent for term, e.g. `term.hi` for Hindi.
 
 # SPARQL-derived
@@ -16,16 +16,16 @@ Language equivalent for term, e.g. `term.hi` for Hindi.
 ## wikidataID (wikidata)
 Normally a Q-number
 
-##wikidataLabel
+## wikidataLabel
 Text (in EN)
 
-##description
+## description
 Text from Wikidata (or possibly) Wikipedia
 
-##description.<lang>
+## description.lang
 possible equivalent description , e.f. `description.hi`
 
-##wikipedia URL / page
+## wikipedia URL / page
 Typical URL:
 https://en.wikipedia.org/wiki/Zika_virus
 gives
