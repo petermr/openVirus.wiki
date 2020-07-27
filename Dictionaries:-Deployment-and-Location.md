@@ -41,3 +41,12 @@ It will be easy to get several dictionaries with the same name. We therefore pre
 
 and a semi-unique string such as `pmr`, `cev`, `ov`... When we start getting collsions we'll be successful enough to implement namespace-mapping to domain names.
 
+## deployment and use
+
+The most likely strategy is for us to create a communal dictionary folder which is distributed for this wanting a range of dictionaries. We need your feedback.
+With this strategy:
+* authors will commit their public dictionaries to a single repo site (e.g. https://github.com/contentmine/dictionary
+* users will download the same resource and link it to DICTIONARY
+* users will create their own local dictionaries and link them to PERSONAL
+* users can also share single dictionaries with URLs.
+
