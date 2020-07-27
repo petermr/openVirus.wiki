@@ -43,6 +43,32 @@ This miniproject is based on extracting information about testing and tracing do
 * After giving the command in Step 4, it took a while to create the dictionary.
 * Open the folder 'mydictionaries' in the system, the dictionary is created as both xml and html file.
 
+### Committing the corpus :
+
+Using Github desktop to commit the corpus.
+
+## Steps followed:
+* Installed Github desktop from : https://desktop.github.com
+
+* Cloned the repository openVirus into my system using Gitbash commandline : git clone https://github.com/petermr/openVirus.git
+
+* Open the folder where you want to upload your CProject.
+
+* Paste your project to the folder in openVirus repository(our remote repository) where you want to commit the files.
+
+* Open the Github desktop.
+
+* Go to 'File', then 'Add Local Repository'.
+
+* Now, choose the openVirus repository from your system.
+
+* Add a commit message and go to 'Commit to master'.
+
+* After committing, go to 'Push to origin'.
+
+* After completion of pushing the repository, your uploaded files can be viewed on the Github repository.
+
+
 ### Softwares used:
 1. `AMI `for creating dictionary and sectioning the corpus.
 
