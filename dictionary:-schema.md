@@ -131,19 +131,20 @@ OK. This will map to the term and the name.
 This will be mapped to a local name `_code` and ignored by software. Better to use something like:
 `_iso3166` which is clear to the reader. Better still, use the Wikidata item as well `q106487_iso3166`
 
-### <variable name="wikipedia"/>
+### name="wikipedia"
 OK
 
-### <variable name="wikidataAltLabel"/>
+### name="wikidataAltLabel"
 These are raw synonyms. By default they would be mapped to `<synonym>...` and then processed which would be fine.
 
-### <variable name="alt"/>
+### name="alt"
 These are filtered synonyms. By default they would be ignored so need a `wikisparqlmap` in `ami`.
 
-### <variable name="term"/>
+### name="term"
 OK.
 
 ## disease
+currently 2020-07-21
 ```
 <sparql xmlns='http://www.w3.org/2005/sparql-results#'>
 	<head>
@@ -172,6 +173,26 @@ OK.
 			</binding>
 		</result>
 ```
+
+PMR comments:
+
+### name='DiseaseLabel'
+maps to `term` and `name`
+
+### name='instanceofLabel'
+maps to `P31` = `p_31_instance_of`
+
+### name='DiseaseAltLabel'
+Maps to `<synonym>`s
+
+
+### name='Disease'
+maps to `wikidata`
+
+### name='ICDcode'
+local name. would become `_icd10code`.
+Better to resolve it to https://www.wikidata.org/wiki/Property:P494 and `p_494_icd10`. The part after the second underscore need not be controlled (may need abbreviation).
+
 
 
 
