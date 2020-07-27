@@ -1,7 +1,7 @@
 # Which viruses are responsible for causing viral epidemics?
 
 ## Owner: 
-Kareena Singh
+Kareena Singh ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Write anything here`
 
 ## Collaborator:
 Jitu Ram Bhargav
