@@ -13,7 +13,7 @@ Language equivalent for term, e.g. `term.hi` for Hindi.
 
 # SPARQL-derived
 
-## wikidataID (wikidata)
+## wikidataID (wikidata)
 Normally a Q-number
 
 ## wikidataLabel
