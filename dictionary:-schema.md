@@ -16,6 +16,8 @@ Language equivalent for term, e.g. `term.hi` for Hindi.
 ## wikidataID (wikidata)
 Normally a Q-number
 
+
+
 ## wikidataLabel
 Text (in EN)
 
@@ -117,13 +119,14 @@ currently 2020-07-27
 
 Comments (PMR) 
 
-### <variable name="wikidata"/>
+### name="wikidata"
 OK.
 
-### <variable name="wikidataLabel"/>
+### name="wikidataLabel"
 OK. This will map to the term and the name.
 
-### <variable name="code"/>
+### name="code"
+
 This will be mapped to a local name `_code` and ignored by software. Better to use something like:
 `_iso3166` which is clear to the reader. Better still, use the Wikidata item as well `q106487_iso3166`
 
@@ -138,6 +141,36 @@ These are filtered synonyms. By default they would be ignored so need a `wikispa
 
 ### <variable name="term"/>
 OK.
+
+## disease
+```
+<sparql xmlns='http://www.w3.org/2005/sparql-results#'>
+	<head>
+		<variable name='DiseaseLabel'/>
+		<variable name='instanceofLabel'/>
+		<variable name='DiseaseAltLabel'/>
+		<variable name='Disease'/>
+		<variable name='ICDcode'/>
+	</head>
+	<results>
+		<result>
+			<binding name='Disease'>
+				<uri>http://www.wikidata.org/entity/Q12135</uri>
+			</binding>
+			<binding name='ICDcode'>
+				<literal>F00-F99</literal>
+			</binding>
+			<binding name='DiseaseLabel'>
+				<literal xml:lang='en'>mental disorder</literal>
+			</binding>
+			<binding name='instanceofLabel'>
+				<literal xml:lang='en'>disease</literal>
+			</binding>
+			<binding name='DiseaseAltLabel'>
+				<literal xml:lang='en'>disease of mental health, disorder of mental process, mental dysfunction, mental illness, mental or behavioural disorder, psychiatric condition, psychiatric disease, psychiatric disorder, mental disorders</literal>
+			</binding>
+		</result>
+```
 
 
 
