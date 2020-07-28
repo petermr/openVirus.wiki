@@ -566,3 +566,46 @@ PMR,GY,priya,kareena,rajan,ambreen,sana,vaishali,vanisha,inyas interns(dheeraj,p
 - Review by each core intern and inyas interns about their experiences and ideas if any
 - Discussion and solving `ami` issues faced by few
 - Discussion on SPARQL queries and downloading the .xml file
+
+### Meeting Record 17
+
+#### Date 
+27th July 2020 Monday
+
+#### Participants
+PMR,priya,kareena,rajan,sana,ambreen,vaishali,vanisha,charles, inyas interns (dheeraj,pooja,urja,jitu)
+
+#### Agenda
+1. Review of the 5 main projects:
+- country
+- disease
+- drug
+- funder
+- virus
+2. Please be prepared to report:
+- analysis of corpus950 (or smaller)
+- manual classification
+- creation of dictionary
+- machine learning
+- notebooks
+3. DICTIONARY
+- We should now put our dictionaries in one place, separate from `ami3` and check out regularly. I have started this . It has
+a semi structured directory of dictionaries in a repository,a symbolic reference that AMI can use
+(maybe) referencing dictionaries through URLs
+NOTE: I haven't finished mapping ami names to SPARQL names. We should discuss having default names in SPARQL.
+Also we should review progress in terms in Hindi, Tamil and other languages.
+We should now converge on the essential parts of a SPARQL query.
+
+#### Key Points 
+- Allocation of regular responsibilities
+- Standup by everyone
+- Review of five main mini projects  PROGRESS AND PLANNING - country(ambreen), disease (priya), drug (rajan), funder (vaishali), virus (kareena) followed by zoonosis (sana), testing and tracing (vanisha)
+- People to report on issues faced during uploading corpus or in getpapers so that PMR can fix it
+- If everybody is able to use new ami release 
+- Review of each dictionary- if each contains name, term, wikidata ID, wikidata label, description, wkipedia URL. Specific entries include ISO3166 code (country), ICD10 code (disease), CrossRef ID (funder), ICTV virus ID (virus)
+- Review from each INYAS student about their learning experience, work, progress, if any blockers, work on mobile for jitu, dheeraj and om
+- Discussion on open access projects. Arianna Becerril Garria from Mexico.
+- Final video clips to be created by each intern and submitted to GY for review by the date 7th Aug
+- Discussion on machine learning tools and NLP. Hindi part of speech (POS) tagging to sentences
+- Extended discussion on dictionaries, editing the wikipage dict schema, different terms and elements of wikidata
+- `ami` commands to create a wikisparql dictionary
