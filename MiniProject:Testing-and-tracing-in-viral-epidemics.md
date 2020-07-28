@@ -26,14 +26,14 @@ The goals of contact tracing are:
 ### Objective:
 This miniproject is based on extracting information about testing and tracing done in the viral epidemics.
 ### Methodology:
-1. Conduct binary classification on communal corpus "EpidemicnoCov50" and create a spreadsheet.
+🟨 Conduct binary classification on communal corpus "EpidemicnoCov50" and create a spreadsheet.
 
-2. Creating dictionaries for the project using `AMI` . Searching for the test names for disease diagnosis in the scientific literature.
+🟨 Creating dictionaries for the project using `AMI` . Searching for the test names for disease diagnosis in the scientific literature.
 
-3. Dictionary:Testing and tracing Dictionary
-( https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml )
+🟨 Dictionary:Testing and tracing Dictionary
+ ( https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml )
 
-4. Downloading a corpus of 950 articles using getpapers and using the `ami` section for the Sectioning of the papers.
+🟨 Downloading a corpus of 950 articles using getpapers and using the `ami` section for the Sectioning of the papers.
 
 ### How I created my dictionary:
 * Create a text file (.txt) containing a list of Terms related to "Testing and contact tracing"(From wikipedia or through research papers.)
