@@ -294,3 +294,9 @@ See https://github.com/petermr/openVirus/wiki/INSTALLING-ami3 for help (there ar
 ## "`fatal: the remote end hung up unexpectedly`", why does it occur?
 * It is due to the **low network connectivity** problem while cloning large repository like `ami3` repository.
 * See https://github.com/petermr/openVirus/wiki/Tools:-ami3#where-do-i-get-ami to rectify the error.
+
+## How do I know what version of `ami` I am running? Is it the latest?
+See https://github.com/petermr/ami3/wiki/a_FAQ#how-do-i-know-what-version-of-ami-i-am-running-can-i-get-the-latest
+
+Remko's package manager adds dates so that it should be clear when the package was released. When reporting bugs, always use the latest version unless instructed otherwise.
+
