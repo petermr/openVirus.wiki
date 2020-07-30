@@ -63,10 +63,18 @@ If you are using Github desktop to commit:Following steps are followed:
 * After completion of pushing the repository, your uploaded files can be viewed on the Github repository.
 
 Issues faced:
-Existence of the lock file in the repository, which has to be deleted to proceed.
-Suggestion is to delete the file if any before starting to commit to avoid the wastage of time.
-Connectivity issue : A good internet connection is required. 
+* Existence of the lock file in the repository, which has to be deleted to proceed.
+✔️ Suggestion is to delete the file if any before starting to commit to avoid the wastage of time.
+* Connectivity issue : A good internet connection is required. 
 
+⚠️ PMR committed a corpus of 500 for me.
+
+Used Git pull command in git bash to download the corpus for running `ami` section and `ami` search.
+`git pull path.git`
+
+This command showed error in my windows . So, i used command prompt for cloning the repository.
+
+PMR SUGGESTION: To Start working on corpus 100 to make things easy and avoid the time wastage.
 
 ### Softwares used:
 1. `AMI `for creating dictionary and sectioning the corpus.
@@ -75,18 +83,18 @@ Connectivity issue : A good internet connection is required.
 
 3. `KNIME, R` for analysis.
 
-### Not started :
+### Not started 🟫 :
 Usage of `knime` and `R`
 
-### Started:
+### Started 🟨 :
 `Ami` section for sectioning of corpus and `Ami` search for searching the tests in the corpus.
 
-### BLOCKED :
+### BLOCKED 🟥 :
 1. `Ami` search , The Testing and tracing being very rarely mentioned in the papers, so it is not searching the tests, hence, not getting the data tables. But trying the same in the corpus and searching for funders or countries is giving the results. 
 
 **PMR: I agree. This is a hard search. I think we need to collect terms iteratively from Wikipedia, from papers and gradually build a multi-term query. Use Wikipedia's "Contact tracing" as a good source of words and phrases.
 
-### FINISHED:
+### FINISHED 🟩 :
 1. Binary classification for EpidemicnoCov50 
 
 2. Creating a Corpus of 950 papers
@@ -94,4 +102,6 @@ Usage of `knime` and `R`
 3. Dictionary for the Miniproject :
 https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml
 
-4. `AMI` sectioning
+4. `AMI` sectioning.
+
+5. Corpus commit by PMR
