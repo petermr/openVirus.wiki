@@ -616,7 +616,7 @@ We should now converge on the essential parts of a SPARQL query.
 30th July 2020
 
 #### Participants
-PMR,GY,priya,kareena,rajan,ambreen,vaishali,vanisha,sana,charles,INYAS interns- urja,pooja,dheeraj,simranleen
+PMR,GY,priya,kareena,rajan,ambreen,vaishali,vanisha,charles,INYAS interns- urja,pooja,dheeraj,simranleen
 
 #### Key Points
 - Last official meeting with the INYAS students as they complete their four weeks internship. Review by each INYAS student about their learning experiences in this project. GY told them that they can informally continue with their work and attend the meetings if willing to do so in future.
