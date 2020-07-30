@@ -6,7 +6,7 @@ jupyter-
        ｜-requirements.txt
        ｜-run_notebook.sh
        ｜-data-
-       ｜     ｜-results
+              ｜-results
 ```
 
 Dockerfile
