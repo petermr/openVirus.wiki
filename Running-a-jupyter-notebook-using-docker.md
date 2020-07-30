@@ -1,4 +1,13 @@
-In this page we will sketch out the files needed for a dockerised jupyer notebook. All these files should be placed in a folder along with a folder called `data` where the produced notebooks will be kept. It is recommended you put the fetched paper's cproject folder in the data folder in order to allow access to them from within the notebook
+In this page we will sketch out the files needed for a dockerised jupyer notebook. All these files should be placed in a folder along with a folder called `data` where the produced notebooks will be kept. It is recommended you put the fetched paper's cproject folder in the data folder in order to allow access to them from within the notebook. The folder will have the format:
+
+```
+jupyter-
+       ｜-Dockerfile
+       ｜-requirements.txt
+       ｜-run_notebook.sh
+       ｜-data-
+       ｜     ｜-results
+```
 
 Dockerfile
 ```
