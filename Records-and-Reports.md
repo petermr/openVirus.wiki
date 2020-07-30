@@ -609,3 +609,20 @@ We should now converge on the essential parts of a SPARQL query.
 - Discussion on machine learning tools and NLP. Hindi part of speech (POS) tagging to sentences
 - Extended discussion on dictionaries, editing the wikipage dict schema, different terms and elements of wikidata
 - `ami` commands to create a wikisparql dictionary
+
+### Meeting Record 18
+
+#### Date 
+30th July 2020
+
+#### Participants
+PMR,GY,priya,kareena,rajan,ambreen,vaishali,vanisha,sana,charles,INYAS interns- urja,pooja,dheeraj,simranleen
+
+#### Key Points
+- Last official meeting with the INYAS students as they complete their four weeks internship. Review by each INYAS student about their learning experiences in this project. GY told them that they can informally continue with their work and attend the meetings if willing to do so in future.
+- All interns to prepare for the live videocon meeting to be streamed on youtube on 6th August 2020 Thursday.
+- All interns to prepare a 2 minute video clip about their own experiences and review of the project followed by their work. (all videos to be compiled together and directed by Simranleen)
+- Discussion by PMR on Open Access, what scientists do and why, how search engines work, other resources such as Redalyc/MX, India and Indonesia rxiv, theses in repositories, data scrape/clean  and lots more. We are iterating in the design <-> prototype <-> deployment chain. We have advanced designs for dictionaries and sectioned documents. We have built prototypes and are testing them. This means a small amount of redesign. We now try to share all development on the wiki. Interns to put queries in on the wiki and everyone can comment. This will be particularly important for NLP and machine learning. Most of the NLP and ML tasks can be supported by packages and libraries.
+
+
+
