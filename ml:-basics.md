@@ -73,9 +73,10 @@ Tester: Ambreen H
 
 In order to run the machine learning model, proper data preparation is necessary
 * The following libraries were used:  `xml.etree.ElementTree as ET, string,  os` and `re`
-* A function was written to locate xml files and extracting abstract from that
-* The abstract was cleaned by removing unnecessary characters, turning into lowercase and removing subheadings like 'abstract etc'
-* Finally a single data file was created in csv format having 3 columns, one for the name of the file, other for the entire cleaned text in the abstract and whether the result is a false positive or a true positive. 
+* A function was written to locate XML files and extracting abstract from that
+* This was done on a small number of papers (11 positives and 11 negatives)
+* The abstract was cleaned by removing unnecessary characters, turning into lowercase and removing subheadings like 'abstract' etc
+* Finally a single data file was created in CSV format having 3 columns, one for the name of the file, other for the entire cleaned text in the abstract, and whether the result is a false positive or true positive. 
 
 **[Code File](https://github.com/petermr/openVirus/blob/master/Machine_Learning/Data_clean_1)**
 
