@@ -223,12 +223,26 @@ remove_empty_tag("synonym", "E:\\ami_try\\Dictionaries\\country_converted2.xml",
 [SPARQL dictionary witout flags](https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_without_flags.xml)
 ***
 
+##  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Update 5:`
+31/07/2020
+
+## Smoke_test 
+Tester: Ambreen H
+### Data preparation
+
+In order to run the machine learning model, proper data preparation is necessary
+* The following libraries were used:  `xml.etree.ElementTree as ET, string,  os` and `re`
+* A function was written to locate XML files and extracting abstract from that
+* This was done on a small number of papers (11 positives and 11 negatives)
+* The abstract was cleaned by removing unnecessary characters, turning into lowercase and removing subheadings like 'abstract' etc
+* Finally a single data file was created in CSV format having 3 columns, one for the name of the file, other for the entire cleaned text in the abstract, and whether the result is a false positive or true positive. 
+
+**[Code File](https://github.com/petermr/openVirus/blob/master/Machine_Learning/Data_clean_1)**
 ###  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) `Up Next:`
 
 1. Create separate text files for each paper. Split it into training and testing datasets. 
 2. Finalize the code for binary classification in Python
 3. Run the smoke test for a sample of hundred papers
-
 
 ***
 ***
