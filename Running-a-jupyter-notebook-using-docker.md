@@ -105,7 +105,7 @@ Time: < 1 minute
 cd <my/workspace>/exampleJupyterDockerisation/
 sh ./run_notebook.sh
 ```
-There is a lot of output and it took about 10 mins on a good line. I think it will be a lot slower in some cases. Here are some snippets you will probably see .
+There is a lot of output and it took about 10 mins on a good line. I think it will be a lot slower in some cases. Here are some Steps you will probably see .
 ```
 Sending build context to Docker daemon  78.34kB
 Step 1/7 : FROM python:3.6
@@ -199,6 +199,56 @@ Get:2 http://deb.debian.org/debian buster/main amd64 python-ptyprocess all 0.6.0
 Get:3 http://deb.debian.org/debian buster/main amd64 python-pexpect all 4.6.0-1 [51.6 kB]
 ...
 ```
+Setting up python-ipython (5.8.0-1) ...
+Setting up ipython (5.8.0-1) ...
+Removing intermediate container 3af739632db3
+ ---> 85f76b61be78
+Step 6/7 : RUN pip install jupyter
+ ---> Running in f2a0da4efc8a
+Collecting jupyter
+  Downloading jupyter-1.0.0-py2.py3-none-any.whl (2.7 kB)
+Collecting ipykernel
+  Downloading ipykernel-5.3.4-py3-none-any.whl (120 kB)
+Collecting qtconsole
+  Downloading qtconsole-4.7.5-py2.py3-none-any.whl (118 kB)
+
+...
+```
+Successfully built tornado pandocfilters pyrsistent
+Installing collected packages: ipython-genutils, traitlets, pygments, pickleshare, ptyprocess, pexpect, wcwidth, prompt-toolkit, backcall, parso, jedi, ipython, tornado, jupyter-core, pyzmq, jupyter-client, ipykernel, qtpy, qtconsole, jupyter-console, pyrsistent, attrs, jsonschema, nbformat, terminado, prometheus-client, Send2Trash, mistune, defusedxml, entrypoints, packaging, webencodings, bleach, testpath, pandocfilters, MarkupSafe, jinja2, nbconvert, notebook, widgetsnbextension, ipywidgets, jupyter
+Successfully installed MarkupSafe-1.1.1 Send2Trash-1.5.0 attrs-19.3.0 backcall-0.2.0 bleach-3.1.5 defusedxml-0.6.0 entrypoints-0.3 ipykernel-5.3.4 ipython-7.16.1 ipython-genutils-0.2.0 ipywidgets-7.5.1 jedi-0.17.2 jinja2-2.11.2 jsonschema-3.2.0 jupyter-1.0.0 jupyter-client-6.1.6 jupyter-console-6.1.0 jupyter-core-4.6.3 mistune-0.8.4 nbconvert-5.6.1 nbformat-5.0.7 notebook-6.0.3 packaging-20.4 pandocfilters-1.4.2 parso-0.7.1 pexpect-4.8.0 pickleshare-0.7.5 prometheus-client-0.8.0 prompt-toolkit-3.0.5 ptyprocess-0.6.0 pygments-2.6.1 pyrsistent-0.16.0 pyzmq-19.0.1 qtconsole-4.7.5 qtpy-1.9.0 terminado-0.8.3 testpath-0.4.4 tornado-6.0.4 traitlets-4.3.3 wcwidth-0.2.5 webencodings-0.5.1 widgetsnbextension-3.5.1
+Removing intermediate container f2a0da4efc8a
+ ---> 9e1a53797700
+Step 7/7 : CMD ["jupyter", "notebook", "--ip=0.0.0.0", "--allow-root", "--notebook-dir=/data/"]
+ ---> Running in 9a680b965707
+Removing intermediate container 9a680b965707
+ ---> babf4c303358
+Successfully built babf4c303358
+Successfully tagged openvirus_tests_notebook:0.0.0
+[I 08:54:32.561 NotebookApp] Writing notebook server cookie secret to /root/.local/share/jupyter/runtime/notebook_cookie_secret
+[I 08:54:32.909 NotebookApp] Serving notebooks from local directory: /data
+[I 08:54:32.910 NotebookApp] The Jupyter Notebook is running at:
+[I 08:54:32.910 NotebookApp] http://5b02a6a7c63b:8888/?token=51ed4ea89cde9e861299033a86e319418eb09e501f558115
+[I 08:54:32.910 NotebookApp]  or http://127.0.0.1:8888/?token=51ed4ea89cde9e861299033a86e319418eb09e501f558115
+[I 08:54:32.910 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[W 08:54:32.915 NotebookApp] No web browser found: could not locate runnable browser.
+[C 08:54:32.915 NotebookApp] 
+    
+    To access the notebook, open this file in a browser:
+        file:///root/.local/share/jupyter/runtime/nbserver-1-open.html
+    Or copy and paste one of these URLs:
+        http://5b02a6a7c63b:8888/?token=51ed4ea89cde9e861299033a86e319418eb09e501f558115
+     or http://127.0.0.1:8888/?token=51ed4ea89cde9e861299033a86e319418eb09e501f558115
+[I 08:55:39.686 NotebookApp] 302 GET /?token=51ed4ea89cde9e861299033a86e319418eb09e501f558115 (172.17.0.1) 1.27ms
+```
+It stops at this stage, waiting for input.
+
+### Browser
+I pasted `http://127.0.0.1:8888/?token=51ed4ea89cde9e861299033a86e319418eb09e501f558115` into my Chrome browser:
+and get an empty Jupyter Notebook ; this is the expected result so far.
+
+Thanks to Stuart.
+
 
 
 
