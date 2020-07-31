@@ -67,7 +67,8 @@ Among the techniques you may need are:
 * **xpath.**
  https://en.wikipedia.org/wiki/XPath#Examples - the rest is a bit heavy . Or https://www.baeldung.com/java-xpath . We use xpath in navigating the CProject trees . You'll find it in some ami commands. (You only have to create the expression, not the code).
 
-
+## Smoke_test 
+Tester: Ambreen H
 ### Data preparation
 
 In order to run the machine learning model, proper data preparation is necessary
