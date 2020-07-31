@@ -67,3 +67,14 @@ Among the techniques you may need are:
 * **xpath.**
  https://en.wikipedia.org/wiki/XPath#Examples - the rest is a bit heavy . Or https://www.baeldung.com/java-xpath . We use xpath in navigating the CProject trees . You'll find it in some ami commands. (You only have to create the expression, not the code).
 
+
+### Data preparation
+
+In order to run the machine learning model, proper data preparation is necessary
+* The following libraries were used:  `xml.etree.ElementTree as ET, string,  os` and `re`
+* A function was written to locate xml files and extracting abstract from that
+* The abstract was cleaned by removing unnecessary characters, turning into lowercase and removing subheadings like 'abstract etc'
+* Finally a single data file was created in csv format having 3 columns, one for the name of the file, other for the entire cleaned text in the abstract and whether the result is a false positive or a true positive. 
+
+**[Code File](https://github.com/petermr/openVirus/blob/master/Machine_Learning/Data_clean_1)**
+
