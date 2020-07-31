@@ -171,6 +171,34 @@ Removing intermediate container d4c20d3f9566
  ---> 473d1b386d66
 ...
 ```
+Step 5/7 : RUN apt-get -y install ipython
+ ---> Running in 3af739632db3
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  python-backports-shutil-get-terminal-size python-chardet python-decorator
+  python-enum34 python-ipython python-ipython-genutils python-pathlib2
+  python-pexpect python-pickleshare python-pkg-resources python-prompt-toolkit
+  python-ptyprocess python-pygments python-scandir python-simplegeneric
+  python-six python-traitlets python-wcwidth
+Suggested packages:
+  python-enum34-doc python-pexpect-doc python-setuptools python-pygments-doc
+  ttf-bitstream-vera
+The following NEW packages will be installed:
+  ipython python-backports-shutil-get-terminal-size python-chardet
+  python-decorator python-enum34 python-ipython python-ipython-genutils
+  python-pathlib2 python-pexpect python-pickleshare python-pkg-resources
+  python-prompt-toolkit python-ptyprocess python-pygments python-scandir
+  python-simplegeneric python-six python-traitlets python-wcwidth
+0 upgraded, 19 newly installed, 0 to remove and 0 not upgraded.
+Need to get 1727 kB of archives.
+After this operation, 8524 kB of additional disk space will be used.  !!!PMR NOTE SIZE !!!
+Get:1 http://deb.debian.org/debian buster/main amd64 python-decorator all 4.3.0-1.1 [14.4 kB]
+Get:2 http://deb.debian.org/debian buster/main amd64 python-ptyprocess all 0.6.0-1 [13.1 kB]
+Get:3 http://deb.debian.org/debian buster/main amd64 python-pexpect all 4.6.0-1 [51.6 kB]
+...
+```
 
 
 
