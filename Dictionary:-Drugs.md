@@ -1,7 +1,7 @@
 ### Owner : **Pruthivrajan**
 ### Dictionary : Drugs
 ##  Overview:
-Dictionary created using SPARQL query 
+Creating Dictionary using SPARQL query 
 ##  Procedure
 1. Run SPARQL query using following command 
 
