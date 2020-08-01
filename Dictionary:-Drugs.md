@@ -15,8 +15,11 @@ OPTIONAL { 				?wikipedia schema:about ?molecule .  				?wikipedia schema:inLang
  }
 ORDER BY (?moleculeLabel)
 LIMIT 10000`
+
 2. Downloaded the results from SPARQL endpoint.
+
 3. Open the SPARQL results in notepad.
+
 4. Commit the code in Github
 
 ***
