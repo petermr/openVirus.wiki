@@ -1,5 +1,4 @@
-### Owner : 
-**Pruthivrajan**
+### Owner : **Pruthivrajan**
 ### Dictionary : Drugs
 ##  Overview:
 Dictionary created using SPARQL query 
