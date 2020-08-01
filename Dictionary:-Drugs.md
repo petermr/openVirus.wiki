@@ -3,7 +3,7 @@
 ##  Overview:
 Creating Dictionary using SPARQL query 
 ##  Procedure
-1. Run SPARQL query using following command 
+1. Run SPARQL query using following command:
 
 `SELECT ?moleculeLabel ?formule ?picture ?molecule ?moleculeAltLabel ?moleculeDescription ?wikipedia
  WHERE {
@@ -21,6 +21,7 @@ LIMIT 10000`
 3. Open the SPARQL results in notepad.
 
 4. Use amidict for SPARQL mapping. Command for SPARQL mapping as follows:
+
 `amidict -vv --dictionary drug --directory dict --input drugs.sparql.xml create --informat=wikisparqlxml --sparqlmap wikidata=molecule,term=moleculeLabel,name=moleculeLabel,description=moleculeDescription,wikipedia=wikipedia,_picture=picture,_formula=formule --synonyms=moleculeAltLabel
 Version:`
 
