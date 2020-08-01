@@ -22,5 +22,14 @@ LIMIT 10000`
 
 4. Commit the code in Github
 
+## Outcome
+Dictionary contains:
+* Wikidata Id
+* Molecular name
+* Molecular formula 
+* Compound picture
+* Molecular Alt Label
+* Molecular description
+* Wikipedia link  
 ***
 
