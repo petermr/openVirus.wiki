@@ -81,5 +81,26 @@ reference: https://github.com/petermr/openVirus/blob/master/dictionaries/test/Dr
  * `ami/SPARQL` for the creation of dictionaries.
  * `Python`, `R `related software for data analysis. 
 
+
+## Commiting corpus
+Following cmd been used for commiting corpus:
+
+`C:\Users\admin\openVirus\miniproject\drug>git status`
+
+`C:\Users\admin\openVirus\miniproject\drug>dir`
+
+`C:\Users\admin\openVirus\miniproject\drug>git add *` 
+
+`C:\Users\admin\openVirus\miniproject\drug>git status`
+
+`C:\Users\admin\openVirus\miniproject\drug>git commit -am "first commit all corpus"`
+
+`C:\Users\admin\openVirus\miniproject\drug>git pull`
+
+`C:\Users\admin\openVirus\miniproject\drug>git push` Page will be redirected for signing in Github account
+ 
+Corpus will be comitted 
+
+
 ## constraints
 These are pharmaceutical drugs with INN names, not biologic or natural. 
