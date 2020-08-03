@@ -669,4 +669,6 @@ Getpapers is then tested with a test query in EPMC search format
 
 https://drive.google.com/drive/folders/1d3PJM-bpBco0kmeyTB-kG3FTP-XDpciL?usp=sharing
 
-Existing Error: EPMC timeout when fetching papers
+Past Error: EPMC timeout when fetching papers - fixed when changed internet proxy.
+
+A reduced corpus of 580 articles was generated
