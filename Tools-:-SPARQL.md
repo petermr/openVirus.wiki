@@ -104,7 +104,7 @@ By: Dheeraj kumar with the help of mentor "Lakshmi Devi Priya"
 
  1.First write item itemAltLabel itemDescripation in "SELECT" ie select your query.
 
-"SELECT ?item ?itemAltLabel ?itemDescription"
+"SELECT ?item ?itemLabel ?itemAltLabel ?itemDescription"
 
  2.Now provide information about your item (where "P31" for "instance of" and "Q12136" for "diseases").
 
@@ -116,10 +116,10 @@ By: Dheeraj kumar with the help of mentor "Lakshmi Devi Priya"
 "SERVICE wikibase:label { bd:serviceParam wikibase:language "hi". }
 }".
 And following is the link to sparql query.
-(https://w.wiki/Xp6).
+(https://w.wiki/YbR).
 
 * Full query as follows.
 
-  "SELECT ?item ?itemAltLabel ?itemDescription WHERE{
+  "SELECT ?item ?itemLabel ?itemAltLabel ?itemDescription WHERE{
       ?item wdt:P31 wd:Q12136.
   SERVICE wikibase:label { bd:serviceParam wikibase:language "hi". } }"
