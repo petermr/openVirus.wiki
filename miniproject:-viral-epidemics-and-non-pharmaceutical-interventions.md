@@ -28,6 +28,8 @@ This miniproject is set to find, in literature, whether the reported NPIs have a
 
    `getpapers` paper retrieving failed due to proxy server.
 
+   `getpapers` runs after proxy setting change, a reduced corpus (k=580) was created.
+
    Current step: Attempts of reducing corpus size/ work locally.
 
 * `KNIME` for data flow
