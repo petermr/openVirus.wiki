@@ -50,5 +50,6 @@ Attributes in my SPARQL dictionary :
         `at org.contentmine.ami.tools.AbstractAMIDictTool.call(AbstractAMIDictTool.java:74)`
         `at org.contentmine.ami.tools.AbstractAMIDictTool.call(AbstractAMIDictTool.java:55)`
         `at picocli.CommandLine.executeUserObject(CommandLine.java:1933)`
-        `at picocli.CommandLine.access100(CommandLine.java:145)`
+        `at picocli.CommandLine.access100(CommandLine.java:145)
+...`
 
