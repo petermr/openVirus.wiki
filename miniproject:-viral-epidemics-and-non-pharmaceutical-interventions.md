@@ -10,13 +10,13 @@ NPIs are actions, apart from getting vaccinated and taking medicine, that people
 This miniproject is set to find, in literature, whether the reported NPIs have an effect on controlling viral epidemics.
 
 ## Methodology 
-* Conduct manual binary classifications on communal corpus `Epidemic50noCov` and create a spreadsheet 
-* Create dictionary specific to this miniproject, starting from Wikidata/Wikipedia and build dictionary with `amidict`
+* Conduct manual binary classifications on communal corpus `Epidemic50noCov` and create a spreadsheet ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+)`STARTED`
+* Create dictionary specific to this miniproject, starting from Wikidata/Wikipedia and build dictionary with `amidict` ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+)`STARTED`
 
           https://en.wikipedia.org/wiki/Non-pharmaceutical_interventions
 * Re-run the query with project-specific dictionary and retrieve a new corpus of 950 papers with `amisearch` `getpapers`
-* Section papers to extract paragraphs mostly related to NPIs
-
+* Section papers to extract paragraphs mostly related to NPIs ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
+ 
 ## Software
 * `amidict` will be used for creating dictionaries
 
@@ -34,6 +34,50 @@ This miniproject is set to find, in literature, whether the reported NPIs have a
 
 * `KNIME` for data flow
 * `R` for data analyses and visualisation
+
+## Updates
+###  01/08/20
+`getpapers` runs after proxy change and VPN reset. An initial corpus (k=580) was created.
+
+Multiple `SPARQL` queries results obtained. Attempted merging all using `UNION` feature. Then attempted removing the redundant terms by `DISTINCT`
+
+![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)BLOCK: errors during merging `Instances of` and `Main Subject` queries.  
+
+### 05/08/20
+Successfully cloned `ami-jar` repository (finally)
+
+For cloning a big repo with poor internet connection (low download speed)
+* First increase the postBuffer value
+     
+      git config --global https.postBuffer 157286400 
+* Then turn off repository compression
+
+      git config --global core.compression 0
+* Then partially download a chunk of the repo using `depth 1`. This helps reducing the connection time with remote host and reduces the risk of fatal clone failures.
+
+      git clone --depth 1 https://github.com/petermr/ami-jars.git
+* Once the first part is cloned, finish download.
+
+      git fetch --unshallow 
+* Once `unshallow` task finishes, retype git fetch --unshallow and you should see
+
+      fatal: --unshallow on a complete repository does not make sense
+* Change PATH for `ami` 
+
+Binary classification has been done on k=580 corpus but too many false positives (19/20). This could be caused by not refining the search terms in getpaper query.
+
+      getpapers -q "Viral Epidemics and Non-pharmaceutical Interventions" -k 950 -x -o NPIcorpus2
+
+![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)BLOCK: 
+
+Re-ran `SPARQL` and changed all queries to `Instances of` but many terms were lost -- terms included in 'main subject' are not present in 'instances of'
+
+## Current Tasks
+
+Change PATH for ami without altering existing PATH of `MAVEN` and `git`
+
+Rerun `getpapers` and download a second corpus, then manually classify
+
 
 
 ***
