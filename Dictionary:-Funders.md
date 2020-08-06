@@ -27,7 +27,7 @@ Attributes in my SPARQL dictionary :
 	`</head>`
 
 
-### I have tried this syntax to convert  SPARQL to ami format:
+### I tried this syntax to convert  SPARQL to ami format:
 
 
 `amidict -vv --dictionary funders --directory dict --input funder.sparql.xml create --informat=wikisparqlxml --sparqlmap wikidata=item,funder_ID=Crossref_funder_ID,name=Crossref_funder_IDLabel,country=country,countryLabel=countryLabel,funder=funder,funderLabel=funderLabel`
