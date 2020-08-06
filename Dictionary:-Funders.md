@@ -53,3 +53,10 @@ Attributes in my SPARQL dictionary :
         `at picocli.CommandLine.access100(CommandLine.java:145)
 ...`
 
+I tried SPARQL2ami conversion by another way too :
+
+* Downloaded the .json file of your SPARQL query results and save it in your directory.
+* Go to the command prompt and use the command : `amidict -v --dictionary funders --directory mydictionaries --input funders.json create --informat list --outformats xml,html --wikilinks wikipedia, wikidata`
+* Output will give you dictionary in both xml and html formats in the directory you provided.
+ 
+
