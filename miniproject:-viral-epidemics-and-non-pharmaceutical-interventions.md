@@ -32,7 +32,7 @@ This miniproject is set to find, in literature, whether the reported NPIs have a
 
    Current step: Attempts of reducing corpus size/ work locally.
 
-* `KNIME` for data flow
+* `KNIME` for data flow 
 * `R` for data analyses and visualisation
 
 ## Updates
