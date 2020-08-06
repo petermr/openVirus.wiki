@@ -70,7 +70,9 @@ Binary classification has been done on k=580 corpus but too many false positives
 
 ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)BLOCK: 
 
-Re-ran `SPARQL` and changed all queries to `Instances of` but many terms were lost -- terms included in 'main subject' are not present in 'instances of'
+* Re-ran `SPARQL` and changed all queries to `Instances of` but many terms were lost -- terms included in 'main subject' are not present in 'instances of'
+
+* Significant noise in wikidata `main subjects` terms and discrepancies between wikidata / wikipedia
 
 ## Current Tasks
 
