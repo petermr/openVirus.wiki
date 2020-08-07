@@ -75,7 +75,7 @@ When all the files are downloaded and succesfully stored in our `dir_corpus950` 
 
 ## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/injection_opt.png) _Dictionaries :_
  1. A test drug dictionary was created using a list of 10 viral drugs. 
- 2.List of FDA approved drugs has been updated. ([Refer Here](https://github.com/petermr/openVirus/blob/master/dictionaries/test/Drugs.xml ))
+ 2. List of FDA approved drugs has been updated. ([Refer Here](https://github.com/petermr/openVirus/blob/master/dictionaries/test/Drugs.xml ))
 
   
 
