@@ -110,7 +110,7 @@ The pharmaceutical drugs are listed here with their INN (International Non-propr
 
 ***
 
-# ![alt text](https://github.com/urja1129/learningGitHub/blob/master/1998-pushpin_opt(1).png) _ Update :
+# ![alt text](https://github.com/urja1129/learningGitHub/blob/master/1998-pushpin_opt(1).png) _Update :_
 
 ***
 ![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview_opt.png) **STARTED** :
