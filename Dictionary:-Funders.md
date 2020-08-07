@@ -37,6 +37,23 @@ Attributes in my SPARQL dictionary :
 
 *Can you find a way of extracting the funder 
 
+
+Me: @PMR it is there in FunderLabel.
+This query does fetch names of the funders.
+
+```
+#Funders
+SELECT ?FunderLabel ?Country ?CountryLabel ?instanceofLabel  ?Funder ?crossrefid  WHERE {
+  ?Funder wdt:P3153 ?crossrefid .
+  ?Funder wdt:P31 ?instanceof .
+  ?Funder wdt:P17 ?Country .
+  
+ 
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+LIMIT 20000000
+```
+
 ### I tried this syntax to convert  SPARQL to ami format:
 
 
