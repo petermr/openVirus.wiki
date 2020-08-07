@@ -14,7 +14,7 @@ A viral epidemic poses a threat to human life and the last resort to tackle it, 
 ### *Tools* :
 - `getpapers` to obtain research papers. To know more about `getpapers` [click here](https://github.com/petermr/openVirus/wiki/getpapers).
 - `ami` for sectioning. To know more about sectioning via `ami` [click here](https://github.com/petermr/openVirus/wiki/ami:section).
-- `ami`/`SPARQL` for the creation of dictionaries. Click to know about dictionary creation via [`ami`](https://github.com/petermr/openVirus/wiki/ami-search) and [`sparql'](https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL).
+- `ami`/`SPARQL` for the creation of dictionaries. Click to know about dictionary creation via [`ami`](https://github.com/petermr/openVirus/wiki/ami-search) and [`sparql`](https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL).
 - use of `nodejs`, `nvm`, `cmd`
 - `Python`, `R` related software for data analysis.
 
