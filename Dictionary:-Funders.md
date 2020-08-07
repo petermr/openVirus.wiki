@@ -57,22 +57,27 @@ LIMIT 20000000
 `amidict -vv --dictionary funders --directory dict --input funder.sparql.xml create --informat=wikisparqlxml --sparqlmap wikidata=item,funder_ID=Crossref_funder_ID,name=Crossref_funder_IDLabel,country=country,countryLabel=countryLabel,funder=funder,funderLabel=funderLabel`
 
 
-**After running this command, the commandLine says :**
+**After updating ami3 today (Aug 07, 2020) and running this command, the commandLine says :**
 
-`Specific values (DictionaryCreationTool)`
-`================================`
-`names [FunderLabel, Country, CountryLabel, instanceofLabel, Funder, crossrefid]`
-`results 17480`
-`java.lang.NullPointerException`
-        `at org.contentmine.ami.tools.dictionary.DictionaryCreationTool.addMappedFieldsToDictionary(DictionaryCreationTool.java:619)`
+```
+Specific values (DictionaryCreationTool)
+================================
+{Crossref_funder_IDLabel=[name], funder=[funder], country=[country], item=[wikidata], Crossref_funder_ID=[funder_ID], countryLabel=[countryLabel], funderLabel=[funderLabel]}
+WS>[funder, country, countryLabel, funderLabel, name, funder_ID, wikidata]
+java.lang.RuntimeException: sparqlMap MUST contain key: term
+        at org.contentmine.ami.tools.dictionary.WikidataSparql.checkAmiNamesContain(WikidataSparql.java:119)
+        at org.contentmine.ami.tools.dictionary.WikidataSparql.checkNameMappings(WikidataSparql.java:78)
+        at org.contentmine.ami.tools.dictionary.WikidataSparql.readSparqlVariablesAndCreateMapping(WikidataSparql.java:140)
+        at org.contentmine.ami.tools.dictionary.WikidataSparql.readSparqlCreateDictionary(WikidataSparql.java:133)
+        at org.contentmine.ami.tools.dictionary.DictionaryCreationTool.createAndWriteDictionary(DictionaryCreationTool.java:404)
+        at org.contentmine.ami.tools.dictionary.DictionaryCreationTool.runSub(DictionaryCreationTool.java:311)
+        at org.contentmine.ami.tools.AbstractAMIDictTool.runSpecifics(AbstractAMIDictTool.java:423)
+    
+ 
+PMR: Thanks. I think you have an old version of AMIDict. Please use todays.
 
-Thanks. 
-I think you have an old version of AMIDict. Please use todays.
 
-        `at org.contentmine.ami.tools.dictionary.DictionaryCreationTool.addWikidataID(DictionaryCreationTool.java:609)`
-        `at org.contentmine.ami.tools.dictionary.DictionaryCreationTool.readSparqlXml(DictionaryCreationTool.java:463)`
-        `at 
-...`
+     
 
 
  
