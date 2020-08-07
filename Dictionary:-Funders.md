@@ -36,7 +36,9 @@ Attributes in my SPARQL dictionary :
 
 
 Me: **@PMR it is there in FunderLabel.**
-This query does fetch names of the funders. They are there in **FunderLabel**.
+This query does fetch names of the funders. They are there in **FunderLabel**. Changing the query with        
+    `?funderOrg  wdt:P3153 ?funderId .` didn't fetch any result.
+
 
 ```
 #Funders
