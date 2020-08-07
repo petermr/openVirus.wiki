@@ -72,7 +72,9 @@ java.lang.RuntimeException: sparqlMap MUST contain key: term
         at org.contentmine.ami.tools.dictionary.DictionaryCreationTool.createAndWriteDictionary(DictionaryCreationTool.java:404)
         at org.contentmine.ami.tools.dictionary.DictionaryCreationTool.runSub(DictionaryCreationTool.java:311)
         at org.contentmine.ami.tools.AbstractAMIDictTool.runSpecifics(AbstractAMIDictTool.java:423)
+```
     
+
  
 PMR: Thanks. I think you have an old version of AMIDict. Please use todays.
 
