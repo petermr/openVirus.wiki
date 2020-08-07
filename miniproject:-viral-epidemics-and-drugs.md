@@ -109,8 +109,8 @@ Successful execution of the mentioned commands will commit the files.
 The pharmaceutical drugs are listed here with their INN (International Non-proprietary Name) name instead of biological/natural name.
 
 ***
-***
-# Update :
+
+# ![alt text](https://github.com/urja1129/learningGitHub/blob/master/1998-pushpin_opt(1).png) _Constraints :_ Update :
 
 ***
 ![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview_opt.png) **STARTED** :
