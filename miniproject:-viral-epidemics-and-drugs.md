@@ -12,7 +12,7 @@ A viral epidemic poses a threat to human life and the last resort to tackle it, 
 - [ ] *Differentiate drugs that work directly against the virus and the drugs that only work on symptoms.*
 
 ### *Tools* :
-- `getpapers` to obtain research papers.
+- `getpapers` to obtain research papers. To know more about `getpapers` [click here](https://github.com/petermr/openVirus/wiki/getpapers).
 - use of `nodejs`, `nvm`, `cmd`
 - `ami` for dictionaries and sectioning.
 - `ami`/`SPARQL` for the creation of dictionaries.
