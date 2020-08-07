@@ -2,7 +2,7 @@
 #  What drugs are used in viral epidemics?
 ## Owner: 
 **Pruthiv Rajan**
-## Collaborators:
+## Collaborator:
 **Urja Biswas**
 # Initial Summary 
 Submitted by - _Urja Biswas_
