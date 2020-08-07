@@ -36,8 +36,7 @@ Attributes in my SPARQL dictionary :
 
 
 Me: **@PMR it is there in FunderLabel.**
-This query does fetch names of the funders. They are there in **FunderLabel**. Changing the query with        
-    `?funderOrg  wdt:P3153 ?funderId .` didn't fetch any result.
+This query does fetch names of the funders. They are there in **FunderLabel**. 
 
 
 ```
@@ -52,6 +51,13 @@ SELECT ?FunderLabel ?Country ?CountryLabel ?instanceofLabel  ?Funder ?crossrefid
 }
 LIMIT 20000000
 ```
+
+@PMR Changing the query with
+        
+    `?funderOrg  wdt:P3153 ?funderId .` 
+  
+(as you suggested in #dictionaries) didn't fetch any result.
+
 
 ### I tried this syntax to convert  SPARQL to ami format:
 
