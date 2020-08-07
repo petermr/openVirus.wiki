@@ -1,10 +1,11 @@
-# What drugs are used in viral epidemics?
-## owner: 
+
+# ![alt text](https://github.com/urja1129/learningGitHub/blob/master/1998-pushpin_opt.png)  What drugs are used in viral epidemics?
+## Owner: 
 **Pruthiv Rajan**
-## collaborators:
+## Collaborators:
 **Urja Biswas**
 # Initial Summary 
-Submitted by - Urja Biswas
+Submitted by - _Urja Biswas_
 ## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/Webp.net-resizeimage.png) Why this Mini-project?
 A viral epidemic poses a threat to human life and the last resort to tackle it, on which the entire human race rely on, is the availablity of **drugs**. With varieities of drugs available to us, for example *anti-viral drugs, palliative drugs, antibacterial drugs and so on*, it has become difficult to track the role of the drug. While some drugs are proving to be effective antiviral there are drugs that only cure the symptoms. Hence, this miniproject provides the necessary tools that would provide complete information at one one place to the public.
 ### *Objectives* :
@@ -13,10 +14,10 @@ A viral epidemic poses a threat to human life and the last resort to tackle it, 
 
 ### *Tools* :
 - `getpapers` to obtain research papers. To know more about `getpapers` [click here](https://github.com/petermr/openVirus/wiki/getpapers).
-- `ami` for sectioning. To know more about sectioning via `ami` [click here](https://github.com/petermr/openVirus/wiki/ami:section).
+- `ami` for sectioning paper. To know more about sectioning via `ami` [click here](https://github.com/petermr/openVirus/wiki/ami:section).
 - `ami`/`SPARQL` for the creation of dictionaries. Click to know about dictionary creation via [`ami`](https://github.com/petermr/openVirus/wiki/ami-search) and [`sparql`](https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL).
-- use of `nodejs`, `nvm`, `cmd`
-- `Python`, `R` related software for data analysis.
+- `nodejs`, `nvm`, `cmd`, `maven`, `jdk`, `git` are backbone of the above mentioned tools without which commands cannot be executed.
+- `Python`, `R` and related software for used data analysis.
 
 
 ## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/Webp.net-resizeimage.png) Corpus950
@@ -55,36 +56,38 @@ When all the files are downloaded and succesfully stored in our `dir_corpus950` 
 ***
 
 
-## miniproject summary
-**Objective :**
- 1. The goal is to find out "the drugs which are used to treat viral diseases and their local name in different countries "
- 2. Insight many drugs has been reported that they are used to "treat only the symptoms caused by viral infection or diseases than viral infection". In an account of it studying the purpose of drugs and their drugs action.    
+# Miniproject Summary
+## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/injection_opt.png)  _Objective :_
+- [ ] The goal is to find out "the drugs which are used to treat viral diseases and their local name in different countries "
+- [ ] Insight many drugs has been reported that they are used to "treat only the symptoms caused by viral infection or diseases than viral infection". In an account of it studying the purpose of drugs and their drugs action.    
 
-**Methodology :**
+## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/injection_opt.png) _Methodology :_
  1. Creating dictionaries 
  2. Binary classification
  3. Sectioning 
  4. Finding local drugs in countries 
  5. Drug action
 
-## corpora
- * To begin with the communal corpus called `epidemic50noCov `of 50 articles of viral epidemics has been created.
- * Later expanding the search a new corpus consisting of 950 papers and then shall be created using the drugs dictionary.
+## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/injection_opt.png) _Corpora :_
+ 1. A communal corpus called `epidemic50noCov `of 50 articles for viral epidemics is created.
+ 2. Expanding our search we create a new corpus consisting of 950 papers. 
+ 3. Using software tools we create a dictionary for our corpus.
 
-## dictionaries
-  Drugs dictionary a test dictionary was created with list of 10 viral drugs list.
-reference: https://github.com/petermr/openVirus/blob/master/dictionaries/test/Drugs.xml 
-  List of FDA approved drugs has been updated.
+## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/injection_opt.png) _Dictionaries :_
+ 1. A test drug dictionary was created using a list of 10 viral drugs. 
+ 2.List of FDA approved drugs has been updated. ([Refer Here](https://github.com/petermr/openVirus/blob/master/dictionaries/test/Drugs.xml ))
+
   
 
-## software
- * `ami `for dictionaries and sectioning. 
+## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/injection_opt.png) _Softwares :_
+ * `ami` for dictionaries and sectioning. 
  * `ami/SPARQL` for the creation of dictionaries.
- * `Python`, `R `related software for data analysis. 
+ * `Python`, `R`related software for data analysis. 
 
 
-## Commiting corpus
-Following cmd been used for commiting corpus:
+## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/injection_opt.png) _Commiting Corpus :_
+To commit corpus via `git` we use the following commands : 
+
 
 `C:\Users\admin\openVirus\miniproject\drug>git status`
 
@@ -98,10 +101,11 @@ Following cmd been used for commiting corpus:
 
 `C:\Users\admin\openVirus\miniproject\drug>git pull`
 
-`C:\Users\admin\openVirus\miniproject\drug>git push` Page will be redirected for signing in Github account
- 
-Corpus will be comitted 
+`C:\Users\admin\openVirus\miniproject\drug>git push` 
+
+This will initiate redirection of the page to login to your GitHub account.
+Successful execution of the mentioned commands will commit the files.
 
 
-## constraints
-These are pharmaceutical drugs with INN names, not biologic or natural. 
+## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/injection_opt.png) _Constraints :_
+The pharmaceutical drugs are listed here with their INN (International Non-proprietary Name) name instead of biological/natural name.
