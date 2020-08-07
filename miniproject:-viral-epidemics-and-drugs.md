@@ -109,3 +109,14 @@ Successful execution of the mentioned commands will commit the files.
 
 ## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/injection_opt.png) _Constraints :_
 The pharmaceutical drugs are listed here with their INN (International Non-proprietary Name) name instead of biological/natural name.
+
+# Updates :
+
+***
+![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview_opt.png) STARTED :
+
+![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(2)_opt.png) FINISHED :
+
+![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(1)_opt.png) NOT STARTED :
+
+![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(3)_opt.png) BLOCKED :
