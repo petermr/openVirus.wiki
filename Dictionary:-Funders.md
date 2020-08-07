@@ -3,9 +3,8 @@ Vaishali Arora
 ### Dictionary : 
 Funders
 ### Find here : 
- https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders.xml
+ https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders%20(1).xml
 
-**PMR: this has got corrupted, DELETE**
 
 ### Source : 
 https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_dictionary.md
@@ -23,18 +22,18 @@ https://raw.githubusercontent.com/petermr/openVirus/master/dictionaries/funders/
 
 Attributes in my SPARQL dictionary : 
 
+```
+         <head>
+		<variable name='item'/>
+		<variable name='Crossref_funder_ID'/>
+		<variable name='Crossref_funder_IDLabel'/>
+		<variable name='country'/>
+		<variable name='countryLabel'/>
+		<variable name='funder'/>
+		<variable name='funderLabel'/>
+	</head>
+```
 
-        ` <head>`
-		`<variable name='item'/>`
-		`<variable name='Crossref_funder_ID'/>`
-		`<variable name='Crossref_funder_IDLabel'/>`
-		`<variable name='country'/>`
-		`<variable name='countryLabel'/>`
-		`<variable name='funder'/>`
-		`<variable name='funderLabel'/>`
-	`</head>`
-
-Good. (BTW you can quote all of this with triple backquotes at the top and the bottom).
 
 *Can you find a way of extracting the funder 
 
@@ -61,13 +60,6 @@ I think you have an old version of AMIDict. Please use todays.
         `at 
 ...`
 
-I tried SPARQL2ami conversion by another way too :
-
-* Downloaded the .json file of your SPARQL query results and save it in your directory.
-* Go to the command prompt and use the command : `amidict -v --dictionary funders --directory mydictionaries --input funders.json create --informat list --outformats xml,html --wikilinks wikipedia, wikidata`
-* Output will give you dictionary in both xml and html formats in the directory you provided.
-
-*Stick with the XML*
 
  
 
