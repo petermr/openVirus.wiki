@@ -13,10 +13,11 @@ A viral epidemic poses a threat to human life and the last resort to tackle it, 
 
 ### *Tools* :
 - `getpapers` to obtain research papers. To know more about `getpapers` [click here](https://github.com/petermr/openVirus/wiki/getpapers).
+- `ami` for sectioning. To know more about sectioning via `ami` [click here](https://github.com/petermr/openVirus/wiki/ami:section).
+- `ami`/`SPARQL` for the creation of dictionaries. Click to know about dictionary creation via [`ami`](https://github.com/petermr/openVirus/wiki/ami-search) and [`sparql'](https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL).
 - use of `nodejs`, `nvm`, `cmd`
-- `ami` for dictionaries and sectioning.
-- `ami`/`SPARQL` for the creation of dictionaries.
 - `Python`, `R` related software for data analysis.
+
 
 ## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/Webp.net-resizeimage.png) Corpus950
 This comprises of top 950 articles retrieved from EuroPMC which is a platform that provides free acces to million of articles related to biomedical science. getpapers will be used to search and download these articles. The processing of the software is very quick (approx 10 minutes) which  which when downloaded individually could have taken 'n' number of hours. In this project such articles will be downloaded to study drugs related to viral epidemics.
