@@ -1,5 +1,5 @@
 
-# ![alt text](https://github.com/urja1129/learningGitHub/blob/master/1998-pushpin_opt.png)  What drugs are used in viral epidemics?
+#  What drugs are used in viral epidemics?
 ## Owner: 
 **Pruthiv Rajan**
 ## Collaborators:
