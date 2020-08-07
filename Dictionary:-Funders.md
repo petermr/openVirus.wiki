@@ -13,12 +13,9 @@ https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_di
 
 I need the syntax for converting the **SPARQL.xml file to the ami dictionary format.** 
 
-My SPARQL dictionary funder is committed here : https://raw.githubusercontent.com/petermr/openVirus/master/dictionaries/funders/sparql%20(6)
+My SPARQL dictionary funder is committed here : https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funder.sparql.xml
 
-This is good. Suggest it is renamed to something like:
-https://raw.githubusercontent.com/petermr/openVirus/master/dictionaries/funders/results.sparql.xml
 
-(Always try to add the file extension if possible)
 
 Attributes in my SPARQL dictionary : 
 
@@ -38,8 +35,8 @@ Attributes in my SPARQL dictionary :
 *Can you find a way of extracting the funder 
 
 
-Me: @PMR it is there in FunderLabel.
-This query does fetch names of the funders.
+Me: **@PMR it is there in FunderLabel.**
+This query does fetch names of the funders. They are there in **FunderLabel**.
 
 ```
 #Funders
