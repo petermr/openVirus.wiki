@@ -53,79 +53,6 @@ When all the files are downloaded and succesfully stored in our `dir_corpus950` 
 4. To maintain a simplified drug dictionary that would be open to public.
 
 ***
-***
-
-
-# Miniproject Summary
-## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/med_opt.png)  _Objective :_
-- [ ] The goal is to find out "the drugs which are used to treat viral diseases and their local name in different countries "
-- [ ] Insight many drugs has been reported that they are used to "treat only the symptoms caused by viral infection or diseases than viral infection". In an account of it studying the purpose of drugs and their drugs action.    
-
-## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/med_opt.png) _Methodology :_
- 1. Creating dictionaries 
- 2. Binary classification
- 3. Sectioning 
- 4. Finding local drugs in countries 
- 5. Drug action
-
-## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/med_opt.png) _Corpora :_
- 1. A communal corpus called `epidemic50noCov `of 50 articles for viral epidemics is created.
- 2. Expanding our search we create a new corpus consisting of 950 papers. 
- 3. Using software tools we create a dictionary for our corpus.
-
-## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/med_opt.png) _Dictionaries :_
- 1. A test drug dictionary was created using a list of 10 viral drugs. 
- 2. List of FDA approved drugs has been updated. ([Refer Here](https://github.com/petermr/openVirus/blob/master/dictionaries/test/Drugs.xml ))
-
-  
-
-## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/med_opt.png) _Softwares :_
- * `ami` for dictionaries and sectioning. 
- * `ami/SPARQL` for the creation of dictionaries.
- * `Python`, `R`related software for data analysis. 
-
-
-## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/med_opt.png) _Commiting Corpus :_
-To commit corpus via `git` we use the following commands : 
-
-
-`C:\Users\admin\openVirus\miniproject\drug>git status`
-
-`C:\Users\admin\openVirus\miniproject\drug>dir`
-
-`C:\Users\admin\openVirus\miniproject\drug>git add *` 
-
-`C:\Users\admin\openVirus\miniproject\drug>git status`
-
-`C:\Users\admin\openVirus\miniproject\drug>git commit -am "first commit all corpus"`
-
-`C:\Users\admin\openVirus\miniproject\drug>git pull`
-
-`C:\Users\admin\openVirus\miniproject\drug>git push` 
-
-This will initiate redirection of the page to login to your GitHub account.
-Successful execution of the mentioned commands will commit the files.
-
-
-## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/med_opt.png) _Constraints :_
-The pharmaceutical drugs are listed here with their INN (International Non-proprietary Name) name instead of biological/natural name.
-
-***
-# Update :
-
-***
-![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview_opt.png) STARTED :
-
-![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(2)_opt.png) FINISHED :
-
-![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(1)_opt.png) NOT STARTED :
-
-![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(3)_opt.png) BLOCKED :
-
-
-
-
-
 
 # Miniproject Summary
 ## ![alt text](https://github.com/urja1129/learningGitHub/blob/master/inj.png)  _Objective :_
@@ -182,3 +109,19 @@ Successful execution of the mentioned commands will commit the files.
 The pharmaceutical drugs are listed here with their INN (International Non-proprietary Name) name instead of biological/natural name.
 
 ***
+***
+# Update :
+
+***
+![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview_opt.png) **STARTED** :
+
+![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(2)_opt.png) **FINISHED** :
+
+![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(1)_opt.png) **NOT STARTED** :
+
+![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(3)_opt.png) **BLOCKED** :
+
+
+
+
+
