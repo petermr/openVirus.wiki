@@ -52,11 +52,11 @@ SELECT ?FunderLabel ?Country ?CountryLabel ?instanceofLabel  ?Funder ?crossrefid
 LIMIT 20000000
 ```
 
-@PMR Changing the query with
+**@PMR Changing the query with**
         
     `?funderOrg  wdt:P3153 ?funderId .` 
   
-(as you suggested in #dictionaries) didn't fetch any result.
+**(as you suggested in #dictionaries) didn't fetch any result.**
 
 
 ### I tried this syntax to convert  SPARQL to ami format:
