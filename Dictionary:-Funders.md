@@ -106,14 +106,14 @@ _Update ii :_
 Syntax changed wrt. https://github.com/petermr/ami3/wiki/amidict:-wikisparql
 
 ```
-amidict -vv --dictionary funders --directory dict --input funder.sparql.xml create --informat=wikisparqlxml --sparqlquery wikidata=Funders,p_31_instance of=instanceofLabel,term=FunderLabel,name=FunderLabel,_crossrefid=crossrefid,country=country,countryLabel=countryLabel,funderLabel=funderLabel
+amidict -vv --dictionary funders --directory dict --input funder.sparql.xml create --informat=wikisparqlxml --sparqlqmap wikidata=Funders,p_31_instance of=instanceofLabel,term=FunderLabel,name=FunderLabel,_crossrefid=crossrefid,country=country,countryLabel=countryLabel,funderLabel=funderLabel
 
 ```
 
 The output : 
 
 ```
-Unmatched argument at index 11: 'of=instanceofLabel,term=FunderLabel,name=FunderLabel,_crossrefid=crossrefid,country=country,countryLabel=countryLabel,funderLabel=funderLabel'
+Value for option option '--sparqlmap' (<String=String>) should be in KEY=VALUE[,KEY=VALUE]... format but was p_31_instance
 
 ```    
 
