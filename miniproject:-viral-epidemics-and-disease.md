@@ -14,14 +14,14 @@ Dheeraj kumar
 * Refining and rerunning the query to get a corpus of 950 articles. ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) `CREATED`
 * Scrutinizing the 950 articles for true positives and false positives and creating a spreadsheet.  ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `PROGRESSING`
 * Using `ami search` to create DataTables and `ami section` for sectioning the 950 articles. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
-* Using relevant ML technique for the classification of data whether the articles are based on viral epidemic and the diseases/disorders that co-occur.  ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED` 
+* Using relevant ML technique for the classification of data whether the articles are based on viral epidemic and the diseases/disorders that co-occur.    ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `PROGRESSING` 
 * Creating a dashboard of knowledge, especially with an annotated map. ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED`
 
 #### outcomes
 * A spreadsheet will be developed based on the comorbidity during a viral epidemic and their count;
 1. for 50 articles in `epidemic50noCov`. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
 2. for 950 articles in `disease` corpus.  ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `PROGRESSING`
-* Development of the ML model for data classification on accuracy.  ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED`
+* Development of the ML model for data classification on accuracy.  ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `PROGRESSING`
 * Annotated map with the obtained data.  ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED`
 
 ## corpora ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) `CREATED`
