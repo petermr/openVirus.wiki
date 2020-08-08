@@ -272,7 +272,8 @@ AMISectionTool cTree: PMC7300792 ...
 
 # hypertree
 
-```ami -p <project> section --hypertree mincount=2
+```
+ami -p <project> section --hypertree mincount=2
 ```
 generates files `hypertree.html` and `hypertree.xml` as `CProject` children . This aggregates all the sections with common 
 titles and adds counts. Preliminary results for 950 "viral epidemics" (without the documents) gives
@@ -310,7 +311,8 @@ symbolic_transfer_entropy 3
 
 
 ### Tester: Lakshmi Devi Priya
-The `hypertrees` was created in the [disease](https://github.com/petermr/openVirus/tree/master/miniproject/disease) corpus by using the syntax
+
+The `hypertree` creation was tested in the [disease](https://github.com/petermr/openVirus/tree/master/miniproject/disease) corpus by using the syntax
 ```
 amidict -v -p disease/1-part section --summary all --hypertree mincount=2
 ```
