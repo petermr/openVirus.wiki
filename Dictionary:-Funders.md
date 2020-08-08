@@ -80,7 +80,7 @@ java.lang.RuntimeException: sparqlMap MUST contain key: term
         
 ```
 
-On adding **term=Crossref_funder_IDLabel** to the above syntax, the output says: 
+_Update_ : On adding **term=Crossref_funder_IDLabel** to the above syntax, the output says: 
 
 ```
 sparqlMap SHOULD contain key: description
