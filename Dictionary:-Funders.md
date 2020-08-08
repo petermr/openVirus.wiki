@@ -77,9 +77,28 @@ java.lang.RuntimeException: sparqlMap MUST contain key: term
         at org.contentmine.ami.tools.dictionary.WikidataSparql.checkNameMappings(WikidataSparql.java:78)
         at org.contentmine.ami.tools.dictionary.WikidataSparql.readSparqlVariablesAndCreateMapping(WikidataSparql.java:140)
         at org.contentmine.ami.tools.dictionary.WikidataSparql.readSparqlCreateDictionary(WikidataSparql.java:133)
-        at org.contentmine.ami.tools.dictionary.DictionaryCreationTool.createAndWriteDictionary(DictionaryCreationTool.java:404)
-        at org.contentmine.ami.tools.dictionary.DictionaryCreationTool.runSub(DictionaryCreationTool.java:311)
-        at org.contentmine.ami.tools.AbstractAMIDictTool.runSpecifics(AbstractAMIDictTool.java:423)
+        
+```
+
+On adding **term=Crossref_funder_IDLabel** to the above syntax, the output says: 
+
+```
+sparqlMap SHOULD contain key: description
+sparqlMap SHOULD contain key: wikipedia
+unknown ami name: country
+unknown ami name: countryLabel
+unknown ami name: funder
+unknown ami name: funderLabel
+unknown ami name: funder_ID
+funder not found in sparqlVariables
+country not found in sparqlVariables
+countryLabel not found in sparqlVariables
+funderLabel not found in sparqlVariables
+Crossref_funder_IDLabel not found in sparqlVariables
+Crossref_funder_IDLabel not found in sparqlVariables
+Crossref_funder_ID not found in sparqlVariables
+item not found in sparqlVariables
+java.lang.NullPointerException
 ```
     
 
