@@ -80,7 +80,7 @@ java.lang.RuntimeException: sparqlMap MUST contain key: term
         
 ```
 
-_Update_ : On adding **term=Crossref_funder_IDLabel** to the above syntax, the output says: 
+_Update i_ : On adding **term=Crossref_funder_IDLabel** to the above syntax, the output says: 
 
 ```
 sparqlMap SHOULD contain key: description
@@ -100,7 +100,22 @@ Crossref_funder_ID not found in sparqlVariables
 item not found in sparqlVariables
 java.lang.NullPointerException
 ```
-    
+
+_Update ii :_ 
+
+Syntax changed wrt. https://github.com/petermr/ami3/wiki/amidict:-wikisparql
+
+```
+amidict -vv --dictionary funders --directory dict --input funder.sparql.xml create --informat=wikisparqlxml --sparqlquery wikidata=Funders,p_31_instance of=instanceofLabel,term=FunderLabel,name=FunderLabel,_crossrefid=crossrefid,country=country,countryLabel=countryLabel,funderLabel=funderLabel
+
+```
+
+The output : 
+
+```
+Unmatched argument at index 11: 'of=instanceofLabel,term=FunderLabel,name=FunderLabel,_crossrefid=crossrefid,country=country,countryLabel=countryLabel,funderLabel=funderLabel'
+
+```    
 
  
 PMR: Thanks. I think you have an old version of AMIDict. Please use todays.
