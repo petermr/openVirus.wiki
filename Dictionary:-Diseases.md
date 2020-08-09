@@ -3,20 +3,25 @@ Priya
 ### Dictionary :
 Disease
 ### Find here :
-https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_new.xml
+From SPARQL as text file - https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_new.xml
 
-https://github.com/petermr/openVirus/blob/master/dictionaries/test/disease_synonym.xml
+From SPARQL as xml file
+
+i) synonym dictionary - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_synonym.xml
+
+ii) latest dictionary with ICD-10 codes - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_icd10.xml
 ### Creation : 
+The creation of these 3 `disease` dictionaries are mentioned at
+
 https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_dict.md
 ### Overview : 
 This dictionary contains the names of diseases that commonly occur and the names of co-occuring diseases during a viral epidemic.
-
-Number of entries : 17223
 ### Source : 
-The diseases' names were collected from Wikidata using Wikidata Query Service.
-### Need to be done : 
-This dictionary must be updated by the names of disease codes from the source ICD-10 using Wikidata.
+From Wikidata using Wikidata Query Service (SPARQL).
 
+The latest dictionary - From ICD-10 and SPARQL
+### Need to be done : 
+To add various language descriptions, thus making the `disease` dictionary multilingual(possibly).
 ### Issues and doubts
 I have updated the synonym dictionary for `disease` at https://github.com/petermr/openVirus/blob/master/dictionaries/test/disease_synonym.xml. I look at a few pages and I got some questions with the `synonyms` created in the dictionary...
 1. The `synonyms` included some common words/letters/numbers like `2`, `Male`, `face`, `and neck`, `X`, `X-linked` and so on. If this dictionary was used in `ami search`, will it then create `DataTables` including these common words?
@@ -26,9 +31,10 @@ I have updated the synonym dictionary for `disease` at https://github.com/peterm
 5. Some synonyms were repeated more than twice in different entries like `NOS`, `X-linked`. Should they be removed?
 6. There were also `acronyms` mentioned in the `synonyms` like `PAN` (Polyarteritis nodsa), `DISH` (Diffuse Idiopathic Skeletal Hyerostosis), etc.
 
-### Blacklist
-#### Hand-edit list
-* For the [disease_new dictionary](https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_new.xml), the SPARQL query was downloaded as `csv` file and changed into a `text document`. The changed text document transformed some symbols such as `-`,`'` into special characters. They were not recognized by `amidict` for dictionary creation. So, they were edited manually.
-
-#### False positives
-* For the [synonym dictionary](https://github.com/petermr/openVirus/blob/master/dictionaries/test/disease_synonym.xml), they contain common words as `synonym`. These will create `false positives` in `Datatables`. So, they must be removed.
+### Preferring xml file
+#### `TEXT FILE` from SPARQL
+* Downloading as a csv document from SPARQL and converting into a text file does many changes in the diseases' names such as the symbols `-`,`.` were changed into some special characters. They were **manually rectified** and this took a lot of time. 
+* In the text document, **only the disease** name can be mentioned **not other attributes** like description, altLabels, etc. Only one disease name should be in one line. 
+#### `XML FILE` from SPARQL
+* Downloading as a xml file from SPARQL does **not need any manual rectification**. They can be used to create dictionaries directly using [similar syntax](https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_dict.md#from-sparql---the-latest-dictionary-with-icd-10-codes).
+* The **other attributes of diseases** (or any other dictionary) can be mentioned in the xml file and can be **converted into the dictionary easily**.
