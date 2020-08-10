@@ -74,12 +74,27 @@ Binary classification has been done on k=580 corpus but too many false positives
 
 * Significant noise in wikidata `main subjects` terms and discrepancies between wikidata / wikipedia
 
-## Current Tasks
+### 09/08/20
 
-Change PATH for ami without altering existing PATH of `MAVEN` and `git`
+Created a new corpus (CorpusNPI2) of 760 articles and started binary classification on both viral epidemics and NPI
 
-Rerun `getpapers` and download a second corpus, then manually classify
+Attempted altering PATH for ami but my PATH looks a bit tangled
 
+`echo $PATH`
+
+`/Users/charlesli/.nvm/versions/node/v7.10.1/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Users/charlesli/Desktop/apache-maven-3.6.3/bin`
+
+Curated a NPI dictionary without `SPARQL`
+
+## Current Tasks/Challenges
+
+Change PATH for ami without altering existing PATH of `MAVEN` and `git` ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) NOT DONE -need help
+
+Rerun `getpapers` and download a second corpus, then manually classify ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) STARTED
+
+Resolve SPARQL merge issues and query noises ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) DONE by opting to curate dictionary manually 
+
+Add properties (wikidata ID etc.) to curated dictionary ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) NOT STARTED
 
 
 ***
