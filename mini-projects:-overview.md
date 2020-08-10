@@ -1,7 +1,7 @@
 ## Mini projects
 
 ### Progress: 
-Link to **our progress** sheet which is updated regularly: [Our progress so far](https://docs.google.com/spreadsheets/d/1DI3sJnLq7MntJElah-xD4crHVEF-gLpkAL_-Qp35qx0/edit#gid=0)
+Link to **our progress** sheet which is updated regularly: [Our progress so far](https://docs.google.com/spreadsheets/d/1DI3sJnLq7MntJElah-xD4crHVEF-gLpkAL_-Qp35qx0/edit#gid=0). NOTE: all miniprojects (corpus, dictionary/s) are different. Resources such as dictionaries and annotations can be used by all project members. 
 
 
 ![Picture2](https://user-images.githubusercontent.com/60133925/89775920-6bad9680-db26-11ea-8993-795746cde7af.png)
