@@ -29,20 +29,35 @@ This miniproject is based on extracting information about testing and tracing do
 
 🟨   Creating dictionaries for the project using `AMI` . Searching for the test names for disease diagnosis in the scientific literature.
 
-🟨   Dictionary:Testing and tracing Dictionary
-   (https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml )
+🟨   Dictionary:Testing and Tracing Dictionary
+   (https://github.com/petermr/openVirus/blob/master/dictionaries/test/test_trace.xml)
 
-🟨   Downloading a corpus of 950 articles using getpapers and using the `ami` section for the Sectioning of the papers.
+🟨   Downloading a corpus of 250 articles using getpapers and using the `ami` section for the Sectioning of the papers.
+ Command used: `ami -p name of directory section` (The directory having the corpus)
+🟨   Running ami search on the corpus for searching the terms of the dictionary in the corpus.
+ Command used: 
+ `ami -p name of directory search --dictionary test_trace`
+
  
 ### How I created my dictionary:
+
 * Create a text file (.txt) containing a list of Terms related to "Testing and contact tracing"(From wikipedia or through research papers.)
 * Meanwhile, create a directory by giving command in the command prompt as : mkdir mydictionaries This is the ouput directory where you are going to get the dictionary.
 * Open the command prompt and give the command as: amidict -v --dictionary testing_and_tracing --directory mydictionaries --input test_trace.txt create --informat list --outformats xml,html
 * The input file in the syntax is the file which was downloaded in Step 1.
 * After giving the command in Step 4, it took a while to create the dictionary.
 * Open the folder 'mydictionaries' in the system, the dictionary is created as both xml and html file.
+Link to the dictionary: https://github.com/petermr/openVirus/blob/master/dictionaries/test/test_trace.xml
 
-### Committing the corpus :
+Adding wikidata ids and description to the dictionary:
+Give the command:
+
+`amidict -v --dictionary funders --directory mydictionaries --input funderlist.txt create --informat list --outformats xml,html --wikilinks wikipedia, wikidata`
+
+Link to the dictionary:
+https://github.com/petermr/openVirus/blob/master/dictionaries/testing_and_tracing/test_trace.xml
+
+## Committing the corpus :
 
 
 Tried committing through:  ✔️ Github desktop
