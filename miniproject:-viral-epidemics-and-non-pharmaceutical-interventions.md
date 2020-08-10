@@ -88,13 +88,13 @@ Curated a NPI dictionary without `SPARQL`
 
 ## Current Tasks/Challenges
 
-Change PATH for ami without altering existing PATH of `MAVEN` and `git` ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) NOT DONE -need help
+Change PATH for ami without altering existing PATH of `MAVEN` and `git` ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) NOT DONE -need help
 
-Rerun `getpapers` and download a second corpus, then manually classify ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) STARTED
+Rerun `getpapers` and download a second corpus, then manually classify ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) STARTED
 
-Resolve SPARQL merge issues and query noises ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) DONE by opting to curate dictionary manually 
+Resolve SPARQL merge issues and query noises ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)DONE by opting to curate dictionary manually 
 
-Add properties (wikidata ID etc.) to curated dictionary ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) NOT STARTED
+Add properties (wikidata ID etc.) to curated dictionary ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) NOT STARTED
 
 
 ***
