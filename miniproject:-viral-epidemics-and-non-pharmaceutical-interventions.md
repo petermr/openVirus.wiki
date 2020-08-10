@@ -82,8 +82,7 @@ Attempted altering PATH for ami but my PATH looks a bit tangled
 
 `echo $PATH`
 
-`/Users/charlesli/.nvm/versions/node/v7.10.1/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Users/charlesli/Desktop/apache-maven-3.6.3/bin`
-
+    /Users/charlesli/.nvm/versions/node/v7.10.1/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Users/charlesli/Desktop/apache-maven-3.6.3/bin 
 Curated a NPI dictionary without `SPARQL`
 
 ## Current Tasks/Challenges
