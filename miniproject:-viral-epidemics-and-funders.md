@@ -100,7 +100,7 @@ Simranleen Singh
 
 * Open the folder **sections**, you will get **subfolders** as - Front, Body, Back, etc. 
 
-* This completes the sectioning part of my project.
+* This completes the sectioning of my Cproject.
 
 
 **2.**  `ami search`ing, full.data.tables (https://github.com/petermr/openVirus/blob/master/miniproject/funder/full.dataTables.html) and 
@@ -207,7 +207,7 @@ Issue posted here :  https://github.com/petermr/openVirus/wiki/Dictionary:-Funde
 * Manual binary classification of corpus 50 "EpidemicnoCov50" 
 * Corpus 950 released
 * Dictionary funder released
-* Dictionary is tested for validation
+* Dictionary validation using ami 
 * Classifying first 50 papers from corpus 950 into True and False positives
 * Smoke test on Jupyter Notebook
 
