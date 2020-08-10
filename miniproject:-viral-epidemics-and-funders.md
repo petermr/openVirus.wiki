@@ -1,6 +1,8 @@
 
 ***
-# What organisations fund research on viral epidemics?
+# What organizations fund research on viral epidemics?
+
+
 
 
 
@@ -21,6 +23,8 @@ Simranleen Singh
 ***
 
 
+
+
 ## Methodology:
 * Using the communal corpus `Epidemic50noCov` on 50 articles.  🟩`DONE`
 
@@ -38,6 +42,8 @@ Simranleen Singh
 
 ***
 
+
+
  
 
 
@@ -54,9 +60,12 @@ Simranleen Singh
 
 ❓ How I committing my corpus 950 :
 
-  Scroll down and see **committing the corpus 950 to github**.
+  Scroll down and see the section **committing the corpus 950 to github**.
 
 ***
+
+
+
 
 
 
@@ -70,38 +79,47 @@ Simranleen Singh
 
 ***
 
+
+
+
 ## Software:
 
-**1.** `ami` for the creation of dictionary, sectioning for precision:  🟩`DONE`
+**1.** `ami` for the creation of dictionary, and sectioning :  🟩`DONE`
 
-* To download my corpus of 950 articles in XML format in the directory miniproject:
+* To download my corpus of 950 articles in XML format in the directory mini project:
 
 * Open the Command Prompt and give the syntax: 
 
-          `getpapers -q "Funders in viral epidemics" -o miniproject -f mycorpus/log.txt -k 950 `
+          `getpapers -q "Funders in viral epidemic research" -o miniproject -f mycorpus/log.txt -k 950 `
 
 * To divide the CProject into sections, again open the Command Prompt and give the syntax in the Command prompt: 
 
              `ami -p miniproject section`
 
-* This will create a subfolder of sections in each folder of the scientific paper which is there in your directory.
+* This will create a subfolder of **sections** in each folder of the scientific paper that is there in your directory.
 
 * Open the folder **sections**, you will get **subfolders** as - Front, Body, Back, etc. 
 
 * This completes the sectioning part of my project.
 
 
-**2.**  `ami search`ing, full.data.tables and `_cooccurrence` created for the dictionary funder. 🟩`DONE`
+**2.**  `ami search`ing, full.data.tables (https://github.com/petermr/openVirus/blob/master/miniproject/funder/full.dataTables.html) and 
+        `_cooccurrence` created for the dictionary funder (https://github.com/petermr/openVirus/tree/master/miniproject/funder/_cooccurrence) 
+         🟩`DONE`
+             
 
-**3.** `KNIME` for machine learning and data mining. 🟪`NOT STARTED`
+**3.** `Jupyter Notebook` for machine learning and data mining. 🟨`STARTED`
 
-**4.** `R` for analysis and to display the results graphically. 🟪`NOT STARTED`
+**4.** Later, `R` for analysis and to display the results graphically. 🟪`NOT STARTED`
 
 ***
 
-## Committing the corpus 950 using Github desktop : 🟩`DONE`
+
+
+
+## Releasing the corpus 950 using Github desktop : 🟩`DONE`
 * Installed Github desktop from : https://desktop.github.com
-* Cloned the repository openVirus into my system using Gitbash commandline : git clone https://github.com/petermr/openVirus.git
+* Cloned the repository openVirus into my system using Gitbash command line : git clone https://github.com/petermr/openVirus.git
 * Open the folder where you want to upload your **CProject**.
 * Paste your project to the folder in **openVirus repository**(our remote repository) where you want to commit the files.
 * Open the Github desktop.
@@ -111,8 +129,12 @@ Simranleen Singh
 * After committing, go to '**Push to origin**'.
 * After completion of pushing the repository, your uploaded files can be viewed on the Github repository.
 
-💡 Tip : Committing the corpus in parts of five will make the uploading easy.
+💡 Tip: Committing the corpus in parts of five will make the uploading easy.
+
 ***
+
+
+
 
 ## Updating ami : 🟩`DONE`
 
@@ -122,19 +144,29 @@ Simranleen Singh
        `git pull`
        `mvn clean install -Dmaven.test.skip=true `
 
-* Wait for sometime till the command runs.
+* Wait for some time till the command runs.
 * A BUILD SUCCESS message comes out in the command prompt.
 
 💡 Tip: If you are getting BUILD FAILURE, then close the other command prompt if it is open on your system.
 
-## Blockers: 🟥`BLOCKED ON`
-
-SPARQL2 AMI conversion of dictionary Funder
 
 ***
 
-## Software usage: 
+## Blockers: 🟥`BLOCKED ON`
 
+SPARQL2 AMI conversion of dictionary Funder 
+
+
+Issue posted here :  https://github.com/petermr/openVirus/wiki/Dictionary:-Funders
+
+
+
+***
+
+
+
+
+## Software usage: 🔗
 1. Core softwares:
 
   * Node
@@ -147,18 +179,20 @@ SPARQL2 AMI conversion of dictionary Funder
 
   * KNIME
   * R graphics
+  * Jupyter Notebook
   * Github desktop
  
-## Constraints:
 
 
 ***
 
+
+
 ### NOT STARTED:🟪
-* Binary classification using `KNIME`
+* Binary classification of Corpus 950 into True and False positives using different libraries in Python.
 
 ### STARTED:🟨
-*  Working on usage of` KNIME `by looking into YouTube tutorials
+* Working on usage of` Jupyter Notebook `by looking into tutorials on the internet
 * Maintaining the dictionary FUNDERS so that merging of the dictionaries could become easier
 
 ### BLOCKED:🟥
@@ -173,7 +207,9 @@ SPARQL2 AMI conversion of dictionary Funder
 * Manual binary classification of corpus 50 "EpidemicnoCov50" 
 * Corpus 950 released
 * Dictionary funder released
-* Classified first 50 papers from corpus 950
+* Dictionary is tested for validation
+* Classifying first 50 papers from corpus 950 into True and False positives
+* Smoke test on Jupyter Notebook
 
 
 ***
@@ -181,7 +217,7 @@ SPARQL2 AMI conversion of dictionary Funder
 ***
 
 
-# Summary
+# Summary:----
 ## Submitted by-
    Simranleen Singh
 ***
@@ -211,3 +247,7 @@ Currently i am maintaining the dictionary of funders manually till my issue get 
 
 
                                    ***************Further work will be updated soon.***************
+
+
+***
+
