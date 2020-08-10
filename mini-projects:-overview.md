@@ -4,7 +4,7 @@
 Link to **our progress** sheet which is updated regularly: [Our progress so far](https://docs.google.com/spreadsheets/d/1DI3sJnLq7MntJElah-xD4crHVEF-gLpkAL_-Qp35qx0/edit#gid=0)
 
 
-![Picture1](https://user-images.githubusercontent.com/60133925/89774955-72d3a500-db24-11ea-8b6e-3638eca1306d.png)
+![Picture2](https://user-images.githubusercontent.com/60133925/89775920-6bad9680-db26-11ea-8993-795746cde7af.png)
 
 
 ## CONTRIBUTERS
