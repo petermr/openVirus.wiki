@@ -7,7 +7,7 @@ Link to **our progress** sheet which is updated regularly: [Our progress so far]
 ![Picture2](https://user-images.githubusercontent.com/60133925/89775920-6bad9680-db26-11ea-8993-795746cde7af.png)
 
 
-## CONTRIBUTERS
+## CONTRIBUTORS
 ### 1. Viral epidemics and country
 
 **Owner** : Ambreen H 
