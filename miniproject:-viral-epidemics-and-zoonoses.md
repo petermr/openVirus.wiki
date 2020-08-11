@@ -1,18 +1,18 @@
-# Which Viral Zoonoses lead to Viral Epidemic? 
+# Which Viral Zoonoses lead to Viral Epidemic?
 
 ![Webp net-resizeimage](https://user-images.githubusercontent.com/67418325/87243572-b61ef300-c454-11ea-9a82-f8e27e853c4d.png)
 
  ## Owner
 SANA SAIFI 
 
- ## Background!
-Zoonoses are diseases transmissible from animals, to Humans. Both new and old viral zoonoses are important in emerging and reemerging virus diseases leading to a epidemic. Scientists estimate that more than 6 out of every 10 known infectious diseases in people can be spread from animals, and 3 out of every 4 new or emerging infectious diseases in people come from animals.
+ ## Background ! 
+Zoonoses are diseases transmissible from animals, to Humans. Both new and old viral zoonoses are important in emerging and reemerging virus diseases leading to a epidemic. Scientists estimate that more than _**6 out of every 10**_ known infectious diseases in people can be **_spread from animals_** , and 3 out of every 4 new or emerging infectious diseases in people come from animals.
 
 ## Mini Project Summary
 
 ![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) _**OBJECTIVE**_
 
-This Mini Project is set to find, How and which zoonotic diseases lead to the Viral Epidemic.
+_This Mini Project is set to find, How and which zoonotic diseases lead to the Viral Epidemic._
 
 ![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) _**METHODOLOGY**_
 
@@ -51,7 +51,7 @@ This Mini Project is set to find, How and which zoonotic diseases lead to the Vi
 
 ◾ `ami` for sectioning and searching.
 
-   **SECTIONING** : Sectioning of the dataset is usually done for greater precision.
+  ![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) **SECTIONING** : Sectioning of the dataset is usually done for greater precision.
 
    1. downloaded the corpus of 950 papers using getpapers in XML, PDF and JSON file.
 
@@ -65,7 +65,7 @@ This Mini Project is set to find, How and which zoonotic diseases lead to the Vi
 
    4. This will create a _subfolder of sections_ in each folder of the scientific paper which is there in your directory.
 
- **SEARCHING**
+![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) **SEARCHING**
     
    1. downloaded the corpus of 950 papers using the above same syntax in XML, PDF and JSON file.
    
