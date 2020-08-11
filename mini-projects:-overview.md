@@ -63,7 +63,7 @@ Link to **our progress** sheet which is updated regularly: [Our progress so far]
 
 **Owner** : Zeyang Charles Li
 
-**Collaborator** : 
+**Collaborator** : -
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-non-pharmaceutical-interventions
 
@@ -86,7 +86,7 @@ Link to **our progress** sheet which is updated regularly: [Our progress so far]
 
 **Owner** : Sana Saifi
 
-**Collaborator** : 
+**Collaborator** : -
 
 **Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-zoonoses
 
