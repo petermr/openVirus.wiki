@@ -4,7 +4,8 @@ Testing and tracing in viral epidemics
 Vanisha Arora
 
 ### Summary:
-The project aims to extract the information about various "Tests" to diagnose the viral infections during the epidemic and also to encircle the ways to prevent its further spread.
+
+The project aims to extract information about various "Tests" to diagnose the viral infections during the epidemic and also to encircle various ways to prevent its further spread.
 "Contact tracing" is the process of identification of persons who may have come into contact with an infected person ("contacts") and subsequent collection of further information about these contacts                         
 The goals of contact tracing are:
 
