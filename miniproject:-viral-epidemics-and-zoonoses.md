@@ -1,20 +1,20 @@
-# Which Viral Zoonoses lead to Viral Epidemic?
+# Which Viral Zoonoses lead to Viral Epidemic? 
 
 ![Webp net-resizeimage](https://user-images.githubusercontent.com/67418325/87243572-b61ef300-c454-11ea-9a82-f8e27e853c4d.png)
 
-## Owner
+ ## Owner
 SANA SAIFI 
 
-## Background
+ ## Background!
 Zoonoses are diseases transmissible from animals, to Humans. Both new and old viral zoonoses are important in emerging and reemerging virus diseases leading to a epidemic. Scientists estimate that more than 6 out of every 10 known infectious diseases in people can be spread from animals, and 3 out of every 4 new or emerging infectious diseases in people come from animals.
 
-## Mini Project Summary 
+## Mini Project Summary
 
-**OBJECTIVE**
+![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) _**OBJECTIVE**_
 
 This Mini Project is set to find, How and which zoonotic diseases lead to the Viral Epidemic.
 
-**METHODOLOGY**
+![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) _**METHODOLOGY**_
 
 ◾ Using the communal corpus `Viral Epidemic` 50 articles were downloaded using get papers.
 
@@ -26,7 +26,7 @@ This Mini Project is set to find, How and which zoonotic diseases lead to the Vi
 
 ◾ Sectioning the papers on the basis of the diseases related to animals. 
 
-**PROGRESS**
+![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) _**PROGRESS**_
 
 ◾ Spreadsheet of 50 articles classified into the subcategories of viruses, funders, countries, year of publish, testing and tracing, and type of paper is done.
 
@@ -81,7 +81,9 @@ This Mini Project is set to find, How and which zoonotic diseases lead to the Vi
 
 
 ***
- ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) **NOT STARTED** : KNIME, Keras, R 
+
+ ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) **NOT STARTED**:
+ KNIME, Keras, R 
 
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) **STARTED** :  dictionary   
 
