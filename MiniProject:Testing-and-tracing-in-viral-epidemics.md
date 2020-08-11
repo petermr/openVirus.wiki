@@ -8,23 +8,22 @@ The project aims to extract the information about various "Tests" to diagnose th
 "Contact tracing" is the process of identification of persons who may have come into contact with an infected person ("contacts") and subsequent collection of further information about these contacts                         
 The goals of contact tracing are:
 
-1. Interrupting ongoing transmission and reduce the spread of an infection
+1. Interrupting ongoing transmission and reduce the spread of an infection.
 
-2. Alerting contacts to the possibility of infection and offer preventive services or prophylactic care
+2. To offer diagnosis, counseling and treatment to already infected individuals
 
-3. To offer diagnosis, counseling and treatment to already infected individuals
+3. If the infection is treatable, helping prevent reinfection of the originally infected patient
 
-4. If the infection is treatable, helping prevent reinfection of the originally infected patient
-
-5. To learn about the epidemiology of a disease in a particular population
-
-6. Interrupting ongoing transmission and reduce the spread of an infection.
+4. Interrupting ongoing transmission and reduce the spread of an infection.
 
 
 
 ### Objective:
+
 This miniproject is based on extracting information about testing and tracing done in the viral epidemics.
+
 ### Methodology:
+
 🟨   Conduct binary classification on communal corpus "EpidemicnoCov50" and create a spreadsheet.
 
 🟨   Creating dictionaries for the project using `AMI` . Searching for the test names for disease diagnosis in the scientific literature.
@@ -32,29 +31,45 @@ This miniproject is based on extracting information about testing and tracing do
 🟨   Dictionary:Testing and Tracing Dictionary
    (https://github.com/petermr/openVirus/blob/master/dictionaries/test/test_trace.xml)
 
-🟨   Downloading a corpus of 250 articles using getpapers and using the `ami` section for the Sectioning of the papers.
- Command used: `ami -p name of directory section` (The directory having the corpus)
-🟨   Running ami search on the corpus for searching the terms of the dictionary in the corpus.
- Command used: 
- `ami -p name of directory search --dictionary test_trace`
+🟨   Downloading a corpus of 250 articles using getpapers.
+
+🟨   Using the `ami` section for the Sectioning of the papers.
+  
+   Command used: 
+   `ami -p name of directory section` (The directory having the corpus)
+
+🟨   Running `ami` search on the corpus for searching the terms of the dictionary in the corpus.
+   
+   Command used: 
+  `ami -p name of directory search --dictionary test_trace`
+
+🟨   Jupyter notebooks.
+
+🟨   Annotation of the corpus.
+
+🟨   Machine learning
 
  
-### How I created my dictionary:
+### How I created dictionary:
 
+Following steps were followed:
 * Create a text file (.txt) containing a list of Terms related to "Testing and contact tracing"(From wikipedia or through research papers.)
 * Meanwhile, create a directory by giving command in the command prompt as : mkdir mydictionaries This is the ouput directory where you are going to get the dictionary.
 * Open the command prompt and give the command as: amidict -v --dictionary testing_and_tracing --directory mydictionaries --input test_trace.txt create --informat list --outformats xml,html
 * The input file in the syntax is the file which was downloaded in Step 1.
 * After giving the command in Step 4, it took a while to create the dictionary.
 * Open the folder 'mydictionaries' in the system, the dictionary is created as both xml and html file.
+ 
 Link to the dictionary: https://github.com/petermr/openVirus/blob/master/dictionaries/test/test_trace.xml
 
-Adding wikidata ids and description to the dictionary:
+### Adding wikidata ids and description to the dictionary:
+
 Give the command:
 
 `amidict -v --dictionary funders --directory mydictionaries --input funderlist.txt create --informat list --outformats xml,html --wikilinks wikipedia, wikidata`
 
 Link to the dictionary:
+
 https://github.com/petermr/openVirus/blob/master/dictionaries/testing_and_tracing/test_trace.xml
 
 ## Committing the corpus :
@@ -83,7 +98,7 @@ Issues faced:
 
 ⚠️ PMR committed a corpus of 500 for me.
 
-Used Git pull command in git bash to download the corpus for running `ami` section and `ami` search.
+*Used Git pull command in git bash to download the corpus for running `ami` section and `ami` search.
 `git pull path.git`
 
 This command showed error in my windows . So, i used command prompt for cloning the repository.
@@ -91,33 +106,55 @@ This command showed error in my windows . So, i used command prompt for cloning 
 PMR SUGGESTION: To Start working on corpus 100 to make things easy and avoid the time wastage.
 
 ### Softwares used:
-1. `AMI `for creating dictionary and sectioning the corpus.
 
-2. `KNIME` for data extraction and Binary classification.
+1. GETPAPERS for downloading corpus.
 
-3. `KNIME, R` for analysis.
+2. `AMI `for creating dictionary and sectioning the corpus.
+
+3. `KNIME` for data extraction and Binary classification.
+
+4. `KNIME, R` for analysis.
+
+5.  Jupyter notebooks
+
 
 ### Not started 🟫 :
-Usage of `knime` and `R`
+
+****Usage of `knime` and `R`
+
+****Usage of jupyter notebooks
+
+****Annotation of the corpus in true positives and false positives
+
+****Language variants
+
 
 ### Started 🟨 :
-`Ami` section for sectioning of corpus and `Ami` search for searching the tests in the corpus.
+
+****`Ami` section for sectioning of corpus and `Ami` search for searching the tests in the corpus.
+
+****Dictionary modification
+
+****Adding more attributes to the dictionary.
+
+
 
 ### BLOCKED 🟥 :
-1. `Ami` search , The Testing and tracing being very rarely mentioned in the papers, so it is not searching the tests, hence, not getting the data tables. But trying the same in the corpus and searching for funders or countries is giving the results. 
+**** `Ami` search , The Testing and tracing being very rarely mentioned in the papers, so it is not searching the tests, hence, not getting the data tables. But trying the same in the corpus and searching for funders or countries is giving the results. 
 
 Tried ami search on the corpus of 100 and 150 as well but data tables still empty.
 
 **PMR: I agree. This is a hard search. I think we need to collect terms iteratively from Wikipedia, from papers and gradually build a multi-term query. Use Wikipedia's "Contact tracing" as a good source of words and phrases.
 
 ### FINISHED 🟩 :
-1. Binary classification for EpidemicnoCov50 
 
-2. Creating a Corpus of 950 papers
+**** Binary classification for EpidemicnoCov50 
+
+**** Creating a Corpus of 250 papers
  
-3. Dictionary for the Miniproject :
-https://github.com/petermr/openVirus/blob/master/dictionaries/test/testing4.xml
+**** Dictionary for the Miniproject :
+https://github.com/petermr/openVirus/blob/master/dictionaries/test/test_trace.xml
 
-4. `AMI` sectioning.
+**** `AMI` sectioning.
 
-5. Corpus commit by PMR
+**** Corpus commit by PMR
