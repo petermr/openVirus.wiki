@@ -3,7 +3,7 @@
 ## owner:  
 Ambreen H
 ## collaborators:
-Pooja Paareek   
+Pooja Pareek   
 
 ## miniproject summary
 
@@ -259,7 +259,7 @@ In order to run the machine learning model, proper data preparation is necessary
 ***
 
 ## Initial Summary
-Submitter: **Pooja Paareek**
+Submitter: **Pooja Pareek**
 
 The project is all about viral epidemics with respect to different countries. The purpose of doing the project is putting all essential data in one place with the dictionary, country so it will be easy to understand each and every one. 
 
@@ -314,7 +314,15 @@ mvn install -Dmaven.test.skip=true
 
 [`error : java should point to the jdk not jrk`]
 
-[further work in progress with the help of mentor Ambreen H]
+## work done 
+ after the successfully installation of basic software the following things has been learnt with the help of mentor's instructions that was provided on wiki -
+* edit a page.
+* create a corpus (corpus is a group of articles, in which all the article belongs to the respective topic).
+* section the articles with `amisection`.
+* create a datatable with `amisearch`.
+* create a dictionary using `amidict`.
+* create a spaqrl euery.
+* manually differentiate between true positive and false positive.
 
 
 
