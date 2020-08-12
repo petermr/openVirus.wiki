@@ -1,10 +1,13 @@
-# Which Viral Zoonoses lead to Viral Epidemic?
+# Which Viral [Zoonoses](https://en.wikipedia.org/wiki/Zoonosis) lead to Viral Epidemic?
 
 ![Webp net-resizeimage](https://user-images.githubusercontent.com/67418325/87243572-b61ef300-c454-11ea-9a82-f8e27e853c4d.png)
 
  ## Owner
 SANA SAIFI 
 
+## Collaborator
+    _ 
+  
  ## Background ! 
 Zoonoses are diseases transmissible from animals, to Humans. Both new and old viral zoonoses are important in emerging and reemerging virus diseases leading to a epidemic. Scientists estimate that more than _**6 out of every 10**_ known infectious diseases in people can be **_spread from animals_** , and 3 out of every 4 new or emerging infectious diseases in people come from animals.
 
@@ -16,16 +19,24 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 
 ![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) _**METHODOLOGY**_
 
-◾ Using the communal corpus `Viral Epidemic` 50 articles were downloaded using get papers.
+* Using the communal corpus `Viral Epidemic` 50 articles were downloaded using get papers.
+* Binary Classification of the 50 articles into [True Positives/ False Positives](https://developers.google.com/machine-learning/crash-course/classification/true-false-positive-negative)i.e, the articles are based on Viral Epidemics or not.
 
-◾ Binary Classification based on various parameters- related to viral epidemic or not, funders named or not, country mentioned or not and so on.
-* Using [ami search](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-zoonoses#-AMI-SEARCH) to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables.
+* Using [ami search](https://github.com/petermr/openVirus/wiki/ami-search) to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables.
 
-◾ Re-run the query to get a corpus of 950 articles on the same.
+* Sectioning the articles using [ami section](https://github.com/petermr/openVirus/wiki/ami:section)to split a document in a` Ctree `into sections. Based on tags from JATS, etc.
 
-◾ Create a dictionary on zoonotic diseases, specifically related to the Mini Project.
+* Re-run the query to get a corpus of 950 articles on the _ Viral Epidemics and Zoonoses_.
 
-◾ Sectioning the papers on the basis of the diseases related to animals. 
+* Scrutinizing the 950 articles for true positives and false positives and creating a spreadsheet.
+
+* Using [ami search](https://github.com/petermr/openVirus/wiki/ami-search) to create DataTables and [ami section](https://github.com/petermr/openVirus/wiki/ami:section) for sectioning the 950 articles.
+
+* Create a dictionary, specifically related to the Mini Project.
+
+* Sectioning the papers on the basis of the diseases related to animals. 
+
+* Use relevant _machine learning techniques_ for the classification of data based on whether the papers are related to viral epidemics and the which Viral Zoonotic Disease were reported.
 
 ![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) _**PROGRESS**_
 
@@ -43,6 +54,16 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 ◾ Downloaded the corpus of 950 articles using getpapers with the syntax:
 
                     getpapers -q "Zoonoses in Viral epidemics" -k 950 -o viral epidemics -x -p
+
+## Dictionary
+
+* **How to create dictionary?**
+
+* [Test Dictionary](https://github.com/petermr/openVirus/blob/master/dictionaries/zoonoses/zoonoses_terms.xml) was created using `amidict `.
+
+* Again [dictionary](https://github.com/petermr/openVirus/blob/master/dictionaries/zoonoses/zoo2_xml) was created using SPARQL [Query Service](https://query.wikidata.org/) from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).
+
+
 
 ## Software Used:
 
@@ -66,7 +87,7 @@ Sectioning of the dataset is usually done for greater precision.
                                 ami -p <name of directory> section
    4. This will create a _subfolder of sections_ in each folder of the scientific paper which is there in your directory.
 
-![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg)`AMI` SEARCH
+![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg)**_`AMI` SEARCH_**
     
    1. Downloaded the corpus of 950 papers using the above same syntax in XML, PDF and JSON file.
    2. To search the dictionary of country drugs funders diseases, open the command prompt and give syntax:
