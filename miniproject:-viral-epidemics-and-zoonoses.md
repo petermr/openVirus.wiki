@@ -19,6 +19,7 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 ◾ Using the communal corpus `Viral Epidemic` 50 articles were downloaded using get papers.
 
 ◾ Binary Classification based on various parameters- related to viral epidemic or not, funders named or not, country mentioned or not and so on.
+* Using [ami search]() to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables.
 
 ◾ Re-run the query to get a corpus of 950 articles on the same.
 
@@ -48,33 +49,31 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 * `nodejs` `nvm` for installing _get papers_
 * `getpapers` for retrieving 950 articles from [EuPMC](https://europepmc.org/)
 * `AMI` for sectioning and searching.
-* `SPARQL `and `amidict`
+* `SPARQL `and `amidict` for creating dictionaries.
+* `KNIME` for displaying results.
 
-  ![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) **SECTIONING** : Sectioning of the dataset is usually done for greater precision.
 
-   1. downloaded the corpus of 950 papers using getpapers in XML, PDF and JSON file.
+![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg)**`AMI` SECTIONING** : 
+
+Sectioning of the dataset is usually done for greater precision.
+
+   1. Downloaded the corpus of 950 papers using getpapers in XML, PDF and JSON file.
 
                            getpapers -q "Zoonoses in Viral epidemics" -k 950 -o viral epidemics -x -p
-
    2. To easy the process, made 5 subfolders of 200 corpus.
-
    3. To divide the content of papers into sections of front, body, back and float groups, again open the Command Prompt and give the syntax:
 
                                 ami -p <name of directory> section
-
    4. This will create a _subfolder of sections_ in each folder of the scientific paper which is there in your directory.
 
-![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) **SEARCHING**
+![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg)**`AMI` SEARCH**
     
-   1. downloaded the corpus of 950 papers using the above same syntax in XML, PDF and JSON file.
-   2. to search the dictionary of country drugs funders diseases, open the command prompt and give syntax:
+   1. Downloaded the corpus of 950 papers using the above same syntax in XML, PDF and JSON file.
+   2. To search the dictionary of country drugs funders diseases, open the command prompt and give syntax:
         
                           ami -p <name of directory> search --dictionary country drugs funders diseases 
-   3. open the directory and at the end of folder you will find various HTML Document.  
+   3. Open the directory and at the end of folder you will find various HTML Document.  
 
-◾ `amidict` will be used for creating dictionaries.
-
-◾ `R` for data analysis / `KNIME` 
 
 
 ***
