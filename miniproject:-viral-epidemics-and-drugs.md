@@ -27,7 +27,7 @@ The other advantage of this project is we dont have to go through all the papers
 ### *Course of Action* :
 For this purpose, the following command will be executed :
 
-`getpapers -q "viral epidemics and drugs" -o dir_corpus950 -x -p -k 1000`
+`getpapers -q "antiviral drugs" -o dir_corpus950 -x -p -k 1000`
 
 The command `getpapers` will initiate the process and `-q` refers to the query which is to be searched. The query is entered in inverted commas as is done in `"viral epidemics and drugs"`. The next element is `-o` which refers to output directory and the parameter that follows it in the name of the directory which is `dir_corpus950` in our case. Then, `-x -p` corresponds to xml and pdf files to be included in our search and `-k 1000` limits our search to 1,000 files only. After successful completion of the command we get our Corpus-950 ready.
 
