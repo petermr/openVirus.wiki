@@ -19,7 +19,7 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 ◾ Using the communal corpus `Viral Epidemic` 50 articles were downloaded using get papers.
 
 ◾ Binary Classification based on various parameters- related to viral epidemic or not, funders named or not, country mentioned or not and so on.
-* Using [ami search](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-zoonoses-AMI-SEARCH) to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables.
+* Using [ami search](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-zoonoses#-AMI-SEARCH) to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables.
 
 ◾ Re-run the query to get a corpus of 950 articles on the same.
 
@@ -66,7 +66,7 @@ Sectioning of the dataset is usually done for greater precision.
                                 ami -p <name of directory> section
    4. This will create a _subfolder of sections_ in each folder of the scientific paper which is there in your directory.
 
-![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg)**`AMI` SEARCH**
+![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg)`AMI` SEARCH
     
    1. Downloaded the corpus of 950 papers using the above same syntax in XML, PDF and JSON file.
    2. To search the dictionary of country drugs funders diseases, open the command prompt and give syntax:
