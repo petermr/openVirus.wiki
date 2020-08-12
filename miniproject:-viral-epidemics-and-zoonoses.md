@@ -54,16 +54,71 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 ◾ Downloaded the corpus of 950 articles using getpapers with the syntax:
 
                     getpapers -q "Zoonoses in Viral epidemics" -k 950 -o viral epidemics -x -p
+◾ This corpora was classified, searched and sectioned.
+### How to Commit to GITHUB?
+There are three methods to upload the corpus.
+1. _Through VISUAL CODE STUDIO._
+
+See @Ambreen's [Page](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-country#-update-2) for the instructions
+
+2. _Through COMMAND PROMPT_
+
+pre-required: openVirus repository in pc.  if not clone it from the following syntax.
+
+                                             git clone https://github.com/petermr/openVirus.git
+then follow these command lines.
+
+`C:\Users\admin>cd openVirus`
+
+`C:\Users\admin\openVirus> cd miniproject`
+
+`C:\Users\admin\openVirus\miniproject> cd zoonoses`
+
+`C:\Users\admin\openVirus\miniproject\zoonoses>git status`
+
+`C:\Users\admin\openVirus\miniproject\zoonoses>dir`
+
+`C:\Users\admin\openVirus\miniproject\zoonoses>git add *`
+
+`C:\Users\admin\openVirus\miniproject\zoonoses>git status`
+
+`C:\Users\admin\openVirus\miniproject\zoonoses>git commit -am "first commit all corpus"`
+
+`C:\Users\admin\openVirus\miniproject\zoonoses>git pull`
+
+`C:\Users\admin\openVirus\miniproject\zoonoses>git push`
+
+3. _Through Github Desktop_
+
+pre-required: Github Desktop (install from [here](https://desktop.github.com) and cloned openVirus Repository.
+
+* Open the folder where we cloned the repository. Open your files in CProject.
+* Copy the files and Paste to the folder in openVirus repository(remote repository) where we want to commit the files.
+* Open the Github desktop.
+* Go to 'File', then 'Add Local Repository'.
+* Now, choose the openVirus repository from your system.
+* Add a commit message and go to 'Commit to master'.
+* After committing, go to 'Push to origin'.
+* After completion of pushing the repository, your uploaded files can be viewed on the Github repository.
+
 
 ## Dictionary
 
 * **How to create dictionary?**
 
-* [Test Dictionary](https://github.com/petermr/openVirus/blob/master/dictionaries/zoonoses/zoonoses_terms.xml) was created using `amidict `.
+(https://github.com/petermr/openVirus/wiki/Dictionary:-Zoonosis#how-i-created-)
 
-* Again [dictionary](https://github.com/petermr/openVirus/blob/master/dictionaries/zoonoses/zoo2_xml) was created using SPARQL [Query Service](https://query.wikidata.org/) from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).
+* The [Test Dictionary](https://github.com/petermr/openVirus/blob/master/dictionaries/zoonoses/zoonoses_terms.xml) created using `amidict `.
 
+* The [dictionary](https://github.com/petermr/openVirus/blob/master/dictionaries/zoonoses/zoo2_xml) created using SPARQL [Query Service](https://query.wikidata.org/) from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
+* Results
+
+1. The Test Dictionary created using `amidict` was done manually and lacked synonyms, host, variable name, description, wikidata links, wikipedia links and etc.
+
+2. The Dictionary created using `SPARQL` had descriptions, links, some synonyms, labels and ids. However, the rendered results were _Scientific Articles and Journals _.This need refining as we want the ids which is on Zoonotic diseases/viruses.
+
+As **PMR suggested** this zoonotic disease dictionary has to be done _manually_. This work _is in progress_.
 
 ## Software Used:
 
