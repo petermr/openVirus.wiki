@@ -74,13 +74,20 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 #### ami
 * It is also a ContentMine software. It is used in creating a dictionary. It is useful for searching particular diseases' words that are updated in dictionary, sectioning downloaded articles and gathering information from them.
 * Like in this, we have created a dictionary of disease.
+#### WIKIDATA SPARQL
+* the online query service by wikidata it's include everything whatever you want.
+* In this mini project we should have ICD-10 code for Disease.
+* And wanted the result in different languages.
+* And we received the following result.
+(https://w.wiki/ZCr)
 
 ### Work done ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) 
 * I have read about getpapers and EuPMC and also I have read about advanced search in EuPMC and Reading its articles too.
 * I am reading wikidata and learning how to update the dictionary.
+* We have also updated the Dictionary with the help of Wikidata Query with the ICD-10 code and also Language variant.
+
 ### My goal   ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+)
 * As we said that if diseases are known, then we can give medicines accordingly.  Therefore, our main goal will be to find out the names of diseases that co-occur during viral epidemics.
-* In this mini-project my main goal is that updating dictionary with ICD-10 using Wikidata.
 * Also to create a `disease` dictionary in Hindi.
 
 * * *
