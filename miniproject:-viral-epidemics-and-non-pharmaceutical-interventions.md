@@ -93,7 +93,7 @@ Created a third corpus using query terms "viral epidemics" and "non-pharmaceutic
 
 Downloaded `Docker` and `Jupyter Notebook`
 
-Created a xml dictionary with `amidict` containing terms from curated dictionary.
+Attempted creating a xml dictionary with `amidict` containing terms from curated dictionary.
 
 
 ## Current Tasks/Challenges
