@@ -13,8 +13,8 @@ Pooja Paareek
 3.	Refine and rerun the query to create a corpus of 950 articles. This shall be the dataset for further metanalysis.![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
         * Create the **country dictionary** using `amidict`:  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
 4.	Using ami search to get information about the countries where such epidemics are most likely to occur. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
-5.	Test sectioning on `epidemic50noCov/` to extract only those modules where the information about countries is most likely to be present. Annotation with dictionaries to create ami dataTables shall also be done. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED`
-5.	For ML techniques this shall be split into training, validation and test sets. ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
+5.	Test sectioning on `epidemic50noCov/` to extract only those modules where the information about countries is most likely to be present. Annotation with dictionaries to create ami dataTables shall also be done. ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
+5.	For ML techniques this shall be split into training, validation and test sets. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
 6.	Use relevant machine learning techniques for the classification of data based on whether the papers are related to viral epidemics and the countries where the viral epidemics were reported. This shall primarily be done using Python. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
 7.	The model shall be validated using the accuracy obtained when testing it upon the test data.  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
 
@@ -224,7 +224,7 @@ remove_empty_tag("synonym", "E:\\ami_try\\Dictionaries\\country_converted2.xml",
 ***
 
 ##  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Update 5:`
-31/07/2020
+12/08/2020
 
 ## Smoke_test 
 Tester: Ambreen H
@@ -233,7 +233,7 @@ Tester: Ambreen H
 In order to run the machine learning model, proper data preparation is necessary
 * The following libraries were used:  `xml.etree.ElementTree as ET, string,  os` and `re`
 * A function was written to locate XML files and extracting abstract from that
-* This was done on a small number of papers (11 positives and 11 negatives)
+* This was done on a small number of papers (30 positives and 30 negatives)
 * The abstract was cleaned by removing unnecessary characters, turning into lowercase and removing subheadings like 'abstract' etc
 * Finally a single data file was created in CSV format having 3 columns, one for the name of the file, other for the entire cleaned text in the abstract, and whether the result is a false positive or true positive. 
 
