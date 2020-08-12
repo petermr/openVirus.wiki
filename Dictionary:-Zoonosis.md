@@ -45,3 +45,12 @@ Open it using Notepad and Upload it as your dictionary file.
 
 The output dictionary is [here](https://github.com/petermr/openVirus/blob/master/dictionaries/zoonoses/zoo2_xml).
 
+### Results
+
+1. The Dictionary created using `amidict` was done manually and lacked synonyms, host, variable name, description, wikidata links, wikipedia links and etc.
+
+2. The Dictionary created using `SPARQL` had descriptions, links, some synonyms, labels and ids. However, the rendered results were _Scientific Articles and Journals_ .This need refining as we want the ids which is on Zoonotic diseases/viruses.
+
+**As PMR suggested** this zoonotic disease dictionary has to be done manually. 
+This work is in progress. 
+
