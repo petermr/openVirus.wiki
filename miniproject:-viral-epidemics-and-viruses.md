@@ -19,7 +19,7 @@ Jitu Ram Bhargav
 - To do Sectioning of the papers using `ami section` 
 - To Identify and extract entities and display the data. 
 
-## corpora
+## corpora 🟢 created
 - Initially the communal corpus called `epidemic50noCov` of 50 articles on viral epidemics will be created.
 - After analyzing the above corpus, we shall later come up with own individual corpus consisting of 950 papers. It shall be created using the virus dictionary.
 - The corpus of 950 articles was created and committed here in 4 parts. https://github.com/petermr/openVirus/tree/master/miniproject/virus
