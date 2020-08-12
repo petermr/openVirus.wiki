@@ -116,6 +116,7 @@ The pharmaceutical drugs are listed here with their INN (International Non-propr
 ![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview_opt.png) **STARTED** :
 1. Multi Linguistics (English,हिन्दी, தமிழ்) dictionary using SPARQL. 
 2. Binary classification using NLP.
+
 ![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(2)_opt.png) **FINISHED** :
 1. Use the communal corpus of 50 articles on viral epidemics.
 2. Manual  classification of communal corpus of 50 articles on viral epidemics.
@@ -128,10 +129,12 @@ The pharmaceutical drugs are listed here with their INN (International Non-propr
 results : https://github.com/petermr/openVirus/blob/master/dictionaries/FDA%20Drug/drug.xml
 9. Created dictionary using SPARQL wikidata query. Reference https://github.com/petermr/openVirus/wiki/Dictionary:-Drugs
 10. SPARQL wikiata query results : https://github.com/petermr/openVirus/blob/master/dictionaries/drug/drugs.sparql.xml
-![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(1)_opt.png) **NOT STARTED** :
-1. Smoke test
-![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(3)_opt.png) **BLOCKED** :
 
+![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(1)_opt.png) **NOT STARTED** :
+1. Smoke test.
+
+![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(3)_opt.png) **BLOCKED** :
+ Creating table from corpus for NLP to do binary classification.
 
 
 
