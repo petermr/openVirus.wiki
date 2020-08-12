@@ -87,7 +87,7 @@ Curated a NPI dictionary without `SPARQL`
 
 ### 12/08/20
 
-Successfully installed `ami3-2020.08.09_09.54.10` and changed path
+Successfully installed `ami3-2020.08.09_09.54.10` and changed PATH by editing .sh profile
 
 Created a third corpus using query terms "viral epidemics" and "non-pharmaceutical" to minimise noise brought by "interventions", k=464
 
