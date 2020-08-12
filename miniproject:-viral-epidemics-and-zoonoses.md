@@ -45,11 +45,10 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 
 ## Software Used:
 
-◾ `nodejs` `nvm` for installing _get papers_
-
-◾ `getpapers` for retrieving papers in new corpora.
-
-◾ `ami` for sectioning and searching.
+* `nodejs` `nvm` for installing _get papers_
+* `getpapers` for retrieving 950 articles from [EuPMC](https://europepmc.org/)
+* `AMI` for sectioning and searching.
+* `SPARQL `and `amidict`
 
   ![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) **SECTIONING** : Sectioning of the dataset is usually done for greater precision.
 
@@ -68,12 +67,10 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 ![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) **SEARCHING**
     
    1. downloaded the corpus of 950 papers using the above same syntax in XML, PDF and JSON file.
-   
    2. to search the dictionary of country drugs funders diseases, open the command prompt and give syntax:
         
                           ami -p <name of directory> search --dictionary country drugs funders diseases 
-   
-  3. open the directory and at the end of folder you will find various HTML Document.  
+   3. open the directory and at the end of folder you will find various HTML Document.  
 
 ◾ `amidict` will be used for creating dictionaries.
 
