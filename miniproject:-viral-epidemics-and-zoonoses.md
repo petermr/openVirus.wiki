@@ -19,7 +19,7 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 ◾ Using the communal corpus `Viral Epidemic` 50 articles were downloaded using get papers.
 
 ◾ Binary Classification based on various parameters- related to viral epidemic or not, funders named or not, country mentioned or not and so on.
-* Using [ami search]() to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables.
+* Using [ami search](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-zoonoses**`AMI` SECTIONING**) to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables.
 
 ◾ Re-run the query to get a corpus of 950 articles on the same.
 
