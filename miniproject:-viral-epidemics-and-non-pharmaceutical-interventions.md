@@ -85,16 +85,28 @@ Attempted altering PATH for ami but my PATH looks a bit tangled
     /Users/charlesli/.nvm/versions/node/v7.10.1/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Users/charlesli/Desktop/apache-maven-3.6.3/bin 
 Curated a NPI dictionary without `SPARQL`
 
+### 12/08/20
+
+Successfully installed `ami3-2020.08.09_09.54.10` and changed path
+
+Created a third corpus using query terms "viral epidemics" and "non-pharmaceutical" to minimise noise brought by "interventions", k=464
+
+Downloaded `Docker` and `Jupyter Notebook`
+
+Created a xml dictionary with `amidict` containing terms from curated dictionary.
+
+
 ## Current Tasks/Challenges
 
-Change PATH for ami without altering existing PATH of `MAVEN` and `git` ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) NOT DONE -need help
+Change PATH for ami without altering existing PATH of `MAVEN` and `git` ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) DONE
 
-Rerun `getpapers` and download a second corpus, then manually classify ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) STARTED
+Rerun `getpapers` and download a second (third by 12/08) corpus, then manually classify ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) STARTED
 
-Resolve SPARQL merge issues and query noises ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)DONE by opting to curate dictionary manually 
+Resolve SPARQL merge issues and query noises ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)DONE 
 
-Add properties (wikidata ID etc.) to curated dictionary ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) NOT STARTED
+Add properties (wikidata ID etc.) and synonyms to curated dictionary ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) NOT STARTED
 
+Commit dictionary to github ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) NOT STARTED
 
 ***
 
