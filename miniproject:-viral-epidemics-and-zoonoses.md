@@ -25,7 +25,7 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 
 * Using [ami search](https://github.com/petermr/openVirus/wiki/ami-search) to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables.🟩`FINISHED`
 
-* Sectioning the articles using [ami section](https://github.com/petermr/openVirus/wiki/ami:section)to split a document in a` Ctree `into sections. Based on tags from JATS, etc.🟩`FINISHED`
+* Sectioning the articles using [ami section](https://github.com/petermr/openVirus/wiki/ami:section) to split a document in a` Ctree `into sections. Based on tags from JATS, etc.🟩`FINISHED`
 
 * Re-run the query to get a corpus of 950 articles on the _ Viral Epidemics and Zoonoses_.🟩`FINISHED`
 
