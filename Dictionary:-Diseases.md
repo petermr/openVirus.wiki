@@ -10,8 +10,10 @@ From SPARQL as `xml file`
 i) `synonym` dictionary - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_synonym.xml
 
 ii) `latest` dictionary with `ICD-10 codes` - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_icd10.xml
+
+iii) `multilingual` dictionary of 3 languages - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_lang.xml
 ### Creation : 
-The creation of these 3 `disease` dictionaries are mentioned at
+The creation of these 4 `disease` dictionaries are mentioned at
 
 https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_dict.md
 ### Overview : 
@@ -19,9 +21,9 @@ This dictionary contains the `names of diseases` that commonly occur and the nam
 ### Source : 
 From `Wikidata` using Wikidata Query Service (SPARQL).
 
-The latest dictionary - From `ICD-10` and `SPARQL`.
+The `latest` and `multilingual` dictionary - From `ICD-10` and `SPARQL`.
 ### Need to be done : 
-To add various language descriptions, thus making the `disease` dictionary multilingual(possibly).
+To iterate synonyms in the `disease` dictionaries for getting accurate results.
 ### Issues and doubts
 I have updated the synonym dictionary for `disease` at https://github.com/petermr/openVirus/blob/master/dictionaries/test/disease_synonym.xml. I look at a few pages and I got some questions with the `synonyms` created in the dictionary...
 1. The `synonyms` included some common words/letters/numbers like `2`, `Male`, `face`, `and neck`, `X`, `X-linked` and so on. If this dictionary was used in `ami search`, will it then create `DataTables` including these common words?
