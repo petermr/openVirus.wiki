@@ -85,10 +85,12 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 * I have read about getpapers and EuPMC and also I have read about advanced search in EuPMC and Reading its articles too.
 * I am reading wikidata and learning how to update the dictionary.
 * We have also updated the Dictionary with the help of Wikidata Query with the ICD-10 code and also Language variant.
+* So far I have manually classified 354 articles in True Positive and False Positive.
 
 ### My goal   ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+)
 * As we said that if diseases are known, then we can give medicines accordingly.  Therefore, our main goal will be to find out the names of diseases that co-occur during viral epidemics.
 * Also to create a `disease` dictionary in Hindi.
+* Now we have to manually classifications of the articles into true positive and false positive.
 
 * * *
 
