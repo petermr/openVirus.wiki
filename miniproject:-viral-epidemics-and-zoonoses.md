@@ -19,28 +19,47 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 
 ![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) _**METHODOLOGY**_
 
-* Using the communal corpus `Viral Epidemic` 50 articles were downloaded using get papers.
-* Binary Classification of the 50 articles into [True Positives/ False Positives](https://developers.google.com/machine-learning/crash-course/classification/true-false-positive-negative)i.e, the articles are based on Viral Epidemics or not.
+* Using the communal corpus `Viral Epidemic` 50 articles were downloaded using get papers.🟩`FINISHED`
 
-* Using [ami search](https://github.com/petermr/openVirus/wiki/ami-search) to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables.
+* Binary Classification of the 50 articles into [True Positives/ False Positives](https://developers.google.com/machine-learning/crash-course/classification/true-false-positive-negative)i.e, the articles are based on Viral Epidemics or not.🟩`FINISHED`
 
-* Sectioning the articles using [ami section](https://github.com/petermr/openVirus/wiki/ami:section)to split a document in a` Ctree `into sections. Based on tags from JATS, etc.
+* Using [ami search](https://github.com/petermr/openVirus/wiki/ami-search) to find whether the articles mentioned any comorbidity in a viral epidemic or not, annotating with dictionaries to create ami DataTables.🟩`FINISHED`
 
-* Re-run the query to get a corpus of 950 articles on the _ Viral Epidemics and Zoonoses_.
+* Sectioning the articles using [ami section](https://github.com/petermr/openVirus/wiki/ami:section)to split a document in a` Ctree `into sections. Based on tags from JATS, etc.🟩`FINISHED`
 
-* Scrutinizing the 950 articles for true positives and false positives and creating a spreadsheet.
+* Re-run the query to get a corpus of 950 articles on the _ Viral Epidemics and Zoonoses_.🟩`FINISHED`
 
-* Using [ami search](https://github.com/petermr/openVirus/wiki/ami-search) to create DataTables and [ami section](https://github.com/petermr/openVirus/wiki/ami:section) for sectioning the 950 articles.
+* Scrutinizing the 950 articles for true positives and false positives and creating a spreadsheet.🟨 `STARTED`
 
-* Create a dictionary, specifically related to the Mini Project.
+* Using [ami search](https://github.com/petermr/openVirus/wiki/ami-search) to create DataTables and [ami section](https://github.com/petermr/openVirus/wiki/ami:section) for sectioning the 950 articles.🟩`FINISHED`
 
-* Sectioning the papers on the basis of the diseases related to animals. 
+* Create a dictionary, specifically related to the Mini Project.🟪`IN PROGRESS`
 
-* Use relevant _machine learning techniques_ for the classification of data based on whether the papers are related to viral epidemics and the which Viral Zoonotic Disease were reported.
+* Sectioning the papers on the basis of the diseases related to animals.🟨 `STARTED`
+
+* Use relevant _machine learning techniques_ for the classification of data based on whether the papers are related to viral epidemics and the which Viral Zoonotic Disease were reported.🟨 `STARTED`
+
+* Displaying of results using `R` / `KNIME`. 🟥 `NOT STARTED`
 
 ![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) _**PROGRESS**_
 
-◾ Spreadsheet of 50 articles classified into the subcategories of viruses, funders, countries, year of publish, testing and tracing, and type of paper is done.
+◾ Spreadsheet of 50 articles classified into the subcategories of viruses, funders, countries, year of publish, testing and tracing, and type of paper.🟩`FINISHED`
+
+◾ Sectioning of the 950 papers using ami section 🟩`FINISHED`
+
+◾ Downloaded a corpus of 950 articles on viral epidemics and zoonoses using `getpapers`🟩`FINISHED`
+
+◾ Created a dictionary with 135 entries on zoonotic disease using `ami dict`.🟩`FINISHED`
+
+◾ Created a Dictionary using Wikidata Query Service and SPARQL.🟩`FINISHED`
+
+◾ Run ami search on corpus 950. 🟩`FINISHED`
+
+◾ Release corpus 950 using Github desktop. 🟩`FINISHED`
+
+◾ Installation of Anaconda for installing various tools i.e., Jupyter. 🟩`FINISHED`
+
+
 
 ## Corpora
 
@@ -150,7 +169,18 @@ Sectioning of the dataset is usually done for greater precision.
                           ami -p <name of directory> search --dictionary country drugs funders diseases 
    3. Open the directory and at the end of folder you will find various HTML Document.  
 
+![smiley_2_90_2_60x50](https://user-images.githubusercontent.com/67418325/89931576-fc20cf80-dc29-11ea-9ff8-7faf730708d4.jpg) **_`AMI` VALIDATION_**
 
+Open command prompt and type :
+
+ `cd ami3`
+
+ `git pull`
+
+ `mvn clean install -Dmaven.test.skip=true `
+
+
+ Wait! ... BUILD SUCCESS! 
 
 ***
 
