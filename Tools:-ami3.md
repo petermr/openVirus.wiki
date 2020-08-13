@@ -6,6 +6,13 @@
 
 ## where do I get `ami`
 
+#### Pre-requisties
+* [java](https://java.com/en/download/)
+* [JDK](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
+* [maven](https://maven.apache.org/install.html)
+* [git](https://git-scm.com/downloads)
+Ensure their installations and path. Then proceed with the following steps.
+
 ### Download the latest pre-built package (recommended)
 
 _By Remko Popma:_ You can use this instead of building from source.
