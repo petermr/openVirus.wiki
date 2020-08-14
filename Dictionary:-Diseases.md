@@ -35,7 +35,7 @@ I have updated the synonym dictionary for `disease` at https://github.com/peterm
 
 ### Preferring xml file
 #### `TEXT FILE` from SPARQL
-* Downloading as a csv document from SPARQL and converting into a text file does many changes in the diseases' names such as the symbols `-`,`.` were changed into some special characters. They were **manually rectified** and this took a lot of time. 
+* Downloading as a csv document from SPARQL and converting into a text file does many changes in the diseases' names such as the symbols `-` and some `diacritics` were changed into some special characters like `â€“`,`Ã¼`. They were **manually rectified** and this took a lot of time. 
 * In the text document, **only the disease** name can be mentioned **not other attributes** like description, altLabels, etc. Only one disease name should be in one line. 
 #### `XML FILE` from SPARQL
 * Downloading as a xml file from SPARQL does **not need any manual rectification**. They can be used to create dictionaries directly using [similar syntax](https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_dict.md#from-sparql---the-latest-dictionary-with-icd-10-codes).
