@@ -314,7 +314,7 @@ symbolic_transfer_entropy 3
 
 The `hypertree` creation was tested in the [disease](https://github.com/petermr/openVirus/tree/master/miniproject/disease) corpus by using the syntax
 ```
-amidict -v -p disease/1-part section --summary all --hypertree mincount=2
+ami -v -p disease/1-part section --summary all --hypertree mincount=2
 ```
 The files [hypertree.html](https://github.com/petermr/openVirus/blob/master/miniproject/disease/1-part/hypertree.html) and [hypertree.xml](https://github.com/petermr/openVirus/blob/master/miniproject/disease/1-part/hypertree.xml) were created.
 
