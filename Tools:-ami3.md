@@ -97,9 +97,24 @@ My path includes ```home/my/software/ami3/target/appassembler/bin```
 [INFO] --------------------------------------------------------------------------------------------------------------------
 ```
 
-### AMIDICT VALIDATION
+**For Windows:** If the command `mvn clean install -Dmaven.test.skip=true`, shows the following **error** :
+```
+[...]   BUILD FAILURE 
+.
+.
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-clean-plugin:2.6.1:clean (default-clean) on project ami3: Failed to clean project: Failed to delete C:\Users\admin\ami3\target\appassembler\repo\zt-process-killer-1.10.jar -> [Help 1]
+[...]
+```
+* Try closing the Command Prompt window, where you’re running the command and try again in a new window.
 
-3. Now, for dictionary validation give the command `amidict --dictionary dictionarydir -v display --fields --validate`. This command can only be used after updating successfully,where `dictionarydir` is the `PARENT directory` of your dictionary file. The following output will be shown :
+If it again ends with `BUILD FAILURE` error,
+* Is there another Command Prompt window still open? Try closing all windows and try again. If that doesn’t work, you may need to reboot your computer.
+
+* That other Command Prompt probably had a process running that was using that jar file, so it couldn’t be deleted and ends in `BUILD FAILURE` ( also see [FAQ](https://github.com/petermr/openVirus/wiki/FAQ) )
+
+## AMIDICT VALIDATION
+
+* Now, for dictionary validation give the command `amidict --dictionary dictionarydir -v display --fields --validate`. This command can only be used after updating successfully,where `dictionarydir` is the `PARENT directory` of your dictionary file. The following output will be shown :
 
 ```
 Generic values (DictionaryDisplayTool)
@@ -120,18 +135,3 @@ Specific values (DictionaryDisplayTool)
 list all fields
 dictionaries from C:\Users\admin\ContentMine\dictionaries
 ```
-
-**For Windows:** If the command `mvn clean install -Dmaven.test.skip=true`, shows the following **error** :
-```
-[...]   BUILD FAILURE 
-.
-.
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-clean-plugin:2.6.1:clean (default-clean) on project ami3: Failed to clean project: Failed to delete C:\Users\admin\ami3\target\appassembler\repo\zt-process-killer-1.10.jar -> [Help 1]
-[...]
-```
-* Try closing the Command Prompt window, where you’re running the command and try again in a new window.
-
-If it again ends with `BUILD FAILURE` error,
-* Is there another Command Prompt window still open? Try closing all windows and try again. If that doesn’t work, you may need to reboot your computer.
-
-* That other Command Prompt probably had a process running that was using that jar file, so it couldn’t be deleted and ends in `BUILD FAILURE` ( also see [FAQ](https://github.com/petermr/openVirus/wiki/FAQ) )
