@@ -9,8 +9,8 @@
 #### Pre-requisties
 * [java](https://java.com/en/download/)
 * [JDK](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
-* [maven](https://maven.apache.org/install.html)
-* [git](https://git-scm.com/downloads)
+* [maven](https://github.com/petermr/openVirus/wiki/Tools:-maven)
+* [git](https://github.com/petermr/openVirus/wiki/Tools:-git)
 
 Ensure their installations and path. Then proceed with the following steps.
 
