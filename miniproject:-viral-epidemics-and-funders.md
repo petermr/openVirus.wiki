@@ -181,7 +181,7 @@ dictionaries from C:\Users\myPC\ContentMine\dictionaries
 
 ***
 
-## Blockers: None
+## Blockers: None as of now.
 
 
 
@@ -220,7 +220,7 @@ dictionaries from C:\Users\myPC\ContentMine\dictionaries
 * Maintaining the dictionary FUNDERS so that merging of the dictionaries could become easier
 
 ### BLOCKED:🟥
-*  SPARQL2ami conversion of dictionary funder
+
 
 ### FINISHED:🟩
 * Creating the corpus 950
