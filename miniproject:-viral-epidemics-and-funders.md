@@ -79,8 +79,8 @@ Simranleen Singh
 
 ## Dictionary validation : 
 
-amidict --dictionary C:\Users\myPC\mydictionaries\funders(1).xml -v display --fields --validate
-
+`amidict --dictionary C:\Users\myPC\mydictionaries\funders(1).xml -v display --fields --validate`
+```
 Generic values (DictionaryDisplayTool)
 ================================
 --testString        : d      null
@@ -99,6 +99,8 @@ Specific values (DictionaryDisplayTool)
 ================================
 list all fields
 dictionaries from C:\Users\myPC\ContentMine\dictionaries
+```
+
 
 Result : I checked the folder dictionaries as suggested in the above path. This folder was empty, Should I do something else or the software is built that way ?
 
