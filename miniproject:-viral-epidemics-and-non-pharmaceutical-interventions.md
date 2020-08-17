@@ -104,7 +104,8 @@ Classified 40 papers from CorpusNPI3 and results were better (24 pos /40) and at
 
 Created dictionary using `amidict` and committed to github
 
-    https://github.com/petermr/openVirus/blob/master/dictionaries/NPIdict1.xml
+https://github.com/petermr/openVirus/blob/master/dictionaries/NPIdict1.xml
+
 ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)BLOCK: 
 
 * multiple words (entries) in ami dictionary
