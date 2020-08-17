@@ -258,6 +258,23 @@ In order to run the machine learning model, proper data preparation is necessary
 ***
 ***
 
+##  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Update 7:`
+17/08/2020
+1. Wrote the code to get abstract from ami section. The code was written with comments to understand what each line does. The code does the following: 
+
+* Extracts abstracts from ami section
+* Cleans the text
+* Merges rows with similar paper IDs
+* Adds it all to the final csv file
+
+This may be used for manual classification of all papers.
+* [Jupyter Notebook](https://github.com/petermr/openVirus/blob/master/Machine_Learning/Read_from_ami_section.ipynb)
+
+* [Final Data File]( https://github.com/petermr/openVirus/blob/master/Machine_Learning/data_file_final.csv)
+
+***
+***
+
 ## Initial Summary
 Submitter: **Pooja Pareek**
 
