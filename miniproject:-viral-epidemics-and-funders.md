@@ -102,7 +102,7 @@ dictionaries from C:\Users\myPC\ContentMine\dictionaries
 ```
 
 
-Result : I checked the folder dictionaries as suggested in the above path. This folder was empty, Should I do something else or the software is built that way ?
+❓ Result : I checked the folder dictionaries as suggested in the above path. This folder was empty, Should I do something else or the software is built that way ?
 
 
 
