@@ -79,7 +79,28 @@ Simranleen Singh
 
 ## Dictionary validation : 
 
+amidict --dictionary C:\Users\myPC\mydictionaries\funders(1).xml -v display --fields --validate
 
+Generic values (DictionaryDisplayTool)
+================================
+--testString        : d      null
+--wikilinks         : d [Lorg.contentmine.ami.tools.AbstractAMIDictTool$WikiLink;@1ae7dc0
+--fields            : m        []
+--files             : d        []
+--maxEntries        : d         3
+--remote            : d [https://github.com/petermr/dictionary]
+--validate          : m      true
+--help              : d     false
+--version           : d     false
+--dictionary        : d [C:\Users\myPC\mydictionaries\funders(1).xml]
+--directory         : d      null
+
+Specific values (DictionaryDisplayTool)
+================================
+list all fields
+dictionaries from C:\Users\myPC\ContentMine\dictionaries
+
+Result : I checked the folder dictionaries as suggested in the above path. This folder was empty, Should I do something else or the software is built that way ?
 
 
 
