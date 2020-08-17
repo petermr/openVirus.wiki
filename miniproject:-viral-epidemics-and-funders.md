@@ -77,6 +77,12 @@ Simranleen Singh
 
    https://github.com/petermr/openVirus/blob/master/dictionaries/funders/funders_dictionary.md
 
+## Dictionary validation : 
+
+
+
+
+
 ***
 
 
