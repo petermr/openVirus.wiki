@@ -181,12 +181,7 @@ dictionaries from C:\Users\myPC\ContentMine\dictionaries
 
 ***
 
-## Blockers: 🟥`BLOCKED ON`
-
-SPARQL2 AMI conversion of dictionary Funder 
-
-
-Issue posted here :  https://github.com/petermr/openVirus/wiki/Dictionary:-Funders
+## Blockers: None
 
 
 
