@@ -96,6 +96,22 @@ Downloaded `Docker` and `Jupyter Notebook`
 Attempted creating a xml dictionary with `amidict` containing terms from curated dictionary.
 
 
+### 17/08/20
+
+Run smoke tests on `Docker` and `Jupyter Notebook`
+
+Classified 40 papers from CorpusNPI3 and results were better (24 pos /40) and attempted to commit to github
+
+Created dictionary using `amidict` and committed to github
+
+    https://github.com/petermr/openVirus/blob/master/dictionaries/NPIdict1.xml
+![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)BLOCK: 
+
+* multiple words (entries) in ami dictionary
+
+* synonyms for terms
+
+
 ## Current Tasks/Challenges
 
 Change PATH for ami without altering existing PATH of `MAVEN` and `git` ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) DONE
@@ -106,7 +122,7 @@ Resolve SPARQL merge issues and query noises ![#c5f015](https://via.placeholder.
 
 Add properties (wikidata ID etc.) and synonyms to curated dictionary ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) NOT STARTED
 
-Commit dictionary to github ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) NOT STARTED
+Commit dictionary to github ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)DONE 
 
 ***
 
