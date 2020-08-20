@@ -1,13 +1,24 @@
 # Presentation to COAR 2020-09-10
 
 ## Invitation
+
+COAR> Thursday, September 10th for a 2-hour forum highlighting the role of open science and open repositories in the context of COVID-19.
+
+The forum will showcase several collaborative initiatives from around the world aiming to improve the discovery of and access to COVID-19 research outputs. Participants will learn about the critical need for open science in the time of the pandemic, new workflows and practices that can be adopted in you own local context, and identify possible areas of international collaboration.
+
+OpenVirus is a joint UK-India, open repository-based project to extract multidisciplinary semantic knowledge about viral epidemics (including COVID-19) through analysing tens of thousands or articles we can find clues to predict/prevent/mitigate viral epidemics.
+
+OpenAIRE COVID-19 Gateway is a portal that provides access to publications, research data, projects and software that may be relevant to the Corona Virus Disease (COVID-19). The OpenAIRE COVID-19 Gateway aggregates COVID-19 related records, links them and provides a single access point for discovery and navigation.
+
+Canadian COVID-19 Open Repository Initiative is a collaborative project led by the Canadian Association of Research Libraries to identify and make as many Canadian research outputs related to COVID-19 available through major discovery systems including the OpenAIRE COVID-10 Gateway.
+
+And more…
+
+The forum will take place from 14h-16h UTC time (see https://time.is/UTC) on Thursday, September 10, 2020
+
 ### Dates , constraints
 #### Kathleen Shearer
-* COAR is hosting an online forum on COVID-19 and Open Science, tentatively planned for Sept. 10. (15-17h UK time)
 * Yes, indeed, this is a virtual event and the time shouldn’t be too painful for your Indian colleagues.
-
-* Please ask them if they are available and interested and then we can set the time/date.
-
 * I will also be inviting people from Africa, Europe, North America, and Latin America.
 
 ### comments
