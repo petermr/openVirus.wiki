@@ -634,7 +634,7 @@ PMR, GY, priya,kareena,rajan,ambreen,vaishali,vanisha,sana,charles,dheeraj
 
 #### Key Points
 - Update on dictionaries by each intern (use of wikisparql) (amidict update) To create dictionaries containing synonyms of terms
-- LIVE streaming on youtube in the coming week, 1 minute intro/slides.github wiki to be prepared  by intern to give an overview of their miniproject (inyas youtube channel)
+- LIVE streaming on youtube in the coming week, 1 minute intro/slides.github wiki to be prepared  by the interns to give an overview of their miniproject (inyas youtube channel)
 - Discussion on retrieval of material/information from pre-existing literature. To clean and annotate the data using tools for analyse and display and later- publish
 - Discussion on creating sparql query for languagees other than english MULTILINGUALITY (taken up by rajan in tamil)
 - Everyone to re-run ami for updates
@@ -698,11 +698,17 @@ PMR,GY,priya,kareena,rajan,ambreen,vaishali,vanisha,charles
 
 #### Key Points
 - standups
-- brief review of internships and newcomers
-- any INYAS business
-- COAR presentation
-- movie
+- a brief review of internships and newcomers
+- ideas from interns about the COAR presentation
+- movie status to be updated by Simranleen soon
 - technical issues that affect more than one person
+- Interns facing issue with ami search : to use minicorpus10 for tutorials (testing the dictionary against small corpus)
+- Discussed about ami summary tool 
+- About the importance of Open Science
+- PMR: Idea of adding tooltips to ami search tables in different languages.
+- Ambreen to present a workshop on Jupyter Notebook in the next meet.
+- Thanks to Dheeraj for adding the concept of multilinguality to the dictionaries and for staying with us.
+
 
 
 
