@@ -624,5 +624,58 @@ PMR,GY,priya,kareena,rajan,ambreen,vaishali,vanisha,charles,INYAS interns- urja,
 - All interns to prepare a 2 minute video clip about their own experiences and review of the project followed by their work. (all videos to be compiled together and directed by Simranleen)
 - Discussion by PMR on Open Access, what scientists do and why, how search engines work, other resources such as Redalyc/MX, India and Indonesia rxiv, theses in repositories, data scrape/clean  and lots more. We are iterating in the design <-> prototype <-> deployment chain. We have advanced designs for dictionaries and sectioned documents. We have built prototypes and are testing them. This means a small amount of redesign. We now try to share all development on the wiki. Interns to put queries in on the wiki and everyone can comment. This will be particularly important for NLP and machine learning. Most of the NLP and ML tasks can be supported by packages and libraries.
 
+### Meeting Record 19 
+
+#### Date 
+6th August 2020 Thursday
+
+#### Participants
+PMR, GY, priya,kareena,rajan,ambreen,vaishali,vanisha,sana,charles,dheeraj
+
+#### Key Points
+- Update on dictionaries by each intern (use of wikisparql) (amidict update) To create dictionaries containing synonyms of terms
+- LIVE streaming on youtube in the coming week, 1 minute intro/slides.github wiki to be prepared  by intern to give an overview of their miniproject (inyas youtube channel)
+- Discussion on retrieval of material/information from pre-existing literature. To clean and annotate the data using tools for analyse and display and later- publish
+- Discussion on creating sparql query for languagees other than english MULTILINGUALITY (taken up by rajan in tamil)
+- Everyone to re-run ami for updates
+- Discussion on creating sparql dict for inclusing AltLabel and synonyms. 
+- Overview by PMR on machine learning tools and progress
+
+### Meeting Record 20
+
+#### Date
+10th August 2020 Monday
+
+#### Participants
+PMR, priya,kareena,rajan,ambreen,vaishali,vanisha,sana,charles,dheeraj
+
+#### Key Points
+1. Running different queries on sparql for creating a dictionary (SPARQL to AMI)
+2. UPDATE by each intern on miniproject (Google workbook created, taken up by Ambreen) "Our Progress so far"
+https://docs.google.com/spreadsheets/d/1DI3sJnLq7MntJElah-xD4crHVEF-gLpkAL_-Qp35qx0/edit#gid=0
+3. Machine learning tools, brief explanation given by Ambreen
+4. Data analyses tools discussion by PMR
+5. Discussion on update, progress, usage, blockers in `ami section` and `ami summary` 
+
+
+### Meeting Record 21 (YOUTUBE LIVE STREAMING OF THE MEETING)
+
+#### Date
+12th August 2020 Wednesday
+
+#### Participants
+PMR, GY, priya,kareena,rajan,ambreen,vaishali,vanisha,sana,charles,dheeraj,jitu ram,urja,poojs,om prakash, simranleen
+
+#### Key Points
+- First live meeting session conducted by the openVirus team, (INYAS-KARYA) including the INYAS interns, streamed on the INYAS youtube channel
+https://www.youtube.com/watch?v=XiTngk-POm8
+
+
+### Meeting Record
+
+
+
+ 
+
 
 
