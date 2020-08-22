@@ -159,3 +159,9 @@ However the slides will be available to everyone in the world. We want them to s
 * can we use their ideas and code? and collaborate
 
 It's possible we can work out a semi-interactive program, or make a short video, instead of just slides.
+
+### visual material
+In this presentation it's a good idea to have some instantly visual material relating to your topic. So, for example, if your miniproject is on drugs, have a picture of some pills in the background. Zoonosis, show pictures of some of the common animal hosts, etc. The brain takes in pictures many times faster than words. 
+It may also be useful to browse some (not all 1000!)  of your key articles in your minicorpus and select a few that have a clear message. For example http://europepmc.org/article/PMC/PMC7419072 has pictures of animal hosts...
+
+Any figures you use MUST be from Open source and must be acknowledged. Wikipedia is one of the safest places to use.
