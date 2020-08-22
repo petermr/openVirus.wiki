@@ -663,15 +663,46 @@ https://docs.google.com/spreadsheets/d/1DI3sJnLq7MntJElah-xD4crHVEF-gLpkAL_-Qp35
 #### Date
 12th August 2020 Wednesday
 
-#### Participants
-PMR, GY, priya,kareena,rajan,ambreen,vaishali,vanisha,sana,charles,dheeraj,jitu ram,urja,poojs,om prakash, simranleen
+#### Participants (16)
+PMR, GY, priya,kareena,rajan,ambreen,vaishali,vanisha,sana,charles,dheeraj,jitu ram,urja,pooja,om prakash, simranleen
 
 #### Key Points
 - First live meeting session conducted by the openVirus team, (INYAS-KARYA) including the INYAS interns, streamed on the INYAS youtube channel
 https://www.youtube.com/watch?v=XiTngk-POm8
 
 
-### Meeting Record
+### Meeting Record 22
+
+#### Date 
+17th August 2020 Monday
+
+#### Participants
+PMR,GY,priya,kareena,rajan,ambreen,vaishali,vanisha,charles,sana
+
+#### Key Points 
+- Updates on status
+- Standup
+- Debugging of dictionaries
+- Debugging of search
+- Progress on machine learning.
+- Invitation from COAR for Sept 10th 2020 (shared by PMR, everyone is welcome to attend, Ambreen to present )
+- See https://github.com/petermr/openVirus/wiki/Presentation-COAR
+
+### Meeting Record 23
+
+#### Date
+20th August 2020 Thursday 
+
+#### Participants
+PMR,GY,priya,kareena,rajan,ambreen,vaishali,vanisha,charles
+
+#### Key Points
+- standups
+- brief review of internships and newcomers
+- any INYAS business
+- COAR presentation
+- movie
+- technical issues that affect more than one person
 
 
 
