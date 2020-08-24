@@ -108,7 +108,7 @@ https://github.com/petermr/openVirus/blob/master/dictionaries/NPIdict1.xml
 
 ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)BLOCK: 
 
-* multiple words (entries) in ami dictionary
+* multiple words (entries) in ami dictionary (solved)
 
 * synonyms for terms
 
@@ -120,8 +120,15 @@ Created a .csv file containing dictionary terms
 
 Created new dictionary with phrases for terms `NPIdict2`
 
-Attempted validation
+Attempted validation on `NPIdict2` and showed dictionary as `NULL` but with 38 entries, using this syntax
 
+    amidict --dictionary NPIdict2 --directory /Users/charlesli/Desktop/NPIdict2 display --validate
+
+Could be the display command??
+
+![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)BLOCK: 
+
+* Validation 
 
 ## Current Tasks/Challenges
 
@@ -137,7 +144,7 @@ Commit dictionary to github ![#c5f015](https://via.placeholder.com/15/c5f015/000
 
 Covert .csv file to xml ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) DONE
 
-Validate new dictionary ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) NOT STARTED
+Validate new dictionary ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) STARTED
 
 ***
 
