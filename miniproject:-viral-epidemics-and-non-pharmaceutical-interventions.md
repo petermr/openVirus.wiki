@@ -112,6 +112,14 @@ https://github.com/petermr/openVirus/blob/master/dictionaries/NPIdict1.xml
 
 * synonyms for terms
 
+### 23/08/20
+
+Installed `Anaconda Navigator` and ran `Jupyter Notebook`
+
+Created a three-columned .csv file containing dictionary terms
+
+Attempted to convert .csv to xml with amidict
+
 
 ## Current Tasks/Challenges
 
@@ -124,6 +132,10 @@ Resolve SPARQL merge issues and query noises ![#c5f015](https://via.placeholder.
 Add properties (wikidata ID etc.) and synonyms to curated dictionary ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+) NOT STARTED
 
 Commit dictionary to github ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)DONE 
+
+Covert .csv file to xml ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) STARTED
+
+Validate new dictionary 
 
 ***
 
