@@ -14,7 +14,7 @@ Link to **our progress** sheet which is updated regularly: [Our progress so far]
 
 **Collaborator** : Pooja Pareek
 
-**Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-countries
+**Details** : https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-country
 
 **Dictionary** : https://github.com/petermr/openVirus/wiki/Dictionary:-Country
 
