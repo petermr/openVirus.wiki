@@ -130,6 +130,12 @@ Could be the display command??
 
 * Validation 
 
+### 26/08/20
+
+Attempted debugging validation
+
+Run `ami-section` on corpus (individually)
+
 ## Current Tasks/Challenges
 
 Change PATH for ami without altering existing PATH of `MAVEN` and `git` ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) DONE
