@@ -180,3 +180,9 @@ OpenAIRE COVID-19 Gateway is a portal that provides access to publications, rese
 Canadian COVID-19 Open Repository Initiative is a collaborative project led by the Canadian Association of Research Libraries to identify and make as many Canadian research outputs related to COVID-19 available through major discovery systems including the OpenAIRE COVID-10 Gateway.
 
 And more…
+
+## PMR last slide
+* value of young scientists internationally and multicultural
+* one-click fulltext search and download
+* semantic federation (JATS and Wikidata)
+* fully open non-proprietary infrastructure
