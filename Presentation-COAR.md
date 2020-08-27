@@ -165,3 +165,18 @@ In this presentation it's a good idea to have some instantly visual material rel
 It may also be useful to browse some (not all 1000!)  of your key articles in your minicorpus and select a few that have a clear message. For example http://europepmc.org/article/PMC/PMC7419072 has pictures of animal hosts...
 
 Any figures you use MUST be from Open source and must be acknowledged. Wikipedia is one of the safest places to use.
+
+## Kathleen 2020-08-20
+Dear COAR members and partners,
+
+Join us on Thursday, September 10th for a 2-hour forum highlighting the role of open science and open repositories in the context of COVID-19.
+
+The forum will showcase several collaborative initiatives from around the world aiming to improve the discovery of and access to COVID-19 research outputs. Participants will learn about the critical need for open science in the time of the pandemic, new workflows and practices that can be adopted in you own local context, and identify possible areas of international collaboration.
+
+OpenVirus is a joint UK-India, open repository-based project to extract multidisciplinary semantic knowledge about viral epidemics (including COVID-19) through analysing tens of thousands or articles we can find clues to predict/prevent/mitigate viral epidemics.
+
+OpenAIRE COVID-19 Gateway is a portal that provides access to publications, research data, projects and software that may be relevant to the Corona Virus Disease (COVID-19). The OpenAIRE COVID-19 Gateway aggregates COVID-19 related records, links them and provides a single access point for discovery and navigation.
+
+Canadian COVID-19 Open Repository Initiative is a collaborative project led by the Canadian Association of Research Libraries to identify and make as many Canadian research outputs related to COVID-19 available through major discovery systems including the OpenAIRE COVID-10 Gateway.
+
+And more…
