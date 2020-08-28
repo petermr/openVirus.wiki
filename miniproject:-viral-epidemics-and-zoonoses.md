@@ -10,6 +10,7 @@ SANA SAIFI
   
  ## Background ! 
 Zoonoses are diseases transmissible from animals, to Humans. Both new and old viral zoonoses are important in emerging and reemerging virus diseases leading to a epidemic. Scientists estimate that more than _**6 out of every 10**_ known infectious diseases in people can be **_spread from animals_** , and 3 out of every 4 new or emerging infectious diseases in people come from animals.
+
 Viruses from wildlife hosts have caused such emerging high-impact diseases as _severe acute respiratory syndrome (SARS)_, _Ebola fever_, and _influenza in humans_. 
 
 ## Mini Project Summary
