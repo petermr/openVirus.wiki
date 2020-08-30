@@ -1,7 +1,7 @@
 
 # ![alt text](https://github.com/urja1129/learningGitHub/blob/master/med_opt.png)  What drugs are used in viral epidemics?
 ## Owner: 
-**Pruthiv Rajan**
+**Pruthiv Rajan K**
 ## Collaborator:
 **Urja Biswas**
 # Initial Summary 
