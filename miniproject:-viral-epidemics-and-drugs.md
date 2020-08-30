@@ -129,6 +129,7 @@ The pharmaceutical drugs are listed here with their INN (International Non-propr
 results : https://github.com/petermr/openVirus/blob/master/dictionaries/FDA%20Drug/drug.xml
 9. Created dictionary using SPARQL wikidata query. Reference https://github.com/petermr/openVirus/wiki/Dictionary:-Drugs
 10. SPARQL wikiata query results : https://github.com/petermr/openVirus/blob/master/dictionaries/drug/drugs.sparql.xml
+11. Drugs with high occurrence in corpus are **Ribavirin,Oesltamivir**. Ribavirinare are mostly used check their activity, inhinitor, antiviral, HCV, herpes,hepitites. Oesltamivir used as antiviral drug, pandemic drug, replication, virus and host interaction.
 
 ![alt text](https://github.com/urja1129/learningGitHub/blob/master/index-removebg-preview(1)_opt.png) **NOT STARTED** :
 1. Smoke test.
