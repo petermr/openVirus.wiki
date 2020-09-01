@@ -99,7 +99,7 @@ then follow these command lines.
 
 `C:\Users\admin\openVirus\miniproject\zoonoses>dir`
 
-`C:\Users\admin\openVirus\miniproject\zoonoses>git add *`
+`C:\Users\admin\openVirus\miniproject\zoonoses>git add .`
 
 `C:\Users\admin\openVirus\miniproject\zoonoses>git status`
 
@@ -107,7 +107,11 @@ then follow these command lines.
 
 `C:\Users\admin\openVirus\miniproject\zoonoses>git pull`
 
+files will start getting upload.
+
 `C:\Users\admin\openVirus\miniproject\zoonoses>git push`
+
+will ask for username and password. after entering the same your file will get committed under your name. 
 
 3. _Through Github Desktop_
 
