@@ -672,3 +672,45 @@ https://drive.google.com/drive/folders/1d3PJM-bpBco0kmeyTB-kG3FTP-XDpciL?usp=sha
 Past Error: EPMC timeout when fetching papers - fixed when changed internet proxy.
 
 A reduced corpus of 580 articles was generated
+
+
+## Tester 8
+
+### Name: Anugrah SR
+### Operating System: Ubuntu 18.04 LTS
+
+#### Installing Nvm and Node
+###### Downloading and installing packages
+```bash
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.0/install.sh | bash
+```
+###### Configuration
+Added these lines to `.zshrc` or `.bashrc`
+```bash
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+```
+`source .zshrc`
+```bash
+nvm --version
+0.33.0
+```
+Installing `node`
+```bash
+nvm install 7
+nvm use 7
+nvm alias default 7
+```
+#### Installing [getpapers](https://github.com/ContentMine/getpapers)
+```bash
+npm install --global getpapers
+```
+`getpapers --help` will prinout the command-line help
+![getpaper](https://i.ibb.co/ySvLcxV/getpapper.png)
+##### Testing getpapers
+``` bash
+getpapers -q “human genome project  ” -k 100 -o covid -x -hgp
+```
+![getpaper test](https://i.ibb.co/HK0Y5BD/trail.png)
+
