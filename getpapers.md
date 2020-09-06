@@ -714,3 +714,56 @@ getpapers -q “human genome project  ” -k 100 -o covid -x -hgp
 ```
 ![getpaper test](https://i.ibb.co/HK0Y5BD/trail.png)
 
+#### Alternate installation using Docker
+
+#### installing docker
+`apt-get update`
+``` bash
+apt-get install \\
+    apt-transport-https \\
+    ca-certificates \\
+    curl \\
+    gnupg-agent \\
+    software-properties-common
+```
+```bash
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+```
+```bash
+sudo add-apt-repository \\
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \\
+   $(lsb_release -cs) \\
+   stable"
+```
+`sudo apt-get update`
+
+`apt-get install docker-ce docker-ce-cli containerd.io`
+
+make a dockerfile named  `paper_getter`
+
+```bash
+FROM node:slim
+
+WORKDIR /usr/src/app
+
+RUN npm install --global getpapers
+```
+Building docker conatiner
+
+```bash
+docker build -t paper_getter .
+
+#ouput an error
+unable to prepare context: unable to evaluate symlinks in Dockerfile path: lstat /home/ubuntu/Dockerfile: no such file or directory
+```
+Added additional flag -f for Name of the Dockerfile
+```bash
+sudo docker build -t paper_getter -f paper_getter .
+```
+Running dockerised getpaper
+```bash
+docker run -it \                                   
+ -v $(pwd)/results:/results \
+ paper_getter \
+ getpapers -p -x -o /results --query 'c4 photosynthesis flaveria'
+ ```
