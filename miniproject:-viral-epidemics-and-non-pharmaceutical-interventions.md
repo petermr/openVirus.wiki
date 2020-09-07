@@ -136,6 +136,16 @@ Attempted debugging validation
 
 Run `ami-section` on corpus (individually)
 
+### 07/09/20
+
+Deleted all empty repositories
+
+Sectioned all 437 papers in NPIcorpus2 using `ami-section`
+
+Run `ami-search` on NPIcorpus2
+
+![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)BLOCK: Errors during ami-search 
+
 ## Current Tasks/Challenges
 
 Change PATH for ami without altering existing PATH of `MAVEN` and `git` ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) DONE
@@ -151,6 +161,8 @@ Commit dictionary to github ![#c5f015](https://via.placeholder.com/15/c5f015/000
 Covert .csv file to xml ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) DONE
 
 Validate new dictionary ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) STARTED
+
+Commit corpus
 
 ***
 
