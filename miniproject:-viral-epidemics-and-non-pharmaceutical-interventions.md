@@ -144,7 +144,10 @@ Sectioned all 437 papers in NPIcorpus2 using `ami-section`
 
 Run `ami-search` on NPIcorpus2
 
-![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)BLOCK: Errors during ami-search 
+![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)BLOCK: Errors during ami-search: "cannot read stopward stream"
+
+and " SXXP0003  Error reported by XML parser: Content is not allowed in prolog.
+java.lang.RuntimeException: cannot transform NPIcorpus2/PMC5959063/fulltext.xml"
 
 ## Current Tasks/Challenges
 
