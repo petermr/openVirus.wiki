@@ -767,3 +767,81 @@ docker run -it \
  paper_getter \
  getpapers -p -x -o /results --query 'c4 photosynthesis flaveria'
  ```
+## TESTER 10
+
+## Name: Shweata N. Hegde
+
+## OS: Windows 7
+
+SOURCE: [https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md](https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md)
+
+### a. DOWNLOADING Node
+
+- Go to the downloads page ([https://github.com/coreybutler/nvm-windows/releases](https://github.com/coreybutler/nvm-windows/releases)) and download   `nvm-setup.zip` file.
+- Unzip nvm and set it up
+
+### b. INSTALLATION of Node
+
+- Run the following command in command prompt
+
+```jsx
+nvm install 7
+nvm use 7.10.1
+```
+
+Installation successful without any problems.
+
+### c. INSTALLATION OF `getpapers`
+
+- Run the following command in the command prompt. 
+
+```jsx
+npm install --global getapapers
+```
+![](https://user-images.githubusercontent.com/70576776/92693693-92e4c700-f363-11ea-9a3a-cc14c57dd868.PNG)
+
+Installation Successful(11 warnings but no errors).
+
+### d. USAGE OF `getpapers`
+
+1. `getpapers` was first used to find out how many open access papers were available on a specific topic.
+
+```jsx
+getpapers -q <query> -n
+```
+
+- -q: search query
+- -n: non-executable
+
+Eg. Run the following syntax on the command prompt
+
+```jsx
+getpapers -q viral epidemics -n
+```
+
+It is found that 312120 open access results were available for our search. Since we cannot download all of them, we will have to limit the downloads.
+
+2. `getpapers` was now used to download limited number of XML and pdf of open-access paper on a specified query.
+
+```jsx
+getpapers -q <query> -k <int> -o <path> -x -p
+```
+
+- -q: search query
+- -k: limits the number of hits and downloads `<int>`: integer
+- -o: output directory, will be created if not found
+- -p: downloads, if full-text pdf is available
+- -x: downloads, if full-text XML is available
+
+In our case, we run the following syntax
+
+```jsx
+getpapers -q viral epidemics -k 100 -o test -x -p
+```
+
+**Downloaded 83 `.XML` files and 86 `.pdf` files under the directory 'test'.**
+### Folder of 'warnings' screenshots
+Got 17 warnings while downloading .XML files and 14 warnings while downloading pdf files.
+https://drive.google.com/drive/folders/17d0FJJak7zAZ_OvV6V2Q_iYyNh1v4DMh?usp=sharing
+
+---
