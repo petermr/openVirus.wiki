@@ -709,6 +709,60 @@ PMR,GY,priya,kareena,rajan,ambreen,vaishali,vanisha,charles
 - Ambreen to present a workshop on Jupyter Notebook in the next meet.
 - Thanks to Dheeraj for adding the concept of multilinguality to the dictionaries and for staying with us.
 
+### Meeting Record 24
+
+#### Date
+24th August 2020 Monday 
+
+#### Participants
+PMR,priya,kareena,rajan,ambreen,vaishali,vanisha,charles,dheeraj
+
+#### Key Points
+1. Review by each intern, how helpful is the project corpus? Any useful information to mention?
+2. `ami` update: --delete command to clear the edits (not manually)
+3. Representing the results/info graphically eg: name of funder- logo, use of statistics to display data
+4. Important terms/ commonest terms you find in corpus or dictionaries, SUMMARIZE these in pictorial representation form (use wikipedia)
+5. `ami` problems:
+- install ami
+- run acceptance tests
+- try tutorial for standard dictionaries
+- create own dict and validate
+- run standard corpus against standard dict
+- run standard corpus against own dict
+- Put in automated validation, ami search -> results.xml ( test that results.xml exist, used by cooccurrence and data tables)
+6. Screen sharing by Ambreen, how to execute code in jupyter.(codes, function,cleantext,libraries)
+- Classify data in excel(csv)
+
+### Meeting Record 25
+
+#### Date
+27th August 2020 Thursday 
+
+#### Participants
+PMR,GY,priya,kareena,rajan,ambreen,vaishali,vanisha,charles
+
+#### Key Points
+- Catchup by all interns and review of each miniproject
+- Discussion on COAR Presentation by Ambreen (reviews by others on ppt)
+- Discussion by PMR on Cambridge Hackathon (online hackathon on genomics, bioinformatics, databses) Project: Cambridge-India "openVirus"
+- Put together software, databases, dictionaries, so that people can see it in virtual environment- (Virtual sensors)
+- PMR Debugging people's problems using share screen
+
+
+### Meeting Record 26
+
+#### Date
+7th September 2020 Monday
+
+#### Participants
+PMR,priya,kareena,rajan,ambreen,vaishali,vanisha,charles, dheeraj, anugrah, shweta
+
+#### Key Points
+- Welcome new interns Anugrah and Shweta
+- Standup by interns (those who are present)
+- Review for COAR presentation (10th) given by Ambreen. Registration to be done by each intern
+- Changes made in COAR ppt
+- Debugging people's problems and resolving issues
 
 
 
