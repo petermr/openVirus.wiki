@@ -191,3 +191,31 @@ We want some attributes to be mandatory, so here's the next version:
     </xs:complexType>
   </xs:element>
 </xs:schema>
+```
+
+### validation
+We can see if our dictionary is valid against the current schema. Use https://www.freeformatter.com/xml-validator-xsd.html and either link to your file or paste it in. If your dictionary is very large (> 2MBytes) cut and paste a sample and test that (remember the dictionary must have balanced elements (e.g. end with `</dictionary>`). Use the latest schema (currently `dictionaries/openVirus_schema.xsd`).
+
+Here's a typical run
+
+```
+Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '2', Column '266'.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '266'.
+Cvc-complex-type.3.2.2: Attribute 'wikidata' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '266'.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '3', Column '107'.
+...
+```
+* Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., .
+We have required at least one `desc` child of `dictionary` so create one or more to record what you have done.
+
+* Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'
+The allowed attributes on `entry` are `wikipediaURL` and `wikipediaPage` . Decide which is meant
+
+* Attribute 'wikidata' Is Not Allowed To Appear In Element 'entry'.
+The allowed attributes on `entry` are `wikidataURL` and `wikidataID` . Decide which is meant.
+
+In this way we will work towards consensus.
+
+*PLEASE LET US KNOW ON SLACK IF YOU CAN'T UNDERSTAND THE MESSAGES OR WANT TO ADD MORE ATTRIBUTES*
+
+
