@@ -70,4 +70,6 @@ Here's the result:
 </xs:schema>
 ```
 
+This is very clean and what is expected. We may wish to make some attributes `required` and look at the type of `wikipediaURL`.
+
 
