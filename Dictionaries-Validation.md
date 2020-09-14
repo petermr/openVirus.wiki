@@ -70,6 +70,25 @@ Here's the result:
 </xs:schema>
 ```
 
-This is very clean and what is expected. We may wish to make some attributes `required` and look at the type of `wikipediaURL`.
+This what the schema creator guesses are what the author intended but it needs editing. We will wish to make some attributes `required` and look at the `type` of `wikipediaURL`.
 
+### Interpretation
+*
+```
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+```
+The root element is `schema` (the rest set the namespaces).
 
+*
+```
+  <xs:element name="dictionary">
+```
+This defines an element `dictionary` and
+```
+      <xs:attribute type="xs:string" name="title"/>
+```
+requires it to have an attribute `title`, so:
+```
+<dictionary title="foobar" > ... </dictionary>
+
+* 
