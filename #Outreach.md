@@ -5,6 +5,7 @@
 jun 23,2020.
 
 Generation-R published an article on openVirus – Knowledge in the Hands of Citizens explaining and making people aware about the new project.
+
 LINK : https://genr.eu/wp/openvirus-knowledge-in-the-hands-of-citizens/
 
 2.  **LIVE YOUTUBE SESSION**
