@@ -1,4 +1,4 @@
-## OUTREACH
+## OUTREACH PROGRAMS
 
 1. **Article : #openVirus – Knowledge in the Hands of Citizens**
 
