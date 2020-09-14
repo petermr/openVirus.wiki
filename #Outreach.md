@@ -28,6 +28,6 @@ LINK : https://www.youtube.com/watch?v=AXmqMMGiZUw
 
 Sep 11,2020.
 
-The coar forum showcased several collaborative initiatives from around the world aiming to improve the discovery of and access to COVID-19 research outputs.This presentation was mainly presented by Dr. Ambreen Hamadani, Dr. Peter Murray Rust and Dr. Gitanajali Yadav.
+The coar forum showcased several collaborative initiatives from around the world aiming to improve the discovery of and access to COVID-19 research outputs. This was presented by Dr. Ambreen Hamadani, Dr. Peter Murray Rust and Dr. Gitanjali Yadav.
 
 LINK : https://www.youtube.com/watch?v=EaAlt-ukknI
