@@ -20,7 +20,7 @@ LINK : https://www.youtube.com/watch?v=XiTngk-POm8
 
 Sep 7,2020.
 
-The video clip entitled "Knowledge Extraction From Literature" was uploaded to youtube and has been fully designed, edited and scripted by the young undergraduate and graduate Interns of the INYAS-KARYA Program, mentored by trainees on the Indian Science Acadmies' SRFP and FAST-SF Programs, all working remotely, yet together!
+The video clip entitled "Knowledge Extraction From Literature" was uploaded to youtube and has been fully designed, edited and scripted by the young undergraduate and graduate Interns of the INYAS-KARYA Program, mentored by trainees on the Indian Science Acadmies' SRFP and FAST-SF Programs, all working remotely, yet together! Special Thanks to Simranleen Singh(intern) who made this beautiful videoclip.
 
 LINK : https://www.youtube.com/watch?v=AXmqMMGiZUw
 
