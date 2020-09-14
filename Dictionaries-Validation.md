@@ -37,3 +37,37 @@ the content.
 ## zoonoses
 ## non-pharmaceutical interventions
 
+
+# XSD schema generation
+
+## online tools
+There are several. Here's https://www.freeformatter.com/xsd-generator.html. It takes a dictionary (we use `country.xml`) and analyzes what `element`s occur, in what context (e.g. children). Then it analyzes each element to see if it has attributes and what it their type.
+
+Here's the result:
+```
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="dictionary">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element type="xs:string" name="desc"/>
+        <xs:element name="entry" maxOccurs="unbounded" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element type="xs:string" name="synonym" maxOccurs="unbounded" minOccurs="0"/>
+            </xs:sequence>
+            <xs:attribute type="xs:string" name="_p297_country" use="optional"/>
+            <xs:attribute type="xs:string" name="description" use="optional"/>
+            <xs:attribute type="xs:string" name="name" use="optional"/>
+            <xs:attribute type="xs:string" name="term" use="optional"/>
+            <xs:attribute type="xs:anyURI" name="wikidataURL" use="optional"/>
+            <xs:attribute type="xs:string" name="wikipediaURL" use="optional"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute type="xs:string" name="title"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
+```
+
+
