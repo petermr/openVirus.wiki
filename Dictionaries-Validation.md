@@ -28,6 +28,13 @@ the content.
 
 #### reviewer A
 
+### PMR syntax review
+* I removed the root/base URL from `wikipediaPage`
+* The validator:
+```
+The XML document is valid.
+```
+
 
 ## disease 
 ### validation 2020-09-15
