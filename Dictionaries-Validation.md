@@ -103,28 +103,34 @@ These should be URLs or Pages or ID.
 ### validation 2020-09-15
 ```
 Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '2', Column '131'
+```Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '2', Column '173'.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '173'.
+Cvc-complex-type.3.2.2: Attribute 'wikidata' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '173'.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '3', Column '100'.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '173'.
+Cvc-complex-type.3.2.2: Attribute 'wikidata' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '173'.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '3', Column '100'.
 ```
-The schema requires a `<desc>` element.
-
 ### PMR comments
-I added a temporary `desc` element and got:
+#### desc
+add one or more as child elements of `dictionary`
+#### wikidata and wikipedia
 ```
-The XML document is valid.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '173'.
+Cvc-complex-type.3.2.2: Attribute 'wikidata' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '173'.
 ```
-BUT there are clear problems:
-```
- <entry term="foundation" wikidataURL="Q157031" name="foundation" description="type of nonprofit organization" id="CM.funders.0"/>
- <entry term="promotion foundation" wikidataURL="Q7927219" name="" id="CM.funders.1"/>
-```
-`wikidataURL` is only restricted to a `string`. This is actually `wikidataID`!!!
- We can check this with stronger validation patterns.
-## viruses
-### validation 2020-09-15
-### PMR comments
+Choose from the valid attributes
 
 ## test and trace
 ### validation 2020-09-15
+```
+Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '2', Column '266'.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '266'.
+Cvc-complex-type.3.2.2: Attribute 'wikidata' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '266'.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '3', Column '107'.
+```
 ### PMR comments
+Very similar to previous validations. `<desc>` must be present one or more times. `wikidata` and `wikipedia` were old approaches
 
 ## zoonoses
 ### validation 2020-09-15
