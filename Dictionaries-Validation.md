@@ -156,7 +156,10 @@ Cvc-complex-type.3.2.2: Attribute 'wikidata' Is Not Allowed To Appear In Element
 ```
 Choose from the valid attributes
 
-## test and trace
+*NOW VALIDATES BUT NEEDS WIKIPEDIA*
+
+## ===== test and trace =====
+
 ### validation 2020-09-15
 ```
 Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '2', Column '266'.
