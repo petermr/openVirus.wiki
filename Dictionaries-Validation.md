@@ -134,7 +134,26 @@ Very similar to previous validations. `<desc>` must be present one or more times
 
 ## zoonoses
 ### validation 2020-09-15
+```
+Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '5', Column '56'.
+Cvc-complex-type.3.2.2: Attribute '_pP828_hasCause' Is Not Allowed To Appear In Element 'entry'., Line '5', Column '56'.
+Cvc-complex-type.3.2.2: Attribute '_pP828_hasCause' Is Not Allowed To Appear In Element 'entry'., Line '11', Column '55'.
+Cvc-complex-type.3.2.2: Attribute '_pP828_hasCause' Is Not Allowed To Appear In Element 'entry'., Line '21', Column '56'.
+Cvc-complex-type.3.2.2: Attribute '_pP828_hasCause' Is Not Allowed To Appear In Element 'entry'., Line '31', Column '127'.
+The Element Type "synonym" Must Be Terminated By The Matching End-tag "</synonym>"., Line '54', Column '4'.
+
+```
 ### PMR comments
+#### desc
+see previous comments
+#### "hasCause" attribute
+```
+Cvc-complex-type.3.2.2: Attribute '_pP828_hasCause' Is Not Allowed To Appear In Element 'entry'., Line '5', Column '56'.
+```
+This is a new attribute and I have added it and will commit shortly. I will change the name to `_p828_hasCause`. I'll also edit your dictionary
+#### matching tags
+You are missing a `</synonym>` . This suggests the file was hand-edited - it's very easy for these sorts of errors, which is why we should try to use software where possible.
+
 
 ## non-pharmaceutical interventions
 ### validation 2020-09-15
