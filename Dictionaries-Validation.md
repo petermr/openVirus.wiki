@@ -191,16 +191,10 @@ BUT Wikipedia entries with embedded spaces have been deleted and need re-enterin
 
 ## ===== zoonoses =====
 ### validation 2020-09-15
-```
-Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '5', Column '56'.
-Cvc-complex-type.3.2.2: Attribute '_pP828_hasCause' Is Not Allowed To Appear In Element 'entry'., Line '5', Column '56'.
-Cvc-complex-type.3.2.2: Attribute '_pP828_hasCause' Is Not Allowed To Appear In Element 'entry'., Line '11', Column '55'.
-Cvc-complex-type.3.2.2: Attribute '_pP828_hasCause' Is Not Allowed To Appear In Element 'entry'., Line '21', Column '56'.
-Cvc-complex-type.3.2.2: Attribute '_pP828_hasCause' Is Not Allowed To Appear In Element 'entry'., Line '31', Column '127'.
-The Element Type "synonym" Must Be Terminated By The Matching End-tag "</synonym>"., Line '54', Column '4'.
-
-```
+Validates against Schema
 ### PMR comments
+Wikipedia has to be added
+
 #### desc
 see previous comments
 #### "hasCause" attribute
