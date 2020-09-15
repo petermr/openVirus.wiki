@@ -165,6 +165,14 @@ Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Elemen
 ```
 ### PMR comments
 Same issues as in other dictionaries. See above.
+Latest:
+I have edited the `wikipedia` etc. 
+We now have:
+```
+Cvc-pattern-valid: Value 'alternative Medicine ' Is Not Facet-valid With Respect To Pattern '[^/\s]+' For Type '#AnonType_wikipediaPageentrydictionary'., Line '3', Column '125'.
+Cvc-attribute.3: The Value 'alternative Medicine ' Of Attribute 'wikipediaPage' On Element 'entry' Is Not Valid With Respect To Its Type, '#AnonType_wikipediaPageentrydictionary'., Line '3', Column '125'.
+```
+This is because the `wikipediaPage` attribute has spaces (and some are not correct anyway). Unfortunately you have to copy these by hand. So `https://en.wikipedia.org/wiki/Flattening_the_curve` => `wikipediaPage="Flattening_the_curve"` and `wikipediaURL="https://en.wikipedia.org/wiki/Flattening_the_curve"`
 
 # XSD schema generation
 
