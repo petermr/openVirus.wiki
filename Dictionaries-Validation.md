@@ -161,14 +161,10 @@ Choose from the valid attributes
 ## ===== test and trace =====
 
 ### validation 2020-09-15
-```
-Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '2', Column '266'.
-Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '266'.
-Cvc-complex-type.3.2.2: Attribute 'wikidata' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '266'.
-Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '3', Column '107'.
-```
+Now valid
 ### PMR comments
-Very similar to previous validations. `<desc>` must be present one or more times. `wikidata` and `wikipedia` were old approaches
+BUT Wikipedia entries with embedded spaces have been deleted and need re-entering with underscores, etc.
+
 
 ## ===== zoonoses =====
 ### validation 2020-09-15
