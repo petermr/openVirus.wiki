@@ -80,11 +80,58 @@ This should be translated to include the wikidata identifier for the property
 ```
 
 ## drugs
+### validation 2020-09-15
+### PMR comments
+#### wikidata properties
+```
+Cvc-complex-type.3.2.2: Attribute '_formula' Is Not Allowed To Appear In Element 'entry'., Line '3', Column '202'.
+Cvc-complex-type.3.2.2: Attribute '_picture' Is Not Allowed To Appear In Element 'entry'., Line '3', Column '202'.content 
+```
+These are not (yet) `amidict` attributes. Can they be changed to wikidata properties?
+
+Also the content is problematic (the formula uses small caps) and we don't have a clear way to store the picture. Let's work on this...
+
+#### wikidata/wikipedia attributes
+```
+Cvc-complex-type.3.2.2: Attribute 'wikidata' Is Not Allowed To Appear In Element 'entry'., Line '3', Column '202'.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '17', Column '227'.
+```
+These should be URLs or Pages or ID.
+
 ## funders
+### validation 2020-09-15
+```
+Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '2', Column '131'
+```
+The schema requires a `<desc>` element.
+
+### PMR comments
+I added a temporary `desc` element and got:
+```
+The XML document is valid.
+```
+BUT there are clear problems:
+```
+ <entry term="foundation" wikidataURL="Q157031" name="foundation" description="type of nonprofit organization" id="CM.funders.0"/>
+ <entry term="promotion foundation" wikidataURL="Q7927219" name="" id="CM.funders.1"/>
+```
+`wikidataURL` is only restricted to a `string`. This is actually `wikidataID`!!!
+ We can check this with stronger validation patterns.
 ## viruses
+### validation 2020-09-15
+### PMR comments
+
 ## test and trace
+### validation 2020-09-15
+### PMR comments
+
 ## zoonoses
+### validation 2020-09-15
+### PMR comments
+
 ## non-pharmaceutical interventions
+### validation 2020-09-15
+### PMR comments
 
 
 # XSD schema generation
