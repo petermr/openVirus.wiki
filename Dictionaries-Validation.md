@@ -153,12 +153,18 @@ Cvc-complex-type.3.2.2: Attribute '_pP828_hasCause' Is Not Allowed To Appear In 
 This is a new attribute and I have added it and will commit shortly. I will change the name to `_p828_hasCause`. I'll also edit your dictionary
 #### matching tags
 You are missing a `</synonym>` . This suggests the file was hand-edited - it's very easy for these sorts of errors, which is why we should try to use software where possible.
+*Your dictionary now validates *
 
 
 ## non-pharmaceutical interventions
 ### validation 2020-09-15
-### PMR comments
+```
+Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '2', Column '121'.
+Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '121'.
 
+```
+### PMR comments
+Same issues as in other dictionaries. See above.
 
 # XSD schema generation
 
