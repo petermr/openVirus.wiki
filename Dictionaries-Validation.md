@@ -158,7 +158,30 @@ Choose from the valid attributes
 
 *NOW VALIDATES BUT NEEDS WIKIPEDIA*
 
+## ===== non-pharmaceutical interventions =====
+### validation 2020-09-15
+```
+Cvc-pattern-valid: Value 'alternative Medicine ' Is Not Facet-valid With Respect To Pattern '[^/\s]+' For Type '#AnonType_wikipediaPageentrydictionary'., Line '4', Column '125'.
+Cvc-attribute.3: The Value 'alternative Medicine ' Of Attribute 'wikipediaPage' On Element 'entry' Is Not Valid With Respect To Its Type, '#AnonType_wikipediaPageentrydictionary'., Line '4', Column '125'.
+Cvc-pattern-valid: Value 'cleanroom Suit' Is Not Facet-valid With Respect To Pattern '[^/\s]+' For Type '#AnonType_wikipediaPageentrydictionary'., Line '5', Column '104'.
+Cvc-attribute.3: The Value 'cleanroom Suit' Of Attribute 'wikipediaPage' On Element 'entry' Is Not Valid With Respect To Its Type, '#AnonType_wikipediaPageentrydictionary'., Line '5', Column '104'.
+```
+### PMR comments
+
+We now have:
+```
+Cvc-pattern-valid: Value 'alternative Medicine ' Is Not Facet-valid With Respect To Pattern '[^/\s]+' For Type '#AnonType_wikipediaPageentrydictionary'., Line '3', Column '125'.
+Cvc-attribute.3: The Value 'alternative Medicine ' Of Attribute 'wikipediaPage' On Element 'entry' Is Not Valid With Respect To Its Type, '#AnonType_wikipediaPageentrydictionary'., Line '3', Column '125'.
+```
+This is because the `wikipediaPage` attribute has spaces (and some are not correct anyway). Unfortunately you have to copy these by hand. So `https://en.wikipedia.org/wiki/Flattening_the_curve` => `wikipediaPage="Flattening_the_curve"` and `wikipediaURL="https://en.wikipedia.org/wiki/Flattening_the_curve"`
 ## ===== test and trace =====
+
+### validation 2020-09-15
+Now valid
+### PMR comments
+BUT Wikipedia entries with embedded spaces have been deleted and need re-entering with underscores, etc.
+
+## ===== virus =====
 
 ### validation 2020-09-15
 Now valid
@@ -189,22 +212,7 @@ This is a new attribute and I have added it and will commit shortly. I will chan
 You are missing a `</synonym>` . This suggests the file was hand-edited - it's very easy for these sorts of errors, which is why we should try to use software where possible.
 *Your dictionary now validates *
 
-## ===== non-pharmaceutical interventions =====
-### validation 2020-09-15
-```
-Cvc-pattern-valid: Value 'alternative Medicine ' Is Not Facet-valid With Respect To Pattern '[^/\s]+' For Type '#AnonType_wikipediaPageentrydictionary'., Line '4', Column '125'.
-Cvc-attribute.3: The Value 'alternative Medicine ' Of Attribute 'wikipediaPage' On Element 'entry' Is Not Valid With Respect To Its Type, '#AnonType_wikipediaPageentrydictionary'., Line '4', Column '125'.
-Cvc-pattern-valid: Value 'cleanroom Suit' Is Not Facet-valid With Respect To Pattern '[^/\s]+' For Type '#AnonType_wikipediaPageentrydictionary'., Line '5', Column '104'.
-Cvc-attribute.3: The Value 'cleanroom Suit' Of Attribute 'wikipediaPage' On Element 'entry' Is Not Valid With Respect To Its Type, '#AnonType_wikipediaPageentrydictionary'., Line '5', Column '104'.
-```
-### PMR comments
 
-We now have:
-```
-Cvc-pattern-valid: Value 'alternative Medicine ' Is Not Facet-valid With Respect To Pattern '[^/\s]+' For Type '#AnonType_wikipediaPageentrydictionary'., Line '3', Column '125'.
-Cvc-attribute.3: The Value 'alternative Medicine ' Of Attribute 'wikipediaPage' On Element 'entry' Is Not Valid With Respect To Its Type, '#AnonType_wikipediaPageentrydictionary'., Line '3', Column '125'.
-```
-This is because the `wikipediaPage` attribute has spaces (and some are not correct anyway). Unfortunately you have to copy these by hand. So `https://en.wikipedia.org/wiki/Flattening_the_curve` => `wikipediaPage="Flattening_the_curve"` and `wikipediaURL="https://en.wikipedia.org/wiki/Flattening_the_curve"`
 
 # XSD schema generation
 
