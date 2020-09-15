@@ -16,7 +16,7 @@ the content.
 * are there syntax or encoding problems?
 * are there multilingual entries?
 
-## country 
+## ===== country ===== 
 
 ### overview
 
@@ -36,7 +36,7 @@ The XML document is valid.
 ```
 
 
-## disease 
+## ===== disease ===== 
 ### validation 2020-09-15
 ```
 Cvc-complex-type.3.2.2: Attribute 'Tamil' Is Not Allowed To Appear In Element 'entry'., Line '8', Column '465'.
@@ -86,8 +86,17 @@ This should be translated to include the wikidata identifier for the property
 ```
 <entry _p494_icd10="F25" ...
 ```
+### PMR syntax validation
+*I HAVE NOT YET TACKLED THE LANGUAGE ATTRIBUTES*
 
-## drugs
+* when SPARQL cannot find a language equivalent it puts in the Wikidata ID. so I remove them with the regex
+```
+(Hindi|Tamil|Urdu)="Q\d+" => ""
+```
+
+
+## ===== drug =====
+
 ### validation 2020-09-15
 ### PMR comments
 #### wikidata properties
