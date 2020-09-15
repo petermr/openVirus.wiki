@@ -30,6 +30,55 @@ the content.
 
 
 ## disease 
+### validation 2020-09-15
+```
+Cvc-complex-type.3.2.2: Attribute 'Tamil' Is Not Allowed To Appear In Element 'entry'., Line '8', Column '465'.
+Cvc-complex-type.3.2.2: Attribute 'Urdu' Is Not Allowed To Appear In Element 'entry'., Line '8', Column '465'.
+Cvc-complex-type.3.2.2: Attribute 'altLabel' Is Not Allowed To Appear In Element 'entry'., Line '8', Column '465'.
+Cvc-complex-type.3.2.2: Attribute 'Hindi' Is Not Allowed To Appear In Element 'entry'., Line '13', Column '465'.
+Cvc-complex-type.3.2.2: Attribute 'Hindi_description' Is Not Allowed To Appear In Element 'entry'., Line '13', Column '465'.
+Cvc-complex-type.3.2.2: Attribute 'ICD-10_code' Is Not Allowed To Appear In Element 'entry'., Line '13', Column '465'.
+### PMR comments
+#### language attributes
+```
+Cvc-complex-type.3.2.2: Attribute 'Tamil' Is Not Allowed To Appear In Element 'entry'., Line '8', Column '465'.
+Cvc-complex-type.3.2.2: Attribute 'Urdu' Is Not Allowed To Appear In Element 'entry'., Line '8', Column '465'.
+Cvc-complex-type.3.2.2: Attribute 'Hindi' Is Not Allowed To Appear In Element 'entry'., Line '13', Column '465'.
+```
+These need code to resolve. PMR will do this. see below for `<synonym xml:lang="hi">`
+#### altLabel
+```
+Cvc-complex-type.3.2.2: Attribute 'altLabel' Is Not Allowed To Appear In Element 'entry'., Line '8', Column '465'.
+```
+occurs in
+```
+altLabel="mental or behavioural disorder, psychotic disorder, psychotic disorders"
+```
+This is not supported and should be transformed to synonyms (which has been done, so simply omit).
+
+#### description in non-EN
+
+```
+Cvc-complex-type.3.2.2: Attribute 'Hindi_description' Is Not Allowed To Appear In Element 'entry'., Line '18', Column '465'.
+```
+I need to think about this. It is VERY useful and should probably become a new child element:
+```
+<entry ...>
+  <description xml:lang="hi">सचीज़ोफ्रेनिया के बारे में मेरा विचार</description>
+  <synonym xml:lang="hi">मनोविक्षिप्ति</synonym>
+</entry>
+```
+is probably best at this stage
+
+#### wikidata properties
+```
+Cvc-complex-type.3.2.2: Attribute 'ICD-10_code' Is Not Allowed To Appear In Element 'entry'., Line '13', Column '465'.#### 
+```
+This should be translated to include the wikidata identifier for the property
+```
+<entry _p494_icd10="F25" ...
+```
+
 ## drugs
 ## funders
 ## viruses
