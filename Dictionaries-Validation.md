@@ -170,7 +170,7 @@ Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Elemen
 ### PMR comments
 Very similar to previous validations. `<desc>` must be present one or more times. `wikidata` and `wikipedia` were old approaches
 
-## zoonoses
+## ===== zoonoses =====
 ### validation 2020-09-15
 ```
 Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '5', Column '56'.
@@ -194,17 +194,16 @@ You are missing a `</synonym>` . This suggests the file was hand-edited - it's v
 *Your dictionary now validates *
 
 
-## non-pharmaceutical interventions
+## ===== non-pharmaceutical interventions =====
 ### validation 2020-09-15
 ```
-Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '2', Column '121'.
-Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Element 'entry'., Line '2', Column '121'.
-
+Cvc-pattern-valid: Value 'alternative Medicine ' Is Not Facet-valid With Respect To Pattern '[^/\s]+' For Type '#AnonType_wikipediaPageentrydictionary'., Line '4', Column '125'.
+Cvc-attribute.3: The Value 'alternative Medicine ' Of Attribute 'wikipediaPage' On Element 'entry' Is Not Valid With Respect To Its Type, '#AnonType_wikipediaPageentrydictionary'., Line '4', Column '125'.
+Cvc-pattern-valid: Value 'cleanroom Suit' Is Not Facet-valid With Respect To Pattern '[^/\s]+' For Type '#AnonType_wikipediaPageentrydictionary'., Line '5', Column '104'.
+Cvc-attribute.3: The Value 'cleanroom Suit' Of Attribute 'wikipediaPage' On Element 'entry' Is Not Valid With Respect To Its Type, '#AnonType_wikipediaPageentrydictionary'., Line '5', Column '104'.
 ```
 ### PMR comments
-Same issues as in other dictionaries. See above.
-Latest:
-I have edited the `wikipedia` etc. 
+
 We now have:
 ```
 Cvc-pattern-valid: Value 'alternative Medicine ' Is Not Facet-valid With Respect To Pattern '[^/\s]+' For Type '#AnonType_wikipediaPageentrydictionary'., Line '3', Column '125'.
