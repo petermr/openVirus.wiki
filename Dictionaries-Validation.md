@@ -134,7 +134,7 @@ Cvc-complex-type.3.2.2: Attribute 'wikipedia' Is Not Allowed To Appear In Elemen
 ```
 These should be URLs or Pages or ID.
 
-## funders
+## ===== funders =====
 ### validation 2020-09-15
 ```
 Cvc-complex-type.2.4.a: Invalid Content Was Found Starting With Element 'entry'. One Of '{desc}' Is Expected., Line '2', Column '131'
@@ -192,7 +192,6 @@ This is a new attribute and I have added it and will commit shortly. I will chan
 #### matching tags
 You are missing a `</synonym>` . This suggests the file was hand-edited - it's very easy for these sorts of errors, which is why we should try to use software where possible.
 *Your dictionary now validates *
-
 
 ## ===== non-pharmaceutical interventions =====
 ### validation 2020-09-15
