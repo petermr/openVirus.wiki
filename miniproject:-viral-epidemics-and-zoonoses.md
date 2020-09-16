@@ -35,9 +35,9 @@ _This Mini Project is set to find, How and which zoonotic diseases lead to the V
 
 * Using [ami search](https://github.com/petermr/openVirus/wiki/ami-search) to create DataTables and [ami section](https://github.com/petermr/openVirus/wiki/ami:section) for sectioning the 950 articles.🟩`FINISHED`
 
-* Create a dictionary, specifically related to the Mini Project.🟪`IN PROGRESS`
+* Create a dictionary, specifically related to the Mini Project.🟩`FINISHED`
 
-* Sectioning the papers on the basis of the diseases related to animals.🟨 `STARTED`
+* Sectioning the papers on the basis of the diseases related to animals.🟪`IN PROGRESS`
 
 * Use relevant _machine learning techniques_ for the classification of data based on whether the papers are related to viral epidemics and the which Viral Zoonotic Disease were reported.🟨 `STARTED`
 
@@ -143,7 +143,9 @@ pre-required: Github Desktop (install from [here](https://desktop.github.com) an
 
 2. The Dictionary created using `SPARQL` had descriptions, links, some synonyms, labels and ids. However, the rendered results were _Scientific Articles and Journals _.This need refining as we want the ids which is on Zoonotic diseases/viruses.
 
-As **PMR suggested** this zoonotic disease dictionary has to be done _manually_. This work _is in progress_.
+As **PMR suggested** this zoonotic disease dictionary has to be done _manually_. 
+
+Link for the manually Made Dictionary - https://github.com/petermr/openVirus/blob/master/dictionaries/zoonoses/zoonosis.xml
 
 ## Software Used:
 
