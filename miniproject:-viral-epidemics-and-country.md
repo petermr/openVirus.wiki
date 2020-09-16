@@ -272,6 +272,15 @@ This may be used for manual classification of all papers.
 
 * [Final Data File]( https://github.com/petermr/openVirus/blob/master/Machine_Learning/data_file_final.csv)
 
+##  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Update 8:`
+16/09/2020
+
+1. Finalized the country dictionary ([MORE DETAILS](https://github.com/petermr/openVirus/blob/master/dictionaries/country/country_dict.md))
+2. Ran ami search on the dictionary `ami -p ami_12_08_2020/corpus_950 search --dictionary ami_12_08_2020/amidict10/country.xml`
+3. Ran ami search of two dictionaries (country and diseases) `ami -p ami_12_08_2020/corpus_950 search --dictionary ami_12_08_2020/amidict10/country.xml`
+4. Validated the country dictionary 
+5. Started working on Machine Learning (NLP) in Jupyter Notebook
+
 ***
 ***
 
