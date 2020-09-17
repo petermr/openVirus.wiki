@@ -41,3 +41,7 @@ java.lang.NullPointerException
 ......
 ```
 ***
+
+Thanks! This looks like a software BUG! I will look at it immediately.
+
+
