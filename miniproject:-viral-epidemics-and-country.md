@@ -16,7 +16,7 @@ Pooja Pareek
 5.	Test sectioning on `epidemic50noCov/` to extract only those modules where the information about countries is most likely to be present. Annotation with dictionaries to create ami dataTables shall also be done. ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
 5.	For ML techniques this shall be split into training, validation and test sets. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
 6.	Use relevant machine learning techniques for the classification of data based on whether the papers are related to viral epidemics and the countries where the viral epidemics were reported. This shall primarily be done using Python. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
-7.	The model shall be validated using the accuracy obtained when testing it upon the test data.  ![#f0b215](https://via.placeholder.com/15/f03c15/000000?text=+)`NOT STARTED`
+7.	The model shall be validated using the accuracy obtained when testing it upon the test data.  ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `STARTED` 
 
 **outcomes**
 1. Development of relevant spreadsheets as well as graphs with regards to the countries where the viral epidemics were reported and their respective frequencies. 
