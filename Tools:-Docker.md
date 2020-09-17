@@ -17,6 +17,15 @@ Wrapping complex programs and environment for distribution. Currently aimed at
 ## installation of Docker
 * ?Follow instructions on: https://www.docker.com/?
 
+## Platform problems
+### Windows Home
+Problems have been reported on this, but not on Windows Pro
+
+
+## Docker Mentors
+* Anugrah?
+* 
+
 ## installation of container
 * We can set up [Docker Hub Automated Builds](https://docs.docker.com/docker-hub/builds/) to make it easy to save, distribute and install the container images.
 * Any version or platform concerns?
