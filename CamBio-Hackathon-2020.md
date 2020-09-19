@@ -1,6 +1,6 @@
 # Cambridge Bioinformatics Hackathon 2020
 
-openVirus team welcomes you to the Hackathon! Run jointly by ContentMine and NIPGR, [openVirus](https://github.com/petermr/openVirus/wiki) is a collection of tools to generate knowledge from open Scientific literature. 
+openVirus team welcomes you to the Hackathon! Run jointly by ContentMine(Dr. Peter Murray-Rust) and NIPGR(Dr. Gita Yadav), [openVirus](https://github.com/petermr/openVirus/wiki) is a collection of tools to generate knowledge from open Scientific literature. 
 
 To begin with, let’s try to understand what it means to extract knowledge from literature and why it’s important:   
 Roughly, one Million articles get published each year(in the biomedical field alone). Imagine having to read so many articles to make sense out of it. Seems impossible for one person to do it all, doesn’t it? That’s where software tools like `getpapers`, `ami` that we are developing, come into the picture. These tools can help us make sense from the vastness that exists without having to read all the papers individually i.e., to extract knowledge from the distributed scientific literature and develop useful inferences. [(More information here)](https://github.com/petermr/openVirus/blob/master/outreach/OpenVirus_18.pptx)
