@@ -20,7 +20,7 @@ If you find the project interesting and want to know more, here is a schematic o
 
 
 ## What have we accomplished so far?
-All the interns are currently working on their mini-projects and it’s surprising how much they were able to achieve in such a small time-frame. We have created our dictionaries and built mini-corpora. The table below summarises our work thus far:
+All the interns are currently working on their mini-projects and we have been able to achieve a lot in a small time-frame. We have created our dictionaries and mini-corpora(_needs some work here_). The table below summarises our work thus far:
 |Owner    |Mini-Project  |Dictionary  |
 |---      |---           |---         |
 |         |              |            |
@@ -60,7 +60,7 @@ After having a brief overview of the project, it’s time that you get started w
 
 
 
-## How to take the Project Further?
+## How to take this Project Further?
 (_this section needs more work_)
 
 
