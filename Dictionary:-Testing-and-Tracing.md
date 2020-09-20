@@ -7,9 +7,9 @@ Vanisha Arora
 ### Find here : 
 https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/testTrace.xml
 
-## Source : Created by hand.
+## Method: Created by hand.
 
-### CREATION:
+### Steps of creation:
 *  A list of terminology of various test and tracing related terms were created manually in a txt file in notepad.
 * The terms searched through Wikipedia and some research papers (Snowballing).
 * The following command was given in the command prompt:
