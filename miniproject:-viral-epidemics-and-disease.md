@@ -3,7 +3,7 @@
 ## owner: 
 Priya
 ## collaborators:
-Dheeraj kumar
+Dheeraj Kumar
 
 ## miniproject summary
 #### proposed activities
@@ -48,6 +48,7 @@ Dheeraj kumar
 5. for `ami section` - https://github.com/petermr/openVirus/wiki/ami:section
 6. for `SPARQL` - https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL
 7. 950 articles corpus `disease` at - https://github.com/petermr/openVirus/tree/master/miniproject/disease
+8. for ML technique `jupyter notebook` is used - https://github.com/petermr/openVirus/wiki/Jupyter-Notebooks#data-preparation-for-ml
 
 * * *
 
@@ -64,8 +65,8 @@ In this mini project, we will be able to find diseases with the help of `disease
 * It's source is ICD-10(by WHO) and Wikidata and it was created using ami.
 #### Corpus 950
 * This is a group of articles which is based on viral epidemics and diseases. These articles contain information regarding diseases which are to be simplified.
-* This is a group of 950 articles that have been downloaded from EuPMC via getpapers.
-#### Eupmc
+* This is a group of 950 articles that have been downloaded from EPMC via getpapers.
+#### EPMC
 This is a Pub Med Central website with a lot of scientific research knowledge articles. We are analyzing some of these articles for our mini-project, which are downloaded using getpapers.
 ### Tools
 #### getpapers
@@ -74,7 +75,7 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 #### ami
 * It is also a ContentMine software. It is used in creating a dictionary. It is useful for searching particular diseases' words that are updated in dictionary, sectioning downloaded articles and gathering information from them.
 * Like in this, we have created a dictionary of disease.
-#### WIKIDATA SPARQL
+#### Wikidata SPARQL
 * the online query service by wikidata it's include everything whatever you want.
 * In this mini project we should have ICD-10 code for Disease.
 * And wanted the result in different languages.
@@ -83,22 +84,22 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 
 ### Work done ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) 
 * I have read about getpapers and EuPMC and also I have read about advanced search in EuPMC and Reading its articles too.
-* I am reading wikidata and learning how to update the dictionary.
-* We have also updated the Dictionary with the help of Wikidata Query with the ICD-10 code and also Language variant.
-* So far I have manually classified 354 articles in True Positive and False Positive.
+* I read wikidata and learned to update the dictionary.
+* Also updated the Dictionary with the help of Wikidata Query with the ICD-10 codes.
+* So far I have manually classified some articles as True and False Positives.
+* Created a SPARQL query for multilingual `disease` dictionary.
 
 ### My goal   ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+)
-* As we said that if diseases are known, then we can give medicines accordingly.  Therefore, our main goal will be to find out the names of diseases that co-occur during viral epidemics.
-* Also to create a `disease` dictionary in Hindi.
-* Now we have to manually classifications of the articles into true positive and false positive.
+* As said that if diseases are known, then we can give medicines accordingly.  Therefore, our main goal will be to find out the names of diseases that co-occur during viral epidemics and work accordingly.
+* Now have to manually classify all the articles into true positive and false positive.
 
 * * *
 
 * * *
 
-## Blocking ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) 
+## Challenging ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) 
 1. Learning `KNIME` for workflow and analytics.
-2. Learning `Keras` to use in binary classification.
+2. Learning `Keras` and Python code in `Jupyter Notebook` to use in binary classification.
 
 ## Issue Rectification ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+)
 ### Splitting 950 corpus for `ami search`
