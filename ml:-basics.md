@@ -84,4 +84,4 @@ In order to run the machine learning model, proper data preparation is necessary
 * Jupyter Notebook was used to run a smoke test for binary classification
 * Further improvements in the code are being attempted
 
-**[Code File](https://github.com/petermr/openVirus/blob/master/Machine_Learning/Binary_Classification)**
+**[Code File](https://github.com/petermr/openVirus/blob/master/Machine_Learning/Binary_Classification.ipynb)**
