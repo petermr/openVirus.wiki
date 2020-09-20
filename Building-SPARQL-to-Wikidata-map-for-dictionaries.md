@@ -44,4 +44,6 @@ java.lang.NullPointerException
 
 Thanks! This looks like a software BUG! I will look at it immediately.
 
+-Bug fixed, output obtained is at: https://github.com/petermr/openVirus/blob/master/dictionaries/funders/sparql2ami/funder.xml
+
 
