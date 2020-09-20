@@ -6,6 +6,7 @@ Priya
 Dheeraj Kumar
 
 ## miniproject summary
+Please read the [INITIAL SUMMARY](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-disease#initial-summary) section first, if you have any difficulties in this section.
 #### proposed activities
 * Use the communal corpus `epidemic50noCov` consisting of 50 articles. ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) `CREATED`
 * Scrutinizing the 50 articles to know the true positives and false positives, that is, whether the articles are about viral epidemic or not. ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) `FINISHED`
@@ -29,26 +30,38 @@ Dheeraj Kumar
 * Later a corpus of 950 articles created in `disease` corpus, using the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o disease -f disease/log.txt -k 950 -x -p`, will be used.
 
 ## dictionaries
-* Disease (Details at https://github.com/petermr/openVirus/wiki/Dictionary:-Diseases)
+* Disease [[Details](https://github.com/petermr/openVirus/wiki/Dictionary:-Diseases)]
+* [Valid Disease Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/disease.xml) [[Details](https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_dict.md#valid-dictionary)- Please refer the previous sections for better understanding.]
 
 ## software
-* `getpapers` to create the corpus of 950 articles from `EuPMC`.
+* `getpapers` to create the corpus of 950 articles from `EPMC`.
 * `AMI` for creating DataTables, creating and using dictionaries, sectioning.
 * `SPARQL` for creating dictionaries.
 * `KNIME` for workflow and analytics. 
-* `keras` for binary classification.
+* `keras`, `Jupyter Notebook` [*Python*] for binary classification.
 
 ## constraints
 
 ## Respective pages ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+)
 1. 50 articles corpus `epidemic50noCov` at - https://github.com/petermr/openVirus/tree/master/miniproject/epidemic50noCov
-2. for `getpapers` - https://github.com/petermr/openVirus/wiki/getpapers
-3. for installing & updating `ami` - https://github.com/petermr/openVirus/wiki/Tools:-ami3
-4. for `ami search` - https://github.com/petermr/openVirus/wiki/ami-search
-5. for `ami section` - https://github.com/petermr/openVirus/wiki/ami:section
-6. for `SPARQL` - https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL
-7. 950 articles corpus `disease` at - https://github.com/petermr/openVirus/tree/master/miniproject/disease
-8. for ML technique `jupyter notebook` is used - https://github.com/petermr/openVirus/wiki/Jupyter-Notebooks#data-preparation-for-ml
+
+2. 950 articles corpus `disease` at - https://github.com/petermr/openVirus/tree/master/miniproject/disease
+
+3. for `getpapers` - https://github.com/petermr/openVirus/wiki/getpapers
+
+4. for *installing* `ami` - https://github.com/petermr/ami3/wiki/ami-installation
+
+5. for *updating* `ami` - https://github.com/petermr/openVirus/wiki/Tools:-ami3#updating-ami3
+
+6. for `amidict`/dictionary *validation* - https://github.com/petermr/openVirus/wiki/Tools:-ami3#amidict-validation
+
+7. for `ami search` - https://github.com/petermr/openVirus/wiki/ami-search
+
+8. for `ami section` - https://github.com/petermr/openVirus/wiki/ami:section
+
+9. for `SPARQL` - https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL
+
+10. for ML technique `jupyter notebook` is used - https://github.com/petermr/openVirus/wiki/Jupyter-Notebooks#data-preparation-for-ml
 
 * * *
 
@@ -57,17 +70,17 @@ Dheeraj Kumar
 ## Initial Summary
 (by collaborator Dheeraj)
 ### The aim of the mini-project
-What is our aim first of all, that if we recognize diseases, then we will be able to give medicines for it.
-In this mini project, we will be able to find diseases with the help of `disease` dictionary in times of "viral epidemic" by using ContentMine software ( getpapers and ami)
+Our aim first of all, is that if we recognize diseases, then we will be able to give medicines for them.
+In this mini project, we will be able to find diseases with the help of `disease` dictionary (from open access articles) in accordance to "viral epidemic" by using ContentMine software(getpapers and ami).
 ### Resources
 #### Dictionary
 * The names of all diseases are updated in the dictionary of diseases which are helpful in searching particular diseases' words in the articles, just like the dictionary contains a store of words.
 * It's source is ICD-10(by WHO) and Wikidata and it was created using ami.
-#### Corpus 950
+#### Corpus 950 (disease)
 * This is a group of articles which is based on viral epidemics and diseases. These articles contain information regarding diseases which are to be simplified.
 * This is a group of 950 articles that have been downloaded from EPMC via getpapers.
 #### EPMC
-This is a Pub Med Central website with a lot of scientific research knowledge articles. We are analyzing some of these articles for our mini-project, which are downloaded using getpapers.
+This is a Pub Med Central website with a lot of scientific research knowledge articles. We are analyzing some of the open access articles from EPMC for our mini-project, which are downloaded using getpapers.
 ### Tools
 #### getpapers
 * It is a ContentMine software capable of downloading large number of articles from Eupmc.
@@ -75,17 +88,16 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 #### ami
 * It is also a ContentMine software. It is used in creating a dictionary. It is useful for searching particular diseases' words that are updated in dictionary, sectioning downloaded articles and gathering information from them.
 * Like in this, we have created a dictionary of disease.
-#### Wikidata SPARQL
-* the online query service by wikidata it's include everything whatever you want.
-* In this mini project we should have ICD-10 code for Disease.
-* And wanted the result in different languages.
-* And we received the following result.
+#### Wikidata `SPARQL`
+* The query service by wikidata. It has everything included from Wikipedia and even more.
+* In this mini project we needed ICD-10 code for Diseases and wanted the result in different languages.
+* We obtained primarily the following result.
 (https://w.wiki/ZCr)
 
 ### Work done ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) 
-* I have read about getpapers and EuPMC and also I have read about advanced search in EuPMC and Reading its articles too.
+* I have read about getpapers and EPMC and also I have read about advanced search in EPMC and reading its articles too.
 * I read wikidata and learned to update the dictionary.
-* Also updated the Dictionary with the help of Wikidata Query with the ICD-10 codes.
+* Also updated the Dictionary with the help of Wikidata Query Service with the ICD-10 codes.
 * So far I have manually classified some articles as True and False Positives.
 * Created a SPARQL query for multilingual `disease` dictionary.
 
@@ -106,6 +118,7 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 1. The 950 article corpus was large in size and hence using `ami search` popped the [OutOfMemoryError](https://github.com/petermr/openVirus/issues/73).
 2. Hence, the `disease` corpus (Cproject) was split into 4-parts consisting of 200-250 Ctrees.
 3. Then, `ami search` was used in each parts successfully, which created DataTables.
+4. The test details at https://github.com/petermr/openVirus/wiki/ami-search#running-ami-search-in-disease-dictionary
 ### `_cooccurence` folder
 1. Primarily in Windows `amisearch` created an empty `_cooccurence` folder.
 2. After debugging, AMI was [updated](https://github.com/petermr/openVirus/wiki/Tools:-ami3#updating-ami3) which gave the desired result in `_cooccurence` folder.
@@ -122,3 +135,11 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 See [this video](https://www.youtube.com/watch?v=Fk12ELJ9Bww) for other clarification.
 
 _NOTE_ : If already had cloned the repository, first **pull** the repo and then push the changes.
+
+### Using Valid dictionary for `ami search`
+1. The syntax used in above [ami search](https://github.com/petermr/openVirus/wiki/ami-search#running-ami-search-in-disease-dictionary) used the `in-build disease` dictionary.
+2. To use the [Valid Disease Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/disease.xml), the whole path must be specified in the syntax as follows:
+```
+ami -p <project> search --dictionary openVirus/cambiohack2020/dictionaries/disease.xml
+```
+*NOTE* : `<project>` must be **replaced** by the **name of your project**.
