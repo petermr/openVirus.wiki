@@ -5,7 +5,7 @@ openVirus team welcomes you to the Hackathon! Run jointly by ContentMine(Dr. Pet
 To begin with, let’s try to understand what it means to extract knowledge from literature and why it’s important:   
 Roughly, one Million articles get published each year(in the biomedical field alone). Imagine having to read so many articles to make sense out of it. Seems impossible for one person to do it all, doesn’t it? That’s where software tools like `getpapers`, `ami` that we are developing, come into the picture. These tools can help us make sense from the vastness that exists without having to read all the papers individually i.e., to extract knowledge from the distributed scientific literature and develop useful inferences. [(More information here)](https://github.com/petermr/openVirus/blob/master/outreach/OpenVirus_18.pptx)
 
-We are currently working on viral epidemics(not just COVID -19). **We aim to develop a toolkit that anybody who wants to ask their questions and search the literature to find answers on their own.** [(click here to know more)](https://github.com/petermr/openVirus/wiki/What-is-openVirus%3F-(OpenPublishingTalk))
+We are currently working on viral epidemics(not just COVID -19). **We aim to develop a toolkit that anybody who wants to ask their questions and search the literature to find answers on their own.** [(To know more, click here)](https://github.com/petermr/openVirus/wiki/What-is-openVirus%3F-(OpenPublishingTalk))
 
 The team mainly consists of young interns from all around the world and we are excited that we are going to be joined by more people from diverse backgrounds! Anybody from beginners to experts can join us and be a part of this amazing project! Don’t worry if you are new to programming. We know from experience that anybody can learn to use all the software pretty quickly. With perseverance, commitment and collaboration, we all can learn new exciting things and contribute towards extraction of knowledge from the literature. 
 
@@ -19,17 +19,18 @@ If you find the project interesting and want to know more, here is a schematic o
 
 
 
-## What have we accomplished so far?
-All the interns are currently working on their mini-projects and we have been able to achieve a lot in a small time-frame. We have created our dictionaries and mini-corpora(_needs some work here_). The table below summarises our work thus far:
-|Owner    |Mini-Project  |Dictionary  |
-|---      |---           |---         |
-|         |              |            |
-
-
-
-
-
-
+## What have we [accomplished](https://docs.google.com/spreadsheets/d/1DI3sJnLq7MntJElah-xD4crHVEF-gLpkAL_-Qp35qx0/edit#gid=0) so far?
+All the interns are currently working on their mini-projects and we have been able to achieve a lot in a small time-frame. We have created our dictionaries (using wikidata) and mini-corpora (using EUPMC)(_needs some work here_). The table below summarises our work thus far:
+|Owner and Collaborator of the Mini-projects    |[Mini-Project](https://github.com/petermr/openVirus/wiki/miniprojects)          |Dictionary  |
+|---                                            |---                   |---         |
+| Ambreen H, Pooja Pareek|[[miniproject: viral epidemics and country]] (What countries do viral epidemics occur in?)|[Country Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/country.xml)|
+|Priya, Dheeraj Kumar |[[miniproject: viral epidemics and disease ]] (What diseases co-occur with epidemics? Not necessarily causation) |[Disease Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/disease.xml) |
+|Pruthiv Rajan, Urja Biswas |[[miniproject: viral epidemics and drugs]] (What drugs are used during epidemics)   |[Drugs Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/drug.xml)            |
+|Vaishali Arora, Simranleen Singh  |[[miniproject: viral epidemics and funders]] (Which funders support research on viral epidemics?)   |[Funders Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/funder.xml)            |
+|Charles Li|[[miniproject: viral epidemics and non pharmaceutical interventions]] (What non-pharma interventions are used during epidemics? )|[NPI Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/npi.xml) |
+|Kareena Singh, Jitu Ram Bhargav   |[[miniproject: viral epidemics and viruses]] (What are the main viruses causing epidemics)|[Virus Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/virus.xml)|
+|Sana Saifi     |[[miniproject: viral epidemics and zoonoses ]] (what is the role of zoonosis i.e.,animal hosts?)|[Zoonosis Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/zoonosis.xml)            |
+|Vanisha Arora, Om Prakash|[[Miniproject:Testing and tracing in viral epidemics]] (Who reports Test and Trace strategies)|[Testing and Tracing Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/testTrace.xml)|
 
 You can either use these dictionaries, mini-corpus for your project, or you can make your own(more info about that in How to Get Started section)
 
@@ -38,6 +39,8 @@ You can either use these dictionaries, mini-corpus for your project, or you can 
 * 
 * 
 (_needs more work_)
+
+***
 
 
 
