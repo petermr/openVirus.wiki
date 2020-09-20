@@ -1,6 +1,6 @@
 # Cambridge Bioinformatics Hackathon 2020
 
-openVirus team welcomes you to the Hackathon! Run jointly by ContentMine(Dr. Peter Murray-Rust) and NIPGR(Dr. Gita Yadav), [openVirus](https://github.com/petermr/openVirus/wiki) is a collection of tools to generate knowledge from open Scientific literature. 
+openVirus team welcomes you to the Hackathon! Jointly run by ContentMine(Dr. Peter Murray-Rust) and NIPGR(Dr. Gita Yadav), [openVirus](https://github.com/petermr/openVirus/wiki) is a collection of tools to generate knowledge from open Scientific literature. 
 
 To begin with, let’s try to understand what it means to extract knowledge from literature and why it’s important:   
 Roughly, one Million articles get published each year(in the biomedical field alone). Imagine having to read so many articles to make sense out of it. Seems impossible for one person to do it all, doesn’t it? That’s where software tools like `getpapers`, `ami` that we are developing, come into the picture. These tools can help us make sense from the vastness that exists without having to read all the papers individually i.e., to extract knowledge from the distributed scientific literature and develop useful inferences. [(More information here)](https://github.com/petermr/openVirus/blob/master/outreach/OpenVirus_18.pptx)
@@ -11,8 +11,7 @@ The team mainly consists of young interns from all around the world and we are e
 
 ## How are we doing it?
 If you find the project interesting and want to know more, here is a schematic overview:
-
-(_This section needs more work. Maybe we can add a schematic representation?_)
+![Schematic diagram of the project's workflow](https://user-images.githubusercontent.com/70576776/93708222-20899900-fb52-11ea-8ea4-e5942dd9f916.jpg)
 
 
 
@@ -20,7 +19,7 @@ If you find the project interesting and want to know more, here is a schematic o
 
 
 ## What have we [accomplished](https://docs.google.com/spreadsheets/d/1DI3sJnLq7MntJElah-xD4crHVEF-gLpkAL_-Qp35qx0/edit#gid=0) so far?
-All the interns are currently working on their mini-projects and we have been able to achieve a lot in a small time-frame. We have created our dictionaries (using wikidata) and mini-corpora (using EUPMC)(_needs some work here_). The table below summarises our work thus far:
+All the interns are currently working on their mini-projects and we have been able to achieve a lot in a small time-frame. We have created our dictionaries (using wiki data) and mini-corpora (using EUPMC)(_needs some work here_). The table below summarises our work thus far:
 |Owner and Collaborator of the Mini-projects    |[Mini-Project](https://github.com/petermr/openVirus/wiki/miniprojects)          |Dictionary  |
 |---                                            |---                   |---         |
 | Ambreen H, Pooja Pareek|[[miniproject: viral epidemics and country]] (What countries do viral epidemics occur in?)|[Country Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/country.xml)|
@@ -49,6 +48,8 @@ You can either use these dictionaries, mini-corpus for your project, or you can 
 
 ## How to get started?
 After having a brief overview of the project, it’s time that you get started with your own mini-project. It can be a bit overwhelming at the beginning. So, here are step-by-step instructions on how to get started.
+
+* [Materials for the Hackathon](https://github.com/petermr/openVirus/tree/master/cambiohack2020)
 
 (_Relevant links will be added here_)
 
