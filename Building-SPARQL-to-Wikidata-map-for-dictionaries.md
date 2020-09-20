@@ -12,7 +12,7 @@
 To convert SPARQL output to ami dict format, I used the following command:
 
 ```
-amidict -vv --dictionary funder --directory mydictionaries --input funder.sparql.xml create --informat wikisparqlxml --sparqlmap wikidataID=Funder,wikidataURL=Funder,term=FunderLabel,name=FunderLabel,_country=CountryLabel,_crossrefid=crossrefid,description=FunderDescription,wikipediaPage=Funder,wikipediaURL=wikipedia
+amidict -vv --dictionary funder --directory mydictionaries --input funder.sparql.xml create --informat wikisparqlxml --sparqlmap wikidataID=Funder,wikidataURL=Funder,term=FunderLabel,name=FunderLabel,country=CountryLabel,crossrefid=crossrefid,description=FunderDescription,wikipediaPage=Funder,wikipediaURL=wikipedia
 ```
 
 ***
@@ -27,11 +27,11 @@ The few initials of my command after running for approx. 30 seconds, are as foll
 dictionaryName: funder
 {Funder=[wikidataID, wikidataURL, wikipediaPage], crossrefid=[_crossrefid], FunderLabel=[term, name], FunderDescription=[description], CountryLabel=[_country], wikipedia=[wikipediaURL]}
 sparqlVariables [Funder, FunderLabel, FunderDescription, Country, CountryLabel, instanceofLabel, crossrefid, wikipedia]
-sparqlNameByAmiName: {_country=CountryLabel, wikidataID=Funder, name=FunderLabel, description=FunderDescription, term=FunderLabel, wikidataURL=Funder, wikipediaPage=Funder, _crossrefid=crossrefid, wikipediaURL=wikipedia}
-amiNames [_country, wikidataID, name, description, term, wikidataURL, wikipediaPage, _crossrefid, wikipediaURL]
-WS>[_country, wikidataID, name, description, term, wikidataURL, wikipediaPage, _crossrefid, wikipediaURL]
-Personal ami name: _country
-Personal ami name: _crossrefid
+sparqlNameByAmiName: {country=CountryLabel, wikidataID=Funder, name=FunderLabel, description=FunderDescription, term=FunderLabel, wikidataURL=Funder, wikipediaPage=Funder, crossrefid=crossrefid, wikipediaURL=wikipedia}
+amiNames [_country, wikidataID, name, description, term, wikidataURL, wikipediaPage, crossrefid, wikipediaURL]
+WS>[_country, wikidataID, name, description, term, wikidataURL, wikipediaPage, crossrefid, wikipediaURL]
+Personal ami name: country
+Personal ami name: crossrefid
 [_country, _crossrefid, description, name, term, wikidataID, wikidataURL, wikipediaPage, wikipediaURL]
 search: [CountryLabel, Funder, FunderLabel, FunderDescription, FunderLabel, Funder, Funder, crossrefid, wikipedia]
 target: [Funder, FunderLabel, FunderDescription, Country, CountryLabel, instanceofLabel, crossrefid, wikipedia]
