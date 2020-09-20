@@ -170,21 +170,22 @@ Currently, not blocked on anything.
 
 **** Creating a Corpus of 250 papers.
  
-**** Dictionary for the Miniproject :
+**** Dictionary:
 
-  With wikidataIDs and URLs: 
+* With wikidataIDs and URLs: 
  https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/testTrace.xml
 
-With only names and terms:
+* With only names and terms:
  https://github.com/petermr/openVirus/blob/master/dictionaries/test/test_trace.xml
 
 **** `AMI` sectioning.
-Ami searching.
+
 **** `Ami` search: Results in the form of data tables.
-Multi dictionary search against a small corpus. The dictionaries Funders, drugs, test trace, diseases and country searched against a corpus. Got the data tables and cooccurence graphs.
 
-Dictionary validation.
+**** Multi dictionary search against a small corpus. The dictionaries Funders, drugs, test trace, diseases and country searched against a corpus. Got the data tables and cooccurence graphs.
 
+**** Dictionary validation.
 
 **** Corpus commit by PMR.
-Annotation of the 50 papers with 12 false positives and 38 true positives.
+
+**** Annotation of the 50 papers with 12 false positives and 38 true positives.
