@@ -78,7 +78,8 @@ In order to run the machine learning model, proper data preparation is necessary
 
 **[Code File](https://github.com/petermr/openVirus/blob/master/Machine_Learning/Data_clean_1)**
 
-
+### Smoke Test
+Jupyter was also used to run a smoke test for the Binary Classification using Machine Learning. [More Information](https://github.com/petermr/openVirus/wiki/ml:-basics#smoke_test)
 ***
 ***
 
