@@ -3,9 +3,12 @@ Priya
 ### Dictionary :
 Disease
 ### Find here :
-From SPARQL as `text file` - https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_new.xml
+[Valid Disease Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/disease.xml)
 
-From SPARQL as `xml file`
+Derived from SPARQL as
+* `text file` - https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_new.xml
+
+* `xml file`
 
 i) `synonym` dictionary - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_synonym.xml
 
@@ -23,9 +26,9 @@ From `Wikidata` using Wikidata Query Service (SPARQL).
 
 The `latest` and `multilingual` dictionary - From `ICD-10` and `SPARQL`.
 ### Need to be done : 
-To iterate synonyms in the `disease` dictionaries for getting accurate results.
+To iterate synonyms in the `disease` dictionaries for getting accurate results for `ami search`.
 ### Issues and doubts
-I have updated the synonym dictionary for `disease` at https://github.com/petermr/openVirus/blob/master/dictionaries/test/disease_synonym.xml. I look at a few pages and I got some questions with the `synonyms` created in the dictionary...
+I have updated the synonym dictionary for `disease` at https://github.com/petermr/openVirus/blob/master/dictionaries/test/disease_synonym.xml. I had a look at few pages and I got some questions with the `synonyms` created in the dictionary...
 1. The `synonyms` included some common words/letters/numbers like `2`, `Male`, `face`, `and neck`, `X`, `X-linked` and so on. If this dictionary was used in `ami search`, will it then create `DataTables` including these common words?
 2. I saw some words containing some special letters but they contain wikidata id or were mentioned in the synonym like `Uberkoten` (the correct special letters are not able to mention) has wikidata `Q332590`, `Chédiak` & `François` were mentioned in `synonyms`. Is that okay to be left or should be manualy removed?
 3. Some entry names contain the Wikidata id instead of names. The wikidata id `Q886810` & `Q1607642` contain `no entry name` but the id itself. Should I remove them manually?
@@ -36,7 +39,7 @@ I have updated the synonym dictionary for `disease` at https://github.com/peterm
 ### Preferring xml file
 #### `TEXT FILE` from SPARQL
 * Downloading as a csv document from SPARQL and converting into a text file does many changes in the diseases' names such as the symbols `-` and some `diacritics` were changed into some special characters like `â€“`,`Ã¼`. They were **manually rectified** and this took a lot of time. 
-* In the text document, **only the disease** name can be mentioned **not other attributes** like description, altLabels, etc. Only one disease name should be in one line. 
+* In the text document, **only the disease** name can be mentioned **not other attributes** like description, altLabels, etc. Only one disease name should be in one line. (The other few attributes need to be added along the syntax during dictionary creation and it still needs development.)
 #### `XML FILE` from SPARQL
-* Downloading as a xml file from SPARQL does **not need any manual rectification**. They can be used to create dictionaries directly using [similar syntax](https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_dict.md#from-sparql---the-latest-dictionary-with-icd-10-codes).
-* The **other attributes of diseases** (or any other dictionary) can be mentioned in the xml file and can be **converted into the dictionary easily**.
+* Downloading as a xml file from SPARQL does **not need any manual rectification**. They can be used to create dictionaries directly using [similar syntax](https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_dict.md#from-sparql---the-latest-dictionary-with-icd-10-codes)(though need some improvements in code and its day-by-day developing).
+* The **other attributes for disease** (or any other dictionary) can be mentioned in the xml file and can be **converted into the dictionary easily**.
