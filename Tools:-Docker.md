@@ -20,7 +20,12 @@ Wrapping complex programs and environment for distribution. Currently aimed at
 ## Platform problems
 ### Windows Home
 Problems have been reported on this, but not on Windows Pro
+The following hardware prerequisites are required to successfully run WSL 2 on Windows 10 Home:
+- 64 bit processor with Second Level Address Translation (SLAT)
+- 4GB system RAM
+- BIOS-level hardware virtualization support must be enabled in the BIOS settings. 
 
+If the system doesn't meet the said requirements, the workaround is to install [Docker Toolbox] (https://docs.docker.com/toolbox/toolbox_install_windows/) which may be a tad more complicated. 
 
 ## Docker Mentors
 * Anugrah?
