@@ -114,24 +114,8 @@ If it again ends with `BUILD FAILURE` error,
 
 ## AMIDICT VALIDATION
 
-* Now, for dictionary validation give the command `amidict --dictionary dictionarydir -v display --fields --validate`. This command can only be used after updating successfully,where `dictionarydir` is the `PARENT directory` of your dictionary file. The following output will be shown :
+(NEEDS TESTING)
 
-```
-Generic values (DictionaryDisplayTool)
-======================================
---teststring    : d    null
---wikilinks     : d [Lorg.contentmine.ami.tools.AbstractAMIDictTool$WikiLink;@1654521
---fields        : m    []
---files         : d    []
---maxEntries    : d     3
---remote        : d [https://github.com/petermr/dictionary]
---validate      : m    true
---help          : d    false
---version       : d    false
---dictionary    : d [dictionary]
---directory     : d    null
-Specific values (DictionaryDisplayTool)
-=======================================
-list all fields
-dictionaries from C:\Users\admin\ContentMine\dictionaries
-```
+* Now, for dictionary validation give the command `amidict --dictionary <dictionary> --directory C:\Users\openVirus\cambiohack2020\dictionaries display --validate`. 
+* `<dictionary>` is replaced by the `dictionary title` (such as country, disease) in accordance with the dictionary to be validated.
+* `directory` is the location of `PARENT directory` of your dictionary. 
