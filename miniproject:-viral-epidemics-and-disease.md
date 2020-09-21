@@ -84,7 +84,7 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 ### Tools
 #### getpapers
 * It is a ContentMine software capable of downloading large number of articles from Eupmc.
-* See https://github.com/petermr/openVirus/wiki/getpapers#use-of-getpapers-1 for using.
+* See https://github.com/petermr/openVirus/wiki/getpapers#use-of-getpapers for using.
 #### ami
 * It is also a ContentMine software. It is used in creating a dictionary. It is useful for searching particular diseases' words that are updated in dictionary, sectioning downloaded articles and gathering information from them.
 * Like in this, we have created a dictionary of disease.
