@@ -172,6 +172,8 @@ Lakshmi Devi Priya
 
 Windows 10
 
+For users using **macOS X or higher**, please refer [Tester 8](https://github.com/petermr/openVirus/wiki/getpapers#tester-8-zeyang-charles-li)'s documentation.
+
 ### Installation of node
 
 #### source of instruction
@@ -183,10 +185,11 @@ https://github.com/ContentMine/blob/master/README.md
 Successful
 
 #### test of installation
-Successful
-
-`C:\Users>node -v`
-`v12.16.3`
+By using the below syntax in command prompt, the test was successful.
+```
+C:\Users>node -v
+v12.16.3
+```
 
 ### Installation of getpapers
 
@@ -208,7 +211,7 @@ C:\Users>$ npm install --global getpapers
 operable program or batch file.
 ```
 
-* '$' is not a part of the command(it's UNIX prompt).
+* '$' is not a **part of the command(it's UNIX prompt)**.
 
 * So just try as
 
@@ -216,7 +219,7 @@ operable program or batch file.
 npm install --global getpapers
 ```
 
-* getpapers is installed.
+* getpapers was installed successfully.
 
 #### test of installation
 
@@ -226,9 +229,31 @@ Use
 C:\Users>getpapers --help
 ```
 
-* The command option used for getpapers are viewed.
+* The commands used for getpapers are viewed as below:
+```
+  Usage: getpapers [options]
 
-* Installed getpapers.
+  Options:
+
+    -h, --help                output usage information
+    -V, --version             output the version number
+    -q, --query <query>       search query (required)
+    -o, --outdir <path>       output directory (required - will be created if not found)
+    --api <name>              API to search [eupmc, crossref, ieee, arxiv] (default: eupmc)
+    -x, --xml                 download fulltext XMLs if available
+    -p, --pdf                 download fulltext PDFs if available
+    -s, --supp                download supplementary files if available
+    -t, --minedterms          download text-mined terms if available
+    -l, --loglevel <level>    amount of information to log (silent, verbose, info*, data, warn, error, or debug)
+    -a, --all                 search all papers, not just open access
+    -n, --noexecute           report how many results match the query, but don't actually download anything
+    -f, --logfile <filename>  save log to specified file in output directory as well as printing to terminal
+    -k, --limit <int>         limit the number of hits and downloads
+    --filter <filter object>  filter by key value pair, passed straight to the crossref api only
+    -r, --restart             restart file downloads after failure
+```
+
+* Successfully installed getpapers.
 
 
 # Use of getpapers
@@ -241,7 +266,7 @@ To search query on a *specified task*
 ##### use the following syntax
 
 ```
-getpapers -q <query> -n -k 100
+getpapers -q <query> -n -k <int>
 ```
 
 *-q, --query <query> : search query(required)*
@@ -253,14 +278,20 @@ For eg: for the query of `COVID-19`
 Use as
 
 ```
-getpapers -q COVID-19 -n -k <int>
+getpapers -q COVID-19 -n -k 100
 ```
 
 The results will be shown as below:
 
-https://drive.google.com/file/d/1DP0_xcjC5GMQ2CflM7TQUoyIO3J3MyCW/view?usp=drivesdk
+```
+info: Searching using eupmc API
+info: Running in no-execute mode, so nothing will be downloaded
+info: Found 68721 open access results
+warn: This version of getpapers wasn't built with this version of the EuPMC api in mind
+warn: getpapers EuPMCVersion: 5.3.2 vs. 6.4 reported by api
+```
 
-Output - Founds 46887 open acesss results. This much result cannot be downloaded, so the number of downloads should be limited.
+Output - Founds `68721` open acesss results. This much result cannot be downloaded, so the number of downloads should be limited.
 
 *-k, --limit <int> : limits the number of hits and downloads*
 
@@ -269,12 +300,10 @@ Output - Founds 46887 open acesss results. This much result cannot be downloaded
 ##### To download the files, use the following syntax
 
 ```
-getpapers -q <query> -k <int> -o <path> -x -p
+getpapers -q <query> -k <int> -o <Cproject> -x -p
 ```
 
-*-o, --outdir <path> : output directory(required - will be created if not found).*
-
-This command gives the path to the directory created in the system for the downloaded files.
+*-o, --outdir <path> : output directory(required - will be created if not found).* This is known as the **Cproject**. This command gives the path to the directory created in the system for the downloaded files.
 
 *-p, --pdf : downloads fulltext PDFs if available.*
 
@@ -286,14 +315,46 @@ Thus, for the query *COVID-19* the syntax
 getpapers -q COVID-19 -k 100 -o covid -x -p
 ```
 
-gives the result as follows.
+gives the result similar as follows:
 
-https://drive.google.com/file/d/1H5k8ZooTFD1dHnMOK6-eTxckc95iJ6lG/view?usp=drivesdk
+```
+info: Searching using eupmc API
+info: Found 68721 open access results
+warn: This version of getpapers wasn't built with this version of the EuPMC api in mind
+warn: getpapers EuPMCVersion: 5.3.2 vs. 6.4 reported by api
+info: Limiting to 100 hits
+Retrieving results [==============================] 100% (eta 0.0s)
+info: Done collecting results
+info: limiting hits
+info: Saving result metadata
+info: Full EUPMC result metadata written to eupmc_results.json
+info: Individual EUPMC result metadata records written
+info: Extracting fulltext HTML URL list (may not be available for all articles)
+info: Fulltext HTML URL list written to eupmc_fulltext_html_urls.txt
+warn: Article with pmcid "PMC7442033" was not Open Access (therefore no XML)
+warn: Article with doi "10.1101/2020.08.04.20168112 did not have a PMCID (therefore no XML)
+.
+.
+.
+info: Got XML URLs for 57 out of 100 results
+info: Downloading fulltext XML files
+Downloading files [==============================] 100% (57/57) [5.8s elapsed, eta 0.0]
+info: All downloads succeeded!
+warn: Article with pmcid "PMC7442033" had no fulltext PDF url
+.
+.
+.
+info: Downloading fulltext PDF files
+Downloading files [==============================] 100% (58/58) [29.6s elapsed, eta 0.0]
+info: All downloads succeeded!
+```
+The **downloaded `PMC` folders** are known as **Ctrees**. They contain `xml` and `pdf` files as their children.
 
 `.xml` files in the resultant folder are both machine-readable and human-readable.
 
-Expected 100 `.xml` files were downloaded.
-But only 76 `.pdf` files were downloaded.
+Here, only `57` `.xml` files were downloaded and only `58` `.pdf` files were downloaded. This result of outcome on `pdf` and `xml` files will change based on the query used in the syntax.
+
+
 
 ### Tester 3
 
