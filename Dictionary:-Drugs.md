@@ -54,5 +54,6 @@ Dictionary contains:
 * Molecular Alt Label
 * Molecular description
 * Wikipedia link  
+* Language : English,தமிழ்,हिन्दी,اردو,spanish,sanskrit 
 ***
 
