@@ -34,7 +34,7 @@ Please read the [INITIAL SUMMARY](https://github.com/petermr/openVirus/wiki/mini
 * [Valid Disease Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/disease.xml) [[Details](https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_dict.md#valid-dictionary)- Please refer the previous sections for better understanding.]
 
 ## software
-* `getpapers` to create the corpus of 950 articles from `EPMC`.
+* `getpapers` to create the corpus of 950 articles by downloading from `EPMC`.
 * `AMI` for creating DataTables, creating and using dictionaries, sectioning.
 * `SPARQL` for creating dictionaries.
 * `KNIME` for workflow and analytics. 
@@ -47,7 +47,7 @@ Please read the [INITIAL SUMMARY](https://github.com/petermr/openVirus/wiki/mini
 
 2. 950 articles corpus `disease` at - https://github.com/petermr/openVirus/tree/master/miniproject/disease
 
-3. for `getpapers` - https://github.com/petermr/openVirus/wiki/getpapers
+3. for `getpapers` - https://github.com/petermr/openVirus/wiki/getpapers#tester-2
 
 4. for *installing* `ami` - https://github.com/petermr/ami3/wiki/ami-installation
 
@@ -84,7 +84,7 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 ### Tools
 #### getpapers
 * It is a ContentMine software capable of downloading large number of articles from Eupmc.
-* See https://github.com/petermr/openVirus/wiki/getpapers for using.
+* See https://github.com/petermr/openVirus/wiki/getpapers#use-of-getpapers-1 for using.
 #### ami
 * It is also a ContentMine software. It is used in creating a dictionary. It is useful for searching particular diseases' words that are updated in dictionary, sectioning downloaded articles and gathering information from them.
 * Like in this, we have created a dictionary of disease.
