@@ -2,10 +2,22 @@
 Priya
 ### Dictionary :
 Disease
+### Overview : 
+This dictionary contains the `names of diseases` that commonly occur and the names of `co-occurring diseases` during any viral epidemic. By using this dictionary via `ami search` along with more dictionaries(if needed), will this be able to find comorbidity during viral epidemics? ([trying to reveal](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-disease))
+
+[Check out [this video](https://drive.google.com/file/d/1VIVwNEVEAu3dWGFy2MrARaUVYGkm-JyM/view) to use a `dictionary` via our new software `ami`!]
+### Source : 
+From `Wikidata` using Wikidata Query Service (SPARQL).
+
+The `latest` and `multilingual` dictionary - From `ICD-10` and `SPARQL`.
+### Creation : 
+The creation of these 4 `disease` dictionaries are mentioned at
+
+https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_dict.md
 ### Find here :
 [Valid Disease Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/disease.xml)
 
-Derived from SPARQL as
+Created dictionary derived from SPARQL as
 * `text file` - https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_new.xml
 
 * `xml file`
@@ -15,18 +27,11 @@ i) `synonym` dictionary - https://github.com/petermr/openVirus/blob/master/dicti
 ii) `latest` dictionary with `ICD-10 codes` - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_icd10.xml
 
 iii) `multilingual` dictionary of 3 languages - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_lang.xml
-### Creation : 
-The creation of these 4 `disease` dictionaries are mentioned at
-
-https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_dict.md
-### Overview : 
-This dictionary contains the `names of diseases` that commonly occur and the names of co-occuring diseases during a viral epidemic.
-### Source : 
-From `Wikidata` using Wikidata Query Service (SPARQL).
-
-The `latest` and `multilingual` dictionary - From `ICD-10` and `SPARQL`.
 ### Need to be done : 
-To iterate synonyms in the `disease` dictionaries for getting accurate results for `ami search`.
+To **iterate synonyms** in the `disease` dictionaries for getting accurate results for `ami search`.
+
+* * *
+
 ### Issues and doubts
 I have updated the synonym dictionary for `disease` at https://github.com/petermr/openVirus/blob/master/dictionaries/test/disease_synonym.xml. I had a look at few pages and I got some questions with the `synonyms` created in the dictionary...
 1. The `synonyms` included some common words/letters/numbers like `2`, `Male`, `face`, `and neck`, `X`, `X-linked` and so on. If this dictionary was used in `ami search`, will it then create `DataTables` including these common words?
