@@ -140,6 +140,6 @@ _NOTE_ : If already had cloned the repository, first **pull** the repo and then 
 1. The syntax used in above [ami search](https://github.com/petermr/openVirus/wiki/ami-search#running-ami-search-in-disease-dictionary) used the `in-build disease` dictionary.
 2. To use the [Valid Disease Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/disease.xml), the whole path must be specified in the syntax as follows:
 ```
-ami -p <project> search --dictionary openVirus/cambiohack2020/dictionaries/disease.xml
+ami -p <Cproject> search --dictionary openVirus/cambiohack2020/dictionaries/disease.xml
 ```
-*NOTE* : `<project>` must be **replaced** by the **name of your project**.
+*NOTE* : `<Cproject>` must be **replaced** by the **name of your Cproject**, the one that contain `Ctrees`.
