@@ -6,14 +6,33 @@ Creating Dictionary using SPARQL query
 1. Run SPARQL query using following command:
 
 `SELECT ?moleculeLabel ?formule ?picture ?molecule ?moleculeAltLabel ?moleculeDescription ?wikipedia
- WHERE {
-  ?molecule wdt:P31 wd:Q12140;
-    wdt:P274 ?formule;
-    wdt:P117 ?picture.
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en, de". }
-OPTIONAL { 				?wikipedia schema:about ?molecule .  				?wikipedia schema:inLanguage "en" . 				?wikipedia schema:isPartOf <https://en.wikipedia.org/> . } 
+ 
+WHERE {
+  
+
+?molecule wdt:P31 wd:Q12140;
+    
+
+wdt:P274 ?formule;
+    
+
+wdt:P117 ?picture.
+  
+
+SERVICE wikibase:label { bd:serviceParam wikibase:language "en, de". }
+
+
+OPTIONAL { 				?wikipedia schema:about ?molecule .  				?wikipedia schema:inLanguage "en" . 				
+
+?wikipedia schema:isPartOf <https://en.wikipedia.org/> . } 
+
+
  }
+
+
 ORDER BY (?moleculeLabel)
+
+
 LIMIT 10000`
 
 2. Downloaded the results from SPARQL endpoint.
