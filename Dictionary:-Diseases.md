@@ -3,7 +3,7 @@ Priya
 ### Dictionary :
 Disease
 ### Overview : 
-This dictionary contains the `names of diseases` that commonly occur and the names of `co-occurring diseases` during any viral epidemic. By using this dictionary via `ami search` along with more dictionaries(if needed), will this be able to find comorbidity during viral epidemics? ([trying to reveal](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-disease))
+This dictionary contains the `names of diseases` that commonly occur and the names of `co-occurring diseases` during any viral epidemic. By using this dictionary via `ami search` along with more dictionaries(if needed), will this be able to find comorbidity during viral epidemics? ([trying to explore](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-disease))
 
 [Check out [this video](https://drive.google.com/file/d/1VIVwNEVEAu3dWGFy2MrARaUVYGkm-JyM/view) to use a `dictionary` via our new software `ami`!]
 ### Source : 
