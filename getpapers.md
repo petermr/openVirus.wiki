@@ -168,9 +168,7 @@ If you get the following, then installation is successful.
 
 Lakshmi Devi Priya
 
-### Operating System
-
-Windows 10
+### Operating System : Windows 10
 
 For users using **macOS X or higher**, please refer [Tester 8](https://github.com/petermr/openVirus/wiki/getpapers#tester-8-zeyang-charles-li)'s documentation.
 
