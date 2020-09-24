@@ -149,6 +149,14 @@ Run `ami-search` on NPIcorpus2
 and " SXXP0003  Error reported by XML parser: Content is not allowed in prolog.
 java.lang.RuntimeException: cannot transform NPIcorpus2/PMC5959063/fulltext.xml"
 
+### 10/09/20 - 22/09/20 
+
+No updates due to illness.
+
+### 23/09/20
+
+run `ami-search` on 437 papers but the results only showed word counts for every word (not specific to my dictionary) 
+
 ## Current Tasks/Challenges
 
 Change PATH for ami without altering existing PATH of `MAVEN` and `git` ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) DONE
