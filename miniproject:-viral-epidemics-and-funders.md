@@ -1,6 +1,6 @@
 
 ***
-# What organizations fund research on viral epidemics?
+# What organizations fund research on viral epidemics? 
 
 
 
@@ -25,7 +25,8 @@ Simranleen Singh
 
 
 
-## Methodology:
+## Methodology: 📌
+
 * Using the communal corpus `Epidemic50noCov` on 50 articles.  🟩`DONE`
 
 * Subjecting them to binary Classification based on various parameters- related to viral epidemic or not, funders named or not and so on.  🟩`DONE`
@@ -47,7 +48,8 @@ Simranleen Singh
  
 
 
-## Corpora: 
+## Corpora: 📂
+
 * Initial Communal Corpus named `Epidemic50noCov `of 50 articles 
     (https://github.com/petermr/openVirus/tree/master/miniproject/epidemic50noCov)
 * Next, a new corpus of **950 articles** using the Dictionary funders.
