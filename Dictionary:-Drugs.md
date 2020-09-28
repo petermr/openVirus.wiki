@@ -5,7 +5,8 @@ Creating Dictionary using SPARQL query
 ##  Procedure
 1. Run SPARQL query using following command:
 
-`SELECT ?moleculeLabel ?formule ?picture ?molecule ?moleculeAltLabel ?moleculeDescription ?wikipedia
+```
+SELECT ?moleculeLabel ?formule ?picture ?molecule ?moleculeAltLabel ?moleculeDescription ?wikipedia
  
 WHERE {
   
@@ -33,7 +34,8 @@ OPTIONAL { 				?wikipedia schema:about ?molecule .  				?wikipedia schema:inLang
 ORDER BY (?moleculeLabel)
 
 
-LIMIT 10000`
+LIMIT 10000
+```
 
 2. Downloaded the results from SPARQL endpoint.
 
