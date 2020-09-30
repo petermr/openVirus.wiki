@@ -111,8 +111,9 @@ Simranleen Singh
 
 ```
 amidict -vv --dictionary disease --directory mydictionaries --input funder.sparql.xml create --informat wikisparqlxml --sparqlmap wikidataURL=Funder,term=FunderLabel,name=FunderLabel,country=CountryLabel,crossrefid=crossrefid,description=FunderDescription,wikipediaURL=wikipedia,wikidataURL=Funder --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*)) --synonyms=wikidataAltLabel
-Final dictionary: https://github.com/petermr/openVirus/blob/master/dictionaries/funders/sparql2ami/funder.xml
 ```
+Final dictionary: https://github.com/petermr/openVirus/blob/master/dictionaries/funders/sparql2ami/funder.xml
+
 
 ***
 
@@ -221,9 +222,10 @@ dictionaries from C:\Users\myPC\ContentMine\dictionaries
 
 ***
 
-## Blockers: None as of now.
-
-
+## Blockers: 🚫
+* The latest dictionary created at https://github.com/petermr/openVirus/blob/master/dictionaries/funders/sparql2ami/funder.xml is not valid as 
+  per the Schema.
+* Issue of ami search documented here: https://github.com/petermr/openVirus/issues/85
 
 ***
 
@@ -260,6 +262,9 @@ dictionaries from C:\Users\myPC\ContentMine\dictionaries
 * Maintaining the dictionary FUNDERS so that merging of the dictionaries could become easier
 
 ### BLOCKED:🟥
+* The latest dictionary created at https://github.com/petermr/openVirus/blob/master/dictionaries/funders/sparql2ami/funder.xml is not valid as 
+  per the Schema.
+* Issue of ami search documented here: https://github.com/petermr/openVirus/issues/85
 
 
 ### FINISHED:🟩
@@ -274,6 +279,7 @@ dictionaries from C:\Users\myPC\ContentMine\dictionaries
 * Dictionary validation using ami 
 * Classifying first 50 papers from corpus 950 into True and False positives
 * Smoke test on Jupyter Notebook
+* Jupyter Notebook to create dictionary from a text file of funders
 
 
 ***
@@ -307,7 +313,7 @@ Installing getpapers.
 ***
 
 ### Current work
-Currently i am maintaining the dictionary of funders manually till my issue get solved.
+Currently I am maintaining the dictionary of funders manually till my issue get solved.
 
 
                                    
