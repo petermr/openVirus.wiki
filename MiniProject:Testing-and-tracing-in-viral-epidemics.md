@@ -33,9 +33,9 @@ This miniproject is based on extracting information about testing and tracing do
 🟨   Creating dictionaries for the project using `AMI` . Searching for the test names for disease diagnosis in the scientific literature.
 
 🟨   Dictionary:Testing and Tracing Dictionary
-   (https://github.com/petermr/openVirus/blob/master/dictionaries/test/test_trace.xml)
+   (https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/testTrace.xml)
 
-🟨   Downloading a corpus of 250 articles using getpapers.
+🟨   Downloading a corpus of 250 articles using getpapers. using quer"Testing and tracing in viral epidemics).
 
 🟨   Using the `ami` section for the Sectioning of the papers.
   
@@ -49,7 +49,7 @@ This miniproject is based on extracting information about testing and tracing do
 
 🟨   Multi dictionary search.
 
-🟨   Jupyter notebooks: Dictionary created through Jupyter notebooks. 
+🟨   Jupyter notebooks
 
 🟨   Annotation of the corpus.
 
@@ -84,6 +84,9 @@ https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/tes
 
 The above dictionary includes wikidataID,URLs description as well.
 The above dictionary is valid.
+
+Dictionary created through Jupyter notebooks.
+
 
 
 ## Committing the corpus :
