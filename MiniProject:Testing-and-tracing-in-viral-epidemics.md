@@ -49,7 +49,7 @@ This miniproject is based on extracting information about testing and tracing do
 
 🟨   Multi dictionary search.
 
-🟨   Jupyter notebooks.
+🟨   Jupyter notebooks: Dictionary created through Jupyter notebooks. 
 
 🟨   Annotation of the corpus.
 
