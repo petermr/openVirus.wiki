@@ -85,8 +85,6 @@ https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/tes
 The above dictionary includes wikidataID,URLs description as well.
 The above dictionary is valid.
 
-Dictionary created through Jupyter notebooks.
-
 
 
 ## Committing the corpus :
