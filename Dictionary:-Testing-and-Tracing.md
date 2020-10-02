@@ -22,7 +22,7 @@ https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/tes
 
 * To add other attributes like Wikidata ids and description and Wikipedia links, Use the syntax :
 
-  `amidict -v --dictionary funders --directory mydictionaries --input funderlist.txt create --informat list --outformats xml,html --wikilinks wikipedia, wikidata`
+  `amidict -v --dictionary testTrace --directory mydictionaries --input test_trace.txt create --informat list --outformats xml,html --wikilinks wikipedia, wikidata`
 
 * The final dictionary has 36 entries in it.
 * The attributes in the dictionary includes WikidataID, wikidataURL, description, etc.
