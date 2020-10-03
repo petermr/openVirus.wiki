@@ -15,8 +15,9 @@ Célio and Érica are organizing a session at the conference focused on data mod
 * 40 minutes(30 min. + 10 min. discussion)
 ## Who is our Audience?
 English isn't their primary language for most of the audiences.
-@PMR, please update this section.
 
+@PMR, please update this section.
+We imagine that most are primarily Spanish (ES) or
 
 
 
