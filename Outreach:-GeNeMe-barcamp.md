@@ -11,9 +11,18 @@ Here's my proposal for the 15-minute slot. We'll tell it as a story . Times will
 ### @Peter Murray-Rust> 3 mins
  Why (true) Open Science is critical for addressing the crises. Stress full Openness (OpenNotebookScience), inclusivity of age, race, geography, social position. Community involved at all points. Value of data : aggregation , prediction. Barcamp activities for the day can include: data analysis, prediction, demonstrations, community building, outreach, advocacy.
 
+#### Examples demonstration:
+* *The world is overheating*
+https://www.youtube.com/watch?v=-yIHxOui9nQ&ab_channel=CarbonBrief
+* *open source malaria* https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/572
+* *Safecast* https://safecast.org/ (air quality, Radiation (Fukushima))
+
+
+
 ### @Shweata Hegde  and @Ambreen H: 9 mins.
 
  Open Virus what it is, community, how we work, tools and data, maybe including Flash demos.
+
 ### Simon> 3 minutes.
 translating openVirus tools, philosophy and practice to climate. Open Climate Knowledge.
 
