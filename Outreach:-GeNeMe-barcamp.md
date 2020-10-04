@@ -46,7 +46,7 @@ Here's my proposal for the 15-minute slot. We'll tell it as a story . Times will
 
 * *The world is overheating*
 https://www.youtube.com/watch?v=-yIHxOui9nQ&ab_channel=CarbonBrief AND https://twitter.com/dwallacewells/status/1312121745927598080/photo/1 // 
-![california](https://pbs.twimg.com/media/EjWXwbDXYAARA8j?format=jpg&name=large)
+![california](https://pbs.twimg.com/media/EjWXwbDXYAARA8j?format=jpg)
 * *open source malaria* https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/572
 * *Safecast* https://safecast.org/ (air quality, Radiation (Fukushima))
 
