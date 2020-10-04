@@ -40,9 +40,12 @@ Here's my proposal for the 15-minute slot. We'll tell it as a story . Times will
 ### @Peter Murray-Rust> 3 mins
  Why (true) Open Science is critical for addressing the crises. Stress full Openness (OpenNotebookScience), inclusivity of age, race, geography, social position. Community involved at all points. Value of data : aggregation , prediction. Barcamp activities for the day can include: data analysis, prediction, demonstrations, community building, outreach, advocacy.
 
+#### Scientific literature predicted Ebola/Liberia
+
 #### Examples demonstration:
+
 * *The world is overheating*
-https://www.youtube.com/watch?v=-yIHxOui9nQ&ab_channel=CarbonBrief
+https://www.youtube.com/watch?v=-yIHxOui9nQ&ab_channel=CarbonBrief AND https://twitter.com/dwallacewells/status/1312121745927598080/photo/1
 * *open source malaria* https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/572
 * *Safecast* https://safecast.org/ (air quality, Radiation (Fukushima))
 
