@@ -4,6 +4,35 @@ We have been asked to provide an introduction to GeNeMe Barcamp. This page is to
 
 ## Invitation
 
+Dear barcamp participants,
+Thanks for registering to the Barcamp Open Science@Geneme 2020! We are very excited to welcome you and the other open science enthusiasts next week in Dresden (just virtually) to our barcamp on the topic “Open Science: From the crisis of science to science for times of crisis”. Here are some information to get you started.
+Barcamp Program and Session Proposals
+
+The barcamp will open 9:30 am to give you time for a tech-check. The barcamp starts Wednesday, October 7, 2020, 10:00 am (CEST) with a welcome session and an ignition talk by Simon Worthington and Peter-Murray Rust on their initiatives Open Climate Knowledge and OpenVirus. For more details on the program structure please visit our website: https://www.barcamp-open-science.eu/oscigeneme/
+
+Barcamps a bottom-up conferences, so the program for the barcamp is driven by your interests and ideas! So please start making session proposals! If you have an idea for a session or would like to add a topic to someone elses proposed session use the Etherpad we created for the barcamp [REDACTED]
+Session planning for the barcamp will be held in a democratic and open process Wednesday morning, in which we plan the program for the day together.
+ 
+### Online Platform MS Teams
+
+The barcamp will take place on the platform MS Teams. On Monday, October 5, you will receive an email from the organizing team with your personal login details for MS Teams so you can log onto the barcamp platform. Please follow the procedure described in the email. If you have troubles with logging in or don’t receive your login, please let us know.
+All participants of the Barcamp have free access to the conference “GeNeMe – Communities in New Media” that is held from 7-9 October, 2020 as hybrid conference in Dresden and online simultaneously.
+ 
+We are looking forward to meeting you soon and are excited about your ideas and proposals! More information will follow in the coming days.
+Cheers and Greetings from Dresden on behalf of the organizing team,
+Sabine Barthold
+Organizing Committee
+Barcamp Open Science@Geneme
+
+TU DresdenTU Dresden
+Gemeinschaften in Neuen Medien
+Die GeNeMe 2020 findet vom 07. bis 09. Oktober 2020 in Dresden statt und behandelt Online Communities an der Schnittstelle bzw. aus Sicht mehrerer Fachdisziplinen. (25 kB)
+https://tu-dresden.de/++theme++tud.theme.webcms2/img/tud_logo_og_square.png
+
+Open Science ConferenceOpen Science Conference
+Barcamp Open Science@GeNeMe 2020 | Open Science Conference
+7 October 2020, Online Barcamp 7 October 2020, Online Barcamp Barcamp Open Science@GeNeMe 2020 Open Science – From the crisis of science to science for times of crisis? The Leibniz Research Alliance O
+Aug 21st
 ## Current thoughts (2020-10-04)
 
 Here's my proposal for the 15-minute slot. We'll tell it as a story . Times will be strict with minimal introductions (as we'll be around all day) 
