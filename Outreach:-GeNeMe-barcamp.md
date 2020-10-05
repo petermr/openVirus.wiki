@@ -40,6 +40,7 @@ Here's my proposal for the 15-minute slot. We'll tell it as a story . Times will
 ### @Peter Murray-Rust> 3 mins
  Why (true) Open Science is critical for addressing the crises. Stress full Openness (OpenNotebookScience), inclusivity of age, race, geography, social position. Community involved at all points. Value of data : aggregation , prediction. Barcamp activities for the day can include: data analysis, prediction, demonstrations, community building, outreach, advocacy.
 
+
 #### Scientific literature predicted Ebola/Liberia
 
 #### Examples demonstration:
@@ -51,7 +52,24 @@ https://www.youtube.com/watch?v=-yIHxOui9nQ&ab_channel=CarbonBrief AND https://t
 * *open source malaria* https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/572
 * *Safecast* https://safecast.org/ (air quality, Radiation (Fukushima))
 
+#### Crisis of science
+Topics from openVirus members
+* publication
+* poor standing of science
+* Lack of access to open information. Lack of funding  and lack of technical support
+Lack of Platform to present the project and if two people are working on the same project coincidentally, only one person gets recognition!
+* Lack of science communication efforts from the community.
+* the transformation of society and the role of sciences in it
+*  challenges from pseudosciences and trivialisation of less known research from policy makers
+Chief scientists of the group often sabotage work the younger researchers. Publication ethics are hardly followed. The hardest worker in the group sometimes doesn't even find his/her name in the publication.
+10:13
+In developing countries many people pursue higher education because there are no jobs and not because they love research
 
+#### Times of Crisis
+* democracy
+* viral epidemics
+* job security - future of work
+* discrimination / inequality/inequity
 
 ### @Shweata Hegde  and @Ambreen H: 9 mins.
 
