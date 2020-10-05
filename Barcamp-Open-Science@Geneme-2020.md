@@ -8,7 +8,7 @@ Link to Barcamp: https://www.open-science-conference.eu/barcamp/oscigeneme/
 Barcamp Etherpad: https://etherpad.wikimedia.org/p/Barcamp_Open_Science%40GeNeMe_2020
 Registration: https://www.eventbrite.com/e/barcamp-open-science-geneme-2020-tickets-117387363765
 
-Notes:
+Notes: PMR
 
 Here's my proposal for the 15-minute slot. We'll tell it as a story . Times will be strict with minimal introductions (as we'll be around all day) 
 
@@ -25,5 +25,9 @@ All day: drop-in workshop for content-mining literature related to crises. Sugge
 * download a minicorpus from EuropePMC
 * search it with dictionaries.
 for any coders. write scripts to further analyse the extracted data (plots, timelines, ...)
+
+end notes
+
+---
 
 
