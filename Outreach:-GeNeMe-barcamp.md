@@ -81,6 +81,16 @@ In developing countries many people pursue higher education because there are no
 ### Simon> 3 minutes.
 translating openVirus tools, philosophy and practice to climate. Open Climate Knowledge.
 
+#### Open Climate Knowledge 
+
+Motivation and application: Democratising science by putting it in people’s hands and a need to up the game of researchers to produce reproducible research and Open Science systems.
+
+* Invite people to join OCK and FORCE11 WG
+* IPCC 1.5 degree timeline vs. OA timeline; low OA % (where OA can be a stand in for Open Science). Relate this to the question about why isn’t OA and Open Science the norm - and the need to democratise science to make this happen.
+* Open Energy Modelling (European ECR network) - only in 2020 first Open Energy USA model. https://genr.eu/wp/modeling-low-carbon-energy-futures-for-the-united-states/ 
+* OpenSay - DIW hosted event (German Institute for Economic Research (DIW Berlin)): All decarbonisation plans are not underpinned by reliable modelling to ensure they will work. Further work needs to be done to validate them. - ‘Planloss/less’. https://genr.eu/wp/civil-society-engagement-seeks-open-science-for-rapid-decarbonization/ 
+* Open Climate Data https://openclimatedata.net/ (Potsdam Climate Center) - as an example of the types of resources out there that can be used by the public.
+
 ### All day
 
  drop-in workshop for content-mining literature related to crises. Suggest topics in the Etherpad. We'll try 30-minute slots. It may be useful to revisit the question later in the day.
