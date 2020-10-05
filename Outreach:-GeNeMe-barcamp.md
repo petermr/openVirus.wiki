@@ -33,6 +33,7 @@ Open Science ConferenceOpen Science Conference
 Barcamp Open Science@GeNeMe 2020 | Open Science Conference
 7 October 2020, Online Barcamp 7 October 2020, Online Barcamp Barcamp Open Science@GeNeMe 2020 Open Science – From the crisis of science to science for times of crisis? The Leibniz Research Alliance O
 Aug 21st
+
 ## Current thoughts (2020-10-04)
 
 Here's my proposal for the 15-minute slot. We'll tell it as a story . Times will be strict with minimal introductions (as we'll be around all day) 
@@ -43,14 +44,16 @@ Here's my proposal for the 15-minute slot. We'll tell it as a story . Times will
 
 #### Scientific literature predicted Ebola/Liberia
 
+xxx
 #### Examples demonstration:
 
 * *The world is overheating*
 https://www.youtube.com/watch?v=-yIHxOui9nQ&ab_channel=CarbonBrief AND https://twitter.com/dwallacewells/status/1312121745927598080/photo/1 // 
-![california](https://pbs.twimg.com/media/EjWXwbDXYAARA8j?format=jpg)
 <img src="https://pbs.twimg.com/media/EjWXwbDXYAARA8j?format=jpg" width="50%" >
+
 * *open source malaria* https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/572
 * *Safecast* https://safecast.org/ (air quality, Radiation (Fukushima))
+*https://en.wikipedia.org/wiki/Galaxy_Zoo
 
 #### Crisis of science
 Topics from openVirus members
