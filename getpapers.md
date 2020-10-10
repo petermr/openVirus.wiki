@@ -904,3 +904,85 @@ Got 17 warnings while downloading .XML files and 14 warnings while downloading p
 https://drive.google.com/drive/folders/17d0FJJak7zAZ_OvV6V2Q_iYyNh1v4DMh?usp=sharing
 
 ---
+## TESTER 11
+## Name: Shweata N. Hegde
+## Operating System: Windows 10 Home
+
+### a. Downloading node
+
+- Go to the downloads page ([https://github.com/coreybutler/nvm-windows/releases](https://github.com/coreybutler/nvm-windows/releases)) and download   `nvm-setup.zip` file.
+- Unzip nvm and set it up
+
+### b. Installation of node
+
+- Run the following command in command prompt
+
+```jsx
+nvm install 7
+nvm use 7.10.1
+```
+The installation seemed to be successful
+
+### c. INSTALLATION OF `getpapers`
+
+- Ran the following command in the command prompt. 
+
+```jsx
+npm install --global getapapers
+```
+However, I ran into the following error.
+```
+npm ERR! Windows_NT 10.0.18363
+npm ERR! argv "C:\\Program Files\\nodejs\\node.exe" "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js" "install" "--global" "getpapers"
+npm ERR! node v7.10.1
+npm ERR! npm  v4.2.0
+npm ERR! Cannot read property 'path' of null
+npm ERR!
+npm ERR! If you need help, you may report this error at:
+npm ERR!     <https://github.com/npm/npm/issues>
+
+npm ERR! Please include the following file with any support request:
+npm ERR!     C:\Users\shweata\AppData\Roaming\npm-cache\_logs\2020-09-08T12_26_58_379Z-debug.log
+```
+- Tried the suggested solutions [here](https://stackoverflow.com/questions/41158164/npm-err-cannot-read-property-path-of-null), but none of them seemed to work. 
+
+With no ways to work around this error, I tried the following:
+- Uninstalled node from my system and installed the current node freshly from the [official website](https://nodejs.org/en/download/).
+![](https://user-images.githubusercontent.com/70576776/95653721-69f95280-0b18-11eb-9be8-8fe58d1f7e9a.jpg)
+- After installing I ran the following on my command prompt:
+```
+nvm -v
+npm -v
+```
+The following output meant that the installation was successful
+```
+C:\Users\shweata>nvm -v
+
+Running version 1.1.7.
+
+Usage:
+
+  nvm arch                     : Show if node is running in 32 or 64 bit mode.
+  nvm install <version> [arch] : The version can be a node.js version or "latest" for the latest stable version.
+                                 Optionally specify whether to install the 32 or 64 bit version (defaults to system arch).
+                                 Set [arch] to "all" to install 32 AND 64 bit versions.
+                                 Add --insecure to the end of this command to bypass SSL validation of the remote download server.
+  nvm list [available]         : List the node.js installations. Type "available" at the end to see what can be installed. Aliased as ls.
+  nvm on                       : Enable node.js version management.
+  nvm off                      : Disable node.js version management.
+  nvm proxy [url]              : Set a proxy to use for downloads. Leave [url] blank to see the current proxy.
+                                 Set [url] to "none" to remove the proxy.
+  nvm node_mirror [url]        : Set the node mirror. Defaults to https://nodejs.org/dist/. Leave [url] blank to use default url.
+  nvm npm_mirror [url]         : Set the npm mirror. Defaults to https://github.com/npm/cli/archive/. Leave [url] blank to default url.
+  nvm uninstall <version>      : The version must be a specific version.
+  nvm use [version] [arch]     : Switch to use the specified version. Optionally specify 32/64bit architecture.
+                                 nvm use <arch> will continue using the selected version, but switch to 32/64 bit mode.
+  nvm root [path]              : Set the directory where nvm should store different versions of node.js.
+                                 If <path> is not set, the current root will be displayed.
+  nvm version                  : Displays the current running version of nvm for Windows. Aliased as v.
+
+
+C:\Users\shweata>npm -v
+6.14.8
+```
+- `npm use 6.14.8` was then run.
