@@ -947,9 +947,9 @@ npm ERR!     C:\Users\shweata\AppData\Roaming\npm-cache\_logs\2020-09-08T12_26_5
 - Tried the suggested solutions [here](https://stackoverflow.com/questions/41158164/npm-err-cannot-read-property-path-of-null), but none of them seemed to work. 
 
 With no ways to work around this error, I tried the following:
-- Uninstalled node from my system and installed the current node freshly from the [official website](https://nodejs.org/en/download/).
+1. Uninstalled node from my system and installed the current node again from the [official website](https://nodejs.org/en/download/).
 ![](https://user-images.githubusercontent.com/70576776/95653721-69f95280-0b18-11eb-9be8-8fe58d1f7e9a.jpg)
-- After installing I ran the following on my command prompt:
+2. After installing, I ran the following on my command prompt:
 ```
 nvm -v
 npm -v
@@ -986,3 +986,85 @@ C:\Users\shweata>npm -v
 6.14.8
 ```
 - `npm use 6.14.8` was then run.
+3. **Installation of `getpapers`**
+
+`npm install --global getpapers`
+This showed error yet again. The following was the error encountered.
+```
+C:\Users\shweata>npm install --global getpapers
+npm ERR! code ENOTFOUND
+npm ERR! errno ENOTFOUND
+npm ERR! network request to https://registry.npmjs.org/getpapers failed, reason: getaddrinfo ENOTFOUND www-proxy.company.com
+npm ERR! network This is a problem related to network connectivity.
+npm ERR! network In most cases you are behind a proxy or have bad network settings.
+npm ERR! network
+npm ERR! network If you are behind a proxy, please make sure that the
+npm ERR! network 'proxy' config is set properly.  See: 'npm help config'
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     C:\Users\shweata\AppData\Roaming\npm-cache\_logs\2020-10-02T06_51_10_292Z-debug.log
+
+```
+A quick look at the `npm config list` suggested that a proxy was set even though I wasn't behind a proxy.
+```
+C:\WINDOWS\system32>npm config list
+; cli configs
+metrics-registry = "http://registry.npmjs.org/"
+scope = ""
+user-agent = "npm/6.14.8 node/v14.13.0 win32 x64"
+
+; userconfig C:\Users\shweata\.npmrc
+https-proxy = "http://User:Passwprd@www-proxy.company.com:80/"
+prefic = "`~/.npm-packages'"
+prefix = "C:\\Users\\shweata\\'~.npm"
+proxy = "http://User:Passwprd@www-proxy.company.com:80/"
+registry = "http://registry.npmjs.org/"
+strict-ssl = false
+
+; node bin location = C:\Users\shweata\nodejs\node.exe
+; cwd = C:\WINDOWS\system32
+; HOME = C:\Users\shweata
+; "npm config ls -l" to show all defaults.
+```
+I went ahead and deleted the `.npmrc` file associated with configured proxy.
+
+After deletion, the `npm config list` looked like this:
+```
+C:\WINDOWS\system32>npm config list
+; cli configs
+metrics-registry = "https://registry.npmjs.org/"
+scope = ""
+user-agent = "npm/6.14.8 node/v14.13.0 win32 x64"
+
+; node bin location = C:\Users\shweata\nodejs\node.exe
+; cwd = C:\WINDOWS\system32
+; HOME = C:\Users\shweata
+; "npm config ls -l" to show all defaults.
+```
+
+With that, I then typed the following in the command prompt:
+`npm install --global getpapers`
+
+`getpapers` was successfully installed.
+```
+C:\WINDOWS\system32>npm install --global getpapers
+npm WARN deprecated request@2.65.0: request has been deprecated, see https://github.com/request/request/issues/3142
+npm WARN deprecated node-uuid@1.4.8: Use uuid module instead
+npm WARN deprecated tough-cookie@2.2.2: ReDoS vulnerability parsing Set-Cookie https://nodesecurity.io/advisories/130
+npm WARN deprecated har-validator@2.0.6: this library is no longer supported
+npm WARN deprecated hawk@3.1.3: This module moved to @hapi/hawk. Please make sure to switch over as this distribution is no longer supported and may contain bugs and critical security issues.
+npm WARN deprecated boom@2.10.1: This version has been deprecated in accordance with the hapi support policy (hapi.im/support). Please upgrade to the latest version to get the best features, bug fixes, and security patches. If you are unable to upgrade at this time, paid support is available for older versions (hapi.im/commercial).
+npm WARN deprecated hoek@2.16.3: This version has been deprecated in accordance with the hapi support policy (hapi.im/support). Please upgrade to the latest version to get the best features, bug fixes, and security patches. If you are unable to upgrade at this time, paid support is available for older versions (hapi.im/commercial).
+npm WARN deprecated sntp@1.0.9: This module moved to @hapi/sntp. Please make sure to switch over as this distribution is no longer supported and may contain bugs and critical security issues.
+npm WARN deprecated cryptiles@2.0.5: This version has been deprecated in accordance with the hapi support policy (hapi.im/support). Please upgrade to the latest version to get the best features, bug fixes, and security patches. If you are unable to upgrade at this time, paid support is available for older versions (hapi.im/commercial).
+npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
+npm WARN deprecated har-validator@5.1.5: this library is no longer supported
+C:\Users\shweata\nodejs\getpapers -> C:\Users\shweata\nodejs\node_modules\getpapers\bin\getpapers.js
++ getpapers@0.4.17
+added 204 packages from 192 contributors in 21.462s
+```
+`getpapers` was then tested with a test query:
+
+`getpapers --query 'viral epidemic' -k 50 -x --outdir test1 `
+
+A reduced corpus of 40 articles was created.
