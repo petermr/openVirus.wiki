@@ -5,7 +5,7 @@ Creating Dictionary using SPARQL query
 ##  Procedure
 1. Run SPARQL query using following command:
 
-'''
+````
 SELECT ?wikidata ?wikidataLabel ?wikipedia ?wikidataAltLabel ?wikidataDescription ?wikidataformule ?wikidatapicture ?hindi ?hindiLabel ?hindialtlabel ?hindiwikipedia ?tamil ?tamilLabel ?tamilaltlabel ?tamilwikipedia ?sanskrit ?sanskritLabel ?sanskritaltLabel ?sanskritwikipedia ?spanish ?spanishLabel ?spanishaltLabel ?spanishwikipedia ?urdu ?urduLabel ?urdualtLabel ?urduwikipedia  WHERE {
   ?wikidata wdt:P31 wd:Q12140;
     wdt:P274 ?wikidataformule;
@@ -58,8 +58,7 @@ SERVICE wikibase:label {
     ?wikidata schema:description ?urdu ;
   } 
 }
-'''
-
+````
 2. Downloaded the results from SPARQL endpoint.
 
 3. Open the SPARQL results in notepad.
