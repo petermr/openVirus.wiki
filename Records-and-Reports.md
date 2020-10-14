@@ -764,6 +764,19 @@ PMR,priya,kareena,rajan,ambreen,vaishali,vanisha,charles, dheeraj, anugrah, shwe
 - Changes made in COAR ppt
 - Debugging people's problems and resolving issues
 
+### Meeting Record
+
+### Date: 12th Oct. 2020
+
+#### Participants: 
+PMR, Rajan, Vanisha, Shweata, Ambreen, Anugrah, Ayush, Mukul, Dheeraj
+
+#### Key points:
+- Future directions to the project. Labelling dictionaries with associated concepts(relative terms, broader terms). Finding the main subject in relevant papers.
+- Preprint, Introduction of Hypergraph.
+- Review of Ambreen's Jupyter Notebook(ML). 
+- New members were allocated mini-projects. Ayush to work with Ambreen on Countries, and Mukul to work with Kareena on Virus.
+- openVirus repository is becoming very huge. New GitHub repository specially dedicated to Dictionaries and Mini-corpora. 
 
 
  
