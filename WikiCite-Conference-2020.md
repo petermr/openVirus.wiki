@@ -30,9 +30,18 @@ The talk will be divided into the following parts:
 
 
 
-(_This is just a crude outline, and ofcourse needs more refinement. Everybody, please add your ideas._)
+(_This is just a crude outline, and of course, needs more refinement. Everybody, please add your ideas._)
 ## How to make it more interactive
 * Maybe polls?
 * Live demonstrations are much better than slides.
+
+## Experiences
+Everybody, please record all your experiences here:
+1. The importance of your facet:
+2. How you created your dictionary
+3. Your dashboard and cooccurrence
+4. Multilinguality
+5. Links
+6. YOUR Ideas
 
 **Everybody, please feel free add more thoughts and ideas to this page.**
