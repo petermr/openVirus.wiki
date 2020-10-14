@@ -17,14 +17,14 @@ Célio and Érica are organizing a session at the conference focused on data mod
 English isn't their primary language for most of the audiences.
 
 @PMR, please update this section.
-We imagine that most are primarily Spanish (ES) or
+We imagine that most are primarily Spanish (es) or
 
 
 
 ## Division of the Talk:
 The talk will be divided into the following parts:
 * A brief introduction of what the project aims to do, how we are doing it(with special emphasis on our usage of Wikidata, Wikipedia, and Multilinguality)
-* A live demonstration of creating a dictionary using Wikidata SPARQL query.
+* A live demonstration of creating a dictionary using Wikidata SPARQL query `amidict`
 * A live demo. of running a search using `ami search`(Jupyter Notebook)
 * Closing Remarks
 
@@ -34,6 +34,7 @@ The talk will be divided into the following parts:
 ## How to make it more interactive
 * Maybe polls?
 * Live demonstrations are much better than slides.
+* => a video with captions could also be better to avoid any interruption in live demonstration (like network issues).
 
 ## Experiences
 Everybody, please record all your experiences here:
@@ -45,3 +46,15 @@ Everybody, please record all your experiences here:
 6. YOUR Ideas
 
 **Everybody, please feel free add more thoughts and ideas to this page.**
+
+## Dictionary : Disease
+**Importance of dictionary** : (need to add)
+
+**Creation of dictionary** : https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_dict.md
+
+**Results (dashboard and cooccurrence)** : (need to add)
+
+**Multilinguality** : 
+* From **SPARQL** (_Wikidata Query Service_) mutlilinguality became possible in a very easy manner. The valid disease dictionary consists of, so far, 4 Indic Languages (will soon add Spanish and Portuguese).
+
+**Links** : The gradually developed dictionaries with their creation and improvements is at the [wiki page](https://github.com/petermr/openVirus/wiki/Dictionary:-Diseases)
