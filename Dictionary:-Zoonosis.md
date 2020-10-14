@@ -51,6 +51,8 @@ The output dictionary is [here](https://github.com/petermr/openVirus/blob/master
 
 2. The Dictionary created using `SPARQL` had descriptions, links, some synonyms, labels and ids. However, the rendered results were _Scientific Articles and Journals_ .This need refining as we want the ids which is on Zoonotic diseases/viruses.
 
-**As PMR suggested** this zoonotic disease dictionary has to be done manually. 
-This work is in progress. 
+**As PMR suggested** this zoonotic disease dictionary has to be done manually.
+ 
+ this **Manually** created dictionary is here :  
+
 
