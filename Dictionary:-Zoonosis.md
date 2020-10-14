@@ -53,6 +53,6 @@ The output dictionary is [here](https://github.com/petermr/openVirus/blob/master
 
 **As PMR suggested** this zoonotic disease dictionary has to be done manually.
  
- this **Manually** created dictionary is here :  
+ this **Manually** created dictionary is here :  https://github.com/petermr/openVirus/blob/master/dictionaries/zoonoses/zoonosis.xml
 
 
