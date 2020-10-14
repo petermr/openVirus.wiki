@@ -36,7 +36,7 @@ LINK : https://www.youtube.com/watch?v=EaAlt-ukknI
 
 Sep 21 - Sep 23, 2020
 
-openVirus participated in a 3-day virtual [Hackathon Event](https://cambiohack.uk/) run by Babraham Bioinformatics. At the end of the event, Dr. Ambreen Hamadani presented the Machine Learning work we did during the Hackathon([slides can be found here](https://github.com/petermr/openVirus/blob/master/cambiohack2020/Hackathon_OpenVirus_1.ppt)). We engaged with lots of new people throughout the hackathon, and some of them have now joined the team!
+openVirus participated in a 3-day virtual [Hackathon Event](https://cambiohack.uk/) run by Babraham Bioinformatics. At the end of the event, Dr. Ambreen Hamadani presented the Machine Learning work we did during the Hackathon[(recording can be found here)](https://www.youtube.com/watch?v=2av-kVjOoRs). We engaged with lots of new people throughout the hackathon, and some of them have now joined the team!
 
 We also made a video recording as a part of the Hackathon. The link to the video can be found, [here](https://drive.google.com/file/d/1TLn0RUNqQmVUNEr3o1BVMJZenVoipVJc/view).
 
@@ -45,4 +45,4 @@ We also made a video recording as a part of the Hackathon. The link to the video
 Oct. 7th 2020
 
 [Barcamp](https://www.open-science-conference.eu/barcamp/oscigeneme/) was a one-day event in which
-Dr. Peter Murray-Rust, Shweata Hegde, Dr. Ambreen Hamadani, and Dr. Simon Worthington jointly gave a 15-minute presentation on Open Notebook Science, OpenVirus and Open Climate Knowledge. Slides for the presentation can be found, [here](https://doi.org/10.5281/zenodo.4071623). Throughout the day, we  held various sessions on crisis of science, demonstrating our tools, machine learning using Jupyter Notebook, and so on.
+Dr. Peter Murray-Rust, Shweata Hegde, Dr. Ambreen Hamadani, and Dr. Simon Worthington jointly gave a 15-minute presentation on Open Notebook Science, OpenVirus and Open Climate Knowledge. Slides for the presentation can be found, [here](https://doi.org/10.5281/zenodo.4071623). Throughout the day, we held various sessions on the crisis of science, demonstrating our tools, machine learning using Jupyter Notebook, and so on.
