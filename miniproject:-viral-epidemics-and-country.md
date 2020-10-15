@@ -281,6 +281,25 @@ This may be used for manual classification of all papers.
 4. Validated the country dictionary 
 5. Started working on Machine Learning (NLP) in Jupyter Notebook
 
+
+##  ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Update 9:`
+1/10/2020
+
+1. Used Machine Learning for Binary Classification 
+2. Used `getpapers` to download a corpus of 2000 papers using the following queries: 
+
+> getpapers -q (TITLE:"HIV" or TITLE:"EBOLA" NOT TITLE:"COVID-19" NOT TITLE:"Corona" NOT TITLE:"COVID") -o hackathon/test/ML_other_1 -f v_epid/log.txt  -x -p -k 200
+> getpapers -q (TITLE:"COVID-19" or TITLE:"Corona" NOT TITLE:"Ebola" NOT TITLE:"HIV") -o hackathon/test/ML_covid_1 -f v_epid/log.txt  -x -p -k 200
+
+3. Ran ami search to scrutize the papers from the datatables generated using the disease dictionary: 
+> ami -p  hackathon/ML_covid_1 search --dictionary  hackathon/dictionaries/disease.xml
+> ami -p  hackathon/ML_other_1 search --dictionary  hackathon/dictionaries/disease.xml
+
+4. Attempted binary classification on the two corpora after proper preprocessing: 
+https://github.com/petermr/openVirus/tree/master/cambiohack2020
+
+***
+
 ***
 ***
 
