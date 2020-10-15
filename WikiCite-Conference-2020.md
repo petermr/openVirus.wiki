@@ -4,11 +4,7 @@
 We are invited to speak at WikiCite Virtual Conference on October 28th. Due to the pandemic, this year the conference will be held completely online and the format is a good opportunity for sharing with the global community the ongoing projects around WikiCite. 
  
 Célio and Érica are organizing a session at the conference focused on data modelling projects, bibliography and library data in which they share ongoing projects. Our team is one of the invitees to the session.
-### Other talks in the session
-* 
- 
-(This section will be updated)
-***
+
 
 ## When?
 * The talk will take place on October 28th, 17:00 - 21:00 UTC(22:30-2:30 IST)
@@ -23,16 +19,15 @@ We imagine that most are primarily Spanish (es) or
 
 ## Division of the Talk:
 The talk will be divided into the following parts:
-* A brief introduction of what the project aims to do, how we are doing it(with special emphasis on our usage of Wikidata, Wikipedia, and Multilinguality)
-* A live demonstration of creating a dictionary using Wikidata SPARQL query `amidict`
-* A live demo. of running a search using `ami search`(Jupyter Notebook)
-* Closing Remarks
+- Introduction by PMR
+- A two-minute presentation for each mini-projects(The importance of your facet, how you created dictionaries, Interesting results)
+- Brief demo of creating dictionaries, downloading papers, `ami search` (all in one Jupyter Notebook). Takes roughly two minutes
+
 
 
 
 (_This is just a crude outline, and of course, needs more refinement. Everybody, please add your ideas._)
 ## How to make it more interactive
-* Maybe polls?
 * Live demonstrations are much better than slides.
 * => a video with captions could also be better to avoid any interruption in live demonstration (like network issues).
 
