@@ -1,4 +1,4 @@
-### OWNER:  PRUTHIV RAJAN
+### **OWNER:  PRUTHIV RAJAN**
 
 
 ## COLLABORATORS : ISRAEL EBHOHIMEN, URJA BISWAS.
@@ -123,7 +123,8 @@ SERVICE wikibase:label {
     ?wikidata rdfs:label ?germanLabel .
     ?wikidata schema:description ?german ;
   } 
-}````
+}
+````
 
 
 Once results obtained. End sparql point from links and save the file in.xml extension.
