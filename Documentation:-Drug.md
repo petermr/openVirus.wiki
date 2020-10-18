@@ -23,6 +23,9 @@ general code: `````getpapers -q <"project  title "> -o <file name> -x -p -k <num
 
 **project code**:``getpapers -q "viral epidemics and antiviral drugs" -o drug_corpus -x -p -k 1000``
 
+
+**Project code helps to build corpus of 950+ research articles with full text and xml file**
+
 # ami: 
 ami is freely available software which is used to scrap and annotate research papers.[Installation](https://github.com/petermr/openVirus/wiki/INSTALLING-ami3)
 
