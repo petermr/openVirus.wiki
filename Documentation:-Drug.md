@@ -42,7 +42,8 @@ Ami search which search and analysis the terms in your project repository and gi
 
 General code:`ami –p <cprooject> search –dictionary <term>`
 
-**Project code**:`ami -p drug_corpus search --dictionary drug` (this code finds the drug mentioned in the  research papers)
+**Project code**:
+             `ami -p drug_corpus search --dictionary drug` (this code finds the drug mentioned in the  research papers)
 
              `ami -p drug_corpus search --dictionary country,disease,drug,virus,funder` 
 (this code finds the country,disease,drug,virus,funder mentioned in the  research papers)
