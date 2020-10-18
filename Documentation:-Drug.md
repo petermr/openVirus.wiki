@@ -18,10 +18,10 @@ Get papers is a freely available tool which runs in command prompt. It collects 
 _Get papers used to create corpus of viral epidemic in drug_
 
 
-general code: `getpapers -q <"project  title "> -o <file name> -x -p -k <number of papers requied>`
+general code: `````getpapers -q <"project  title "> -o <file name> -x -p -k <number of papers requied>`````
 
 
-**project code**:`getpapers -q "viral epidemics and antiviral drugs" -o drug_corpus -x -p -k 1000`
+**project code**:`````getpapers -q "viral epidemics and antiviral drugs" -o drug_corpus -x -p -k 1000`````
 
 # ami: 
 ami is freely available software which is used to scrap and annotate research papers.[Installation](https://github.com/petermr/openVirus/wiki/INSTALLING-ami3)
