@@ -54,7 +54,8 @@ General code:`ami –p <cprooject> search –dictionary <term>`
 SPARQL WIKIDATA is used to collect data from Wikipedia data  source in order to build dictionary.
 _This query tells us the drug name, drug alternative name, drug formula, drug picture and the referral  url in English, Hindi, Tamil, Sanskrit, Urdu, Spanish, Portuguese , Hausa, German._
 
-````SELECT ?wikidata ?wikidataLabel ?wikipedia ?wikidataAltLabel ?wikidataDescription ?wikidataformule ?wikidatapicture ?hindi ?hindiLabel ?hindialtlabel ?hindiwikipedia ?tamil ?tamilLabel ?tamilaltlabel ?tamilwikipedia ?sanskrit ?sanskritLabel ?sanskritaltLabel ?sanskritwikipedia ?spanish ?spanishLabel ?spanishaltLabel ?spanishwikipedia ?urdu ?urduLabel ?urdualtLabel ?urduwikipedia ?portuguese ?portugueseLabel ?portuguesealtLabel ?portuguesewikipedia ?hausa ?hausaLabel ?hausaaltLabel ?hausawikipedia ?german ?germanLabel ?germanaltLabel ?germanwikipedia WHERE {
+````
+SELECT ?wikidata ?wikidataLabel ?wikipedia ?wikidataAltLabel ?wikidataDescription ?wikidataformule ?wikidatapicture ?hindi ?hindiLabel ?hindialtlabel ?hindiwikipedia ?tamil ?tamilLabel ?tamilaltlabel ?tamilwikipedia ?sanskrit ?sanskritLabel ?sanskritaltLabel ?sanskritwikipedia ?spanish ?spanishLabel ?spanishaltLabel ?spanishwikipedia ?urdu ?urduLabel ?urdualtLabel ?urduwikipedia ?portuguese ?portugueseLabel ?portuguesealtLabel ?portuguesewikipedia ?hausa ?hausaLabel ?hausaaltLabel ?hausawikipedia ?german ?germanLabel ?germanaltLabel ?germanwikipedia WHERE {
   ?wikidata wdt:P31 wd:Q12140;
     wdt:P274 ?wikidataformule;
     wdt:P117 ?wikidatapicture.
