@@ -778,8 +778,18 @@ PMR, Rajan, Vanisha, Shweata, Ambreen, Anugrah, Ayush, Mukul, Dheeraj
 - New members were allocated mini-projects. Ayush to work with Ambreen on Countries, and Mukul to work with Kareena on Virus.
 - openVirus repository is becoming very huge. New GitHub repository specially dedicated to Dictionaries and Mini-corpora. 
 
+### Meeting Record
 
- 
+### Date: 19th Oct. 2020
+
+### Participants: PMR, GY, Rajan, Shweata, Ambreen, Ayush, Vanisha, Vaishali, Priya, Dheeraj
+
+### Key points
+- New Dictionary Manager - Rajan
+- New repository exclusively for dictionaries
+- Ayush went over the codes he had written to display frequency from results.xml
+- Enhance the dashboard to include links to Wikidata, and make it multilingual. 
+- Discussed the rough outline for Wikicite presentation. More information can be found [here](https://docs.google.com/spreadsheets/d/13SRBY-MmTswUTmQW9boskUHfdIJsNq2eaKiAEHqMbF8/edit?usp=sharing)
 
 
 
