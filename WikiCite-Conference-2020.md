@@ -85,6 +85,23 @@ https://meta.wikimedia.org/wiki/Grants:Project/ContentMine/ScienceSource
 “Improve biomedical content within Wikimedia, by building an algorithmic version of the medical references guideline." This developed approaches for filtering and classifying articles and emphasized the role of "main subject"
 
 ## OpenVirus
+### history
+* Open Climate Knowledge => Open Virus (NB what was approximate start date? Priya, Kareena?)
+* NIPGR interns 
+* INYAS interns (Dheeraj still active member!)
+* CambioHackathon
+* recent link up with Redalyc and Scholia
 
+### vision
+* to create Wikidata-enhanced multilingual dictionaries for any facet of science relevant to viral epidemics
+* to retrieve, normalise and section a broad range of OA articles on viral epidemics
+* to annotate these with selected dictionaries and extract useful patterns and insights
+
+### october 2020
+* 8 facets, each with minicorpus and dictionary
+* Jupyter notebooks to drive these projects.
+* exploration of ES-language articles with Redalyc.
+
+*REVIEW OF SELECTED FACETS AND RESULTS*
 
 
