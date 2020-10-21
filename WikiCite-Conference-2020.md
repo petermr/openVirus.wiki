@@ -38,7 +38,7 @@ The talk will be divided into the following parts:
 ## Experiences
 Everybody, please record all your experiences here:
 
-1. The importance of your facet:
+1 The importance of your facet:
 2. How you created your dictionary
 3. Your dashboard and cooccurrence
 4. Multilinguality
@@ -63,10 +63,11 @@ Everybody, please record all your experiences here:
 
 IMPORTANT
 Please can all project owners update their:
-1 raw minicorpus (+ DOCUMENTATION - where did the corpus come from?)
-2 "cleaned" dictionary (as far as possible) + DOCUMENTATION. Validate with the XSD schema using an online service.
-3 multilingual dictionary (will merge with 1 when valid)
-4 searched corpus. This may be the same articles as 3 but will have the `results` etc.
+
+1. raw minicorpus (+ DOCUMENTATION - where did the corpus come from?)
+2. "cleaned" dictionary (as far as possible) + DOCUMENTATION. Validate with the XSD schema using an online service.
+3. multilingual dictionary (will merge with 1 when valid)
+4. searched corpus. This may be the same articles as 3 but will have the `results` etc.
 
 Do we have a manager for demos?
 
