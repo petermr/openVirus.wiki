@@ -27,6 +27,7 @@ The talk will be divided into the following parts:
 - Brief demo of creating dictionaries, downloading papers, `ami search` (all in one Jupyter Notebook). Takes roughly two minutes
 - [Division of the talk](https://docs.google.com/spreadsheets/d/13SRBY-MmTswUTmQW9boskUHfdIJsNq2eaKiAEHqMbF8/edit?usp=sharing)
 
+**THIS HAS CHANGED**
 
 
 (_This is just a crude outline, and of course, needs more refinement. Everybody, please add your ideas._)
@@ -56,3 +57,21 @@ Everybody, please record all your experiences here:
 * From **SPARQL** (_Wikidata Query Service_) mutlilinguality became possible in a very easy manner. The valid disease dictionary consists of, so far, 4 Indic Languages (will soon add Spanish and Portuguese).
 
 **Links** : The gradually developed dictionaries with their creation and improvements is at the [wiki page](https://github.com/petermr/openVirus/wiki/Dictionary:-Diseases)
+
+## New outline of session
+PMR: this adds some Wikimedia stuff to this... 
+
+Background:
+ContentMine was funded by Wikimedia to develop two prototypes:
+### wikifactmine (2017)
+
+https://www.wikidata.org/wiki/Wikidata:WikiFactMine "to add referenced scientific facts to Wikidata. It carries out searches of the scientific literature, using search terms divided up into sections called dictionaries. " Among the outputs were a Wikidata SPARQL query system to create dictionaries and extraction and annotation of bibliography for scientific publications.
+
+### science source 
+https://meta.wikimedia.org/wiki/Grants:Project/ContentMine/ScienceSource
+“Improve biomedical content within Wikimedia, by building an algorithmic version of the medical references guideline." This developed approaches for filtering and classifying articles and emphasized the role of "main subject"
+
+## OpenVirus
+
+
+
