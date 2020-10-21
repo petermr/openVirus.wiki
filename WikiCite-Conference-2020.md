@@ -37,6 +37,7 @@ The talk will be divided into the following parts:
 
 ## Experiences
 Everybody, please record all your experiences here:
+
 1. The importance of your facet:
 2. How you created your dictionary
 3. Your dashboard and cooccurrence
