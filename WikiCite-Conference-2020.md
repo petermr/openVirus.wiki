@@ -7,19 +7,22 @@ Célio and Érica are organizing a session at the conference focused on data mod
 
 
 ## When?
-* The talk will take place on October 28th, 17:30 IST
+* The talk will take place on October 28th, 17:30 IST (PLEASE CHECK!! == 12.00 UTC == 1300 BST == 0900 Brazil)
 * 60 minutes(50 min. + 10 min. discussion)
 ## Who is our Audience?
 English isn't their primary language for most of the audiences.
 
 @PMR, please update this section.
 We imagine that most are primarily Spanish (es) or
+ (PMR: Don't worry. we don't know where in the program this goes. I think your/Ambreen presentations will be very well understood. For those on poorer connections it may be harder to pick out words so good simple slides matter). 
 
 
 
 ## Division of the Talk:
 The talk will be divided into the following parts:
 - Introduction by PMR
+(This will be extended) 
+
 - A two-minute presentation for each mini-projects(The importance of your facet, how you created dictionaries, Interesting results)
 - Brief demo of creating dictionaries, downloading papers, `ami search` (all in one Jupyter Notebook). Takes roughly two minutes
 - [Division of the talk](https://docs.google.com/spreadsheets/d/13SRBY-MmTswUTmQW9boskUHfdIJsNq2eaKiAEHqMbF8/edit?usp=sharing)
