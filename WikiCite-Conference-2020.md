@@ -58,6 +58,17 @@ Everybody, please record all your experiences here:
 
 **Links** : The gradually developed dictionaries with their creation and improvements is at the [wiki page](https://github.com/petermr/openVirus/wiki/Dictionary:-Diseases)
 
+## Clean data for demo
+
+IMPORTANT
+Please can all project owners update their:
+1 raw minicorpus (+ DOCUMENTATION - where did the corpus come from?)
+2 "cleaned" dictionary (as far as possible) + DOCUMENTATION. Validate with the XSD schema using an online service.
+3 multilingual dictionary (will merge with 1 when valid)
+4 searched corpus. This may be the same articles as 3 but will have the `results` etc.
+
+Do we have a manager for demos?
+
 ## New outline of session
 PMR: this adds some Wikimedia stuff to this... 
 
