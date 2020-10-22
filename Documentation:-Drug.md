@@ -153,29 +153,29 @@ Sparql mapping is used to validate in ami formate using ami dict.
 
 ## Result and disscussion 
 
-Getpapers:
+# Getpapers:
 
-Collected freely available papers from EUROPMC. Once getpapers command executive, Time taken 2:00 mins.
+Collected freely available papers from EUROPMC. Once getpapers command executive, #Time taken 2:00 mins.
 
 ![getpapers](https://user-images.githubusercontent.com/66299927/96823232-a9de0500-1449-11eb-8df4-96d17e9be4c6.png)
 
 
  ``FIGURE 1: OUTPUT OF GETPAPERS`` 
 
-AMI section:
+# AMI section:
 
 
-Results of ami section. It sections the papers in the directory.
+Results of ami section. It sections the papers in the directory.#Time taken 1:30 mins.
 
 ![amisection](https://user-images.githubusercontent.com/66299927/96823505-486a6600-144a-11eb-9170-c6797852663c.png)
 
 
 ``FIGURE 2: OUTPUT OF AMI SECTION`` 
 
-AMI search:
+# AMI search:
 
 
-Results are in the form of table , histogram and in the each folder results.
+Results are in the form of table , histogram and in the each folder results. #Time taken 1:00 mins.
 
 ![amisearch](https://user-images.githubusercontent.com/66299927/96823690-a139fe80-144a-11eb-9c16-fef288408c20.png)
 
@@ -189,16 +189,34 @@ Results are in the form of table , histogram and in the each folder results.
 
 HISTOGRAM RESULTS WILL BE UPDATED SOON 
 
-SPARQL:
+# SPARQL:
 
 
-Results will be displayed. It contains Wikidata Id,molecular name,molecular formula,compound picture,molecular Alt Label,molecular description,wikipedia link(English,தமிழ்,हिन्दी,اردو,spanish,sanskrit,español,Português,Deutsche,Hausa)
+Results will be displayed. It contains Wikidata Id,molecular name,molecular formula,compound picture,molecular Alt Label,molecular description,wikipedia link(English,தமிழ்,हिन्दी,اردو,spanish,sanskrit,español,Português,Deutsche,Hausa).#Time taken less than a min.
 
 ![SPARQL](https://user-images.githubusercontent.com/66299927/96824348-37baef80-144c-11eb-93b7-e04684bd993c.png)
 
 
 ``FIGURE 5: RESULTS OF SPARQL``
 
+# SPARQL Mapping:
 
+After end sparql point from links and save the file in.xml extension at local machine. File looks like. #Time taken 1:00 mins.
+
+![SPARQL.XML](https://user-images.githubusercontent.com/66299927/96860189-14aa3300-1480-11eb-9127-d9e2a3f7a13d.png)
+
+``FIGURE 6: SPARQL.XML OUTPUT`` 
+
+
+# AMI DICT: 
+
+Refines the sparql out. Output looks like. #Time taken 1:00 mins.
+
+![SPARQL MAPPING](https://user-images.githubusercontent.com/66299927/96860405-59ce6500-1480-11eb-84d2-8d4d25972406.png)
+
+``FIGURE 7: ami dict OUTPUT``
+
+
+***# DISCLAMIER TIME TAKEN DEPENDS ON THE NETWORK***
 ***PAGE UNDER CONSTRUCTION***
 
