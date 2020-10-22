@@ -13,7 +13,9 @@ _Objective of this drug mini project is to To create a dictionary consisting of 
 ## Methods and Methodology:
 
 # Getpapers:
-Get papers is a freely available tool which runs in command prompt. It collects all freely available research papers in full text and xml format to your local machine.The command getpapers will initiate the process and -q refers to the query which is to be searched. The query is entered in inverted commas as is done in "antiviral drugs". The next element is -o which refers to output directory and the parameter that follows it in the name of the directory which is drug_corpus in our case. Then, -x -p corresponds to xml and pdf files to be included in our search and -k 1000 limits our search to 1,000 files only. [installation](https://github.com/petermr/openVirus/wiki/getpapers)
+Get papers is a freely available tool which runs in command prompt. It collects all freely available research papers in full text and xml format to your local machine.The command getpapers will initiate the process and -q refers to the query which is to be searched. The query is entered in inverted commas as is done in "antiviral drugs". The next element is -o which refers to output directory and the parameter that follows it in the name of the directory which is drug_corpus in our case. Then, -x -p corresponds to xml and pdf files to be included in our search and -k 1000 limits our search to 1,000 files only. 
+
+[Installation](https://github.com/petermr/openVirus/wiki/getpapers)
 
 _Get papers used to create corpus of viral epidemic in drug_
 
@@ -29,7 +31,9 @@ general code: ````getpapers -q <"project  title "> -o <file name> -x -p -k <numb
 **Project code helps to build corpus of 950+ research articles with full text and xml file**
 
 # ami: 
-ami is freely available software which is used to scrap and annotate research papers.[Installation](https://github.com/petermr/openVirus/wiki/INSTALLING-ami3)
+ami is freely available software which is used to scrap and annotate research papers.
+
+[Installation](https://github.com/petermr/openVirus/wiki/INSTALLING-ami3)
 
 # ami section:
 Ami section which is used to section the research papers into the front, body, back ,floats and groups. Sectioning of downloaded files will create a tree structure for us which will help in exploring the content of the file. Sectioning done using section function of ami .Which runs on command prompt.
