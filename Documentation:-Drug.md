@@ -148,10 +148,10 @@ Sparql mapping is used to validate in ami formate using ami dict.
 
 **Code**:
 
-          amidict -vv --dictionary drug --directory dic --input sparql_7_lang.xml create --informat wikisparqlxml --sparqlmap wikidataURL=wikidata,wikipediaURL=wikipedia,altNames=wikidataAltLabel,name=wikidataLabel,term=wikidataLabel,Description=wikidataDescription,formulae=wikidataformule,picture=wikidatapicture,Hindi=hindiLabel,Hindi_description=hindi,Hindi_altNames=hindiAltLabel,Tamil=tamilLabel,Tamil_description=tamil,Tamil_altNames=tamilAltLabel,Urdu=urduLabel,Urdu_description=urdu,Urdu_altNames=urduAltLabel,Sanskrit=sanskritLabel,Sanskrit_description=sanskrit,Sanskrit_altNames=sanskritAltLabel,Spanish=spanishLabel,Spanish_description=spanish,Spanish_altNames=spanishAltLabel,Portuguese=portugueseLabel,Portuguese_description=portuguese,Portuguese_altNames=portugueseAltLabel,Hausa=hausaLabel,Hausa_description=hausa,Hausa_altNames=hausaAltLabel, German=germanLabel,German_description=german,German_altNames=germanAltLabel --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*)) --synonyms=wikidataAltLabel
+          amidict -vv --dictionary drug --directory dic --input sparql_drug9.xml create --informat wikisparqlxml --sparqlmap wikidataURL=wikidata,wikipediaURL=wikipedia,altNames=wikidataAltLabel,name=wikidataLabel,term=wikidataLabel,description=wikidatadescription,formulae=wikidataformule,picture=wikidatapicture,Hindi=hindiLabel,Hindi_description=hindi,Hindi_altNames=hindiAltLabel,Tamil=tamilLabel,Tamil_description=tamil,Tamil_altNames=tamilAltLabel,Urdu=urduLabel,Urdu_description=urdu,Urdu_altNames=urduAltLabel,Sanskrit=sanskritLabel,Sanskrit_description=sanskrit,Sanskrit_altNames=sanskritAltLabel,Spanish=spanishLabel,Spanish_description=spanish,Spanish_altNames=spanishAltLabel,Portuguese=portugueseLabel,Portuguese_description=portuguese,Portuguese_altNames=portugueseAltLabel,Hausa=hausaLabel,Hausa_description=hausa,Hausa_altNames=hausaAltLabel, German=germanLabel,German_description=german,German_altNames=germanAltLabel --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*)) --synonyms=wikidataAltLabel
 
 
-## Result and disscussion 
+## Result and disscussion: 
 
 # Getpapers:
 
