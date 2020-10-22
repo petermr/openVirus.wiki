@@ -1,5 +1,7 @@
 # WikiCite Conference 2020
 
+https://meta.wikimedia.org/wiki/WikiCite/2020_Virtual_conference
+
 ## Invitation
 We are invited to speak at WikiCite Virtual Conference on October 28th. Due to the pandemic, this year the conference will be held completely online and the format is a good opportunity for sharing with the global community the ongoing projects around WikiCite. 
  
