@@ -223,6 +223,8 @@ Refines the sparql out. Output looks like. #Time taken 1:00 mins.
 
 ``FIGURE 7: ami dict OUTPUT``
 
+[RESULTS UPLOADED TO GIT](https://github.com/petermr/openVirus/tree/master/dictionaries/drug/dic_drug9_final)
+
 
 ***# DISCLAMIER TIME TAKEN DEPENDS ON THE NETWORK***
 
