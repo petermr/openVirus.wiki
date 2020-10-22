@@ -18,10 +18,12 @@ Get papers is a freely available tool which runs in command prompt. It collects 
 _Get papers used to create corpus of viral epidemic in drug_
 
 
-general code: `````getpapers -q <"project  title "> -o <file name> -x -p -k <number of papers requied>`````
+general code: ````getpapers -q <"project  title "> -o <file name> -x -p -k <number of papers requied>````
 
 
-**project code**:``getpapers -q "viral epidemics and antiviral drugs" -o drug_corpus -x -p -k 1000``
+**project code**:
+
+                 getpapers -q "viral epidemics and antiviral drugs" -o drug_corpus -x -p -k 1000
 
 
 **Project code helps to build corpus of 950+ research articles with full text and xml file**
@@ -34,7 +36,9 @@ Ami section which is used to section the research papers into the front, body, b
 
 General code:`ami -p <cproject> section`
 
-**Project code**:`ami –p drug_corpus section`
+**Project code**:
+
+                ami –p drug_corpus section
 
 
 # ami search: 
@@ -43,9 +47,13 @@ Ami search which search and analysis the terms in your project repository and gi
 General code:`ami –p <cprooject> search –dictionary <term>`
 
 **Project code**:
-             `ami -p drug_corpus search --dictionary drug` (this code finds the drug mentioned in the  research papers)
+                
+                 ami -p drug_corpus search --dictionary drug 
 
-             `ami -p drug_corpus search --dictionary country,disease,drug,virus,funder` 
+(this code finds the drug mentioned in the  research papers)
+
+                 ami -p drug_corpus search --dictionary country,disease,drug,virus,funder
+
 (this code finds the country,disease,drug,virus,funder mentioned in the  research papers)
 
 
@@ -138,13 +146,59 @@ Once results obtained. End sparql point from links and save the file in.xml exte
 # SPARQL Mapping:
 Sparql mapping is used to validate in ami formate using ami dict.
 
-**Code**:`amidict -vv --dictionary drug --directory dic --input sparql_7_lang.xml create --informat wikisparqlxml --sparqlmap wikidataURL=wikidata,wikipediaURL=wikipedia,altNames=wikidataAltLabel,name=wikidataLabel,term=wikidataLabel,Description=wikidataDescription,formulae=wikidataformule,picture=wikidatapicture,Hindi=hindiLabel,Hindi_description=hindi,Hindi_altNames=hindiAltLabel,Tamil=tamilLabel,Tamil_description=tamil,Tamil_altNames=tamilAltLabel,Urdu=urduLabel,Urdu_description=urdu,Urdu_altNames=urduAltLabel,Sanskrit=sanskritLabel,Sanskrit_description=sanskrit,Sanskrit_altNames=sanskritAltLabel,Spanish=spanishLabel,Spanish_description=spanish,Spanish_altNames=spanishAltLabel,Portuguese=portugueseLabel,Portuguese_description=portuguese,Portuguese_altNames=portugueseAltLabel,Hausa=hausaLabel,Hausa_description=hausa,Hausa_altNames=hausaAltLabel, German=germanLabel,German_description=german,German_altNames=germanAltLabel
- --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*)) --synonyms=wikidataAltLabel
-`
+**Code**:
+
+          amidict -vv --dictionary drug --directory dic --input sparql_7_lang.xml create --informat wikisparqlxml --sparqlmap wikidataURL=wikidata,wikipediaURL=wikipedia,altNames=wikidataAltLabel,name=wikidataLabel,term=wikidataLabel,Description=wikidataDescription,formulae=wikidataformule,picture=wikidatapicture,Hindi=hindiLabel,Hindi_description=hindi,Hindi_altNames=hindiAltLabel,Tamil=tamilLabel,Tamil_description=tamil,Tamil_altNames=tamilAltLabel,Urdu=urduLabel,Urdu_description=urdu,Urdu_altNames=urduAltLabel,Sanskrit=sanskritLabel,Sanskrit_description=sanskrit,Sanskrit_altNames=sanskritAltLabel,Spanish=spanishLabel,Spanish_description=spanish,Spanish_altNames=spanishAltLabel,Portuguese=portugueseLabel,Portuguese_description=portuguese,Portuguese_altNames=portugueseAltLabel,Hausa=hausaLabel,Hausa_description=hausa,Hausa_altNames=hausaAltLabel, German=germanLabel,German_description=german,German_altNames=germanAltLabel --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*)) --synonyms=wikidataAltLabel
+
 
 ## Result and disscussion 
 
-Get papers collected freely available papers from EUROPMC. 
+Getpapers:
 
-***WILL BE UPDATED SOON***
+Collected freely available papers from EUROPMC. Once getpapers command executive, Time taken 2:00 mins.
+
+![getpapers](https://user-images.githubusercontent.com/66299927/96823232-a9de0500-1449-11eb-8df4-96d17e9be4c6.png)
+
+
+ ``FIGURE 1: OUTPUT OF GETPAPERS`` 
+
+AMI section:
+
+
+Results of ami section. It sections the papers in the directory.
+
+![amisection](https://user-images.githubusercontent.com/66299927/96823505-486a6600-144a-11eb-9170-c6797852663c.png)
+
+
+``FIGURE 2: OUTPUT OF AMI SECTION`` 
+
+AMI search:
+
+
+Results are in the form of table , histogram and in the each folder results.
+
+![amisearch](https://user-images.githubusercontent.com/66299927/96823690-a139fe80-144a-11eb-9c16-fef288408c20.png)
+
+
+``FIGURE 3: OUTPUT OF AMI SEARCH IN FOLDER``
+
+![amisearchtable](https://user-images.githubusercontent.com/66299927/96823693-a434ef00-144a-11eb-9b11-4fe7cb266ba5.png)
+
+
+``FIGURE 4: OUTPUT OF AMI SEARCH IN TABLE WITH FREQUENCY``
+
+HISTOGRAM RESULTS WILL BE UPDATED SOON 
+
+SPARQL:
+
+
+Results will be displayed. It contains Wikidata Id,molecular name,molecular formula,compound picture,molecular Alt Label,molecular description,wikipedia link(English,தமிழ்,हिन्दी,اردو,spanish,sanskrit,español,Português,Deutsche,Hausa)
+
+![SPARQL](https://user-images.githubusercontent.com/66299927/96824348-37baef80-144c-11eb-93b7-e04684bd993c.png)
+
+
+``FIGURE 5: RESULTS OF SPARQL``
+
+
+***PAGE UNDER CONSTRUCTION***
 
