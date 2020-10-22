@@ -209,7 +209,10 @@ After end sparql point from links and save the file in.xml extension at local ma
 
 ![SPARQL.XML](https://user-images.githubusercontent.com/66299927/96860189-14aa3300-1480-11eb-9127-d9e2a3f7a13d.png)
 
-``FIGURE 6: SPARQL.XML OUTPUT`` 
+
+``FIGURE 6: SPARQL.XML OUTPUT``
+
+[RESULTS UPLOADED TO GIT](https://github.com/petermr/openVirus/blob/master/dictionaries/drug/sparql_drug9.xml) 
 
 
 # AMI DICT: 
