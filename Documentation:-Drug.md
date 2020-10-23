@@ -1,3 +1,6 @@
+![azithromycin](https://user-images.githubusercontent.com/66299927/97041319-039b1800-158d-11eb-907f-10916b210b0d.png)![chloroquine](https://user-images.githubusercontent.com/66299927/97041424-2cbba880-158d-11eb-960a-9945a6e3d6ea.png)![C7H5NS2](https://user-images.githubusercontent.com/66299927/97042821-39d99700-158f-11eb-92e8-c090dbb73561.png)
+ ![Remdesivir](https://user-images.githubusercontent.com/66299927/97041973-fb8fa800-158d-11eb-810b-eb77356adc64.png)
+
 ## **OWNER: PRUTHIV RAJAN**
 
 
