@@ -76,6 +76,7 @@ In this mini project, we will be able to find diseases with the help of `disease
 #### Dictionary
 * The names of all diseases are updated in the dictionary of diseases which are helpful in searching particular diseases' words in the articles, just like the dictionary contains a store of words.
 * It's source is ICD-10(by WHO) and Wikidata and it was created using ami.
+* It's a multilingual dictionary ( contains english,hindi,tamil,Kannada,Spanish, Portuguese)
 #### Corpus 950 (disease)
 * This is a group of articles which is based on viral epidemics and diseases. These articles contain information regarding diseases which are to be simplified.
 * This is a group of 950 articles that have been downloaded from EPMC via getpapers.
@@ -92,14 +93,14 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 * The query service by wikidata. It has everything included from Wikipedia and even more.
 * In this mini project we needed ICD-10 code for Diseases and wanted the result in different languages.
 * We obtained primarily the following result.
-(https://w.wiki/ZCr)
+(https://w.wiki/csN) results in for languages.
 
 ### Work done ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) 
 * I have read about getpapers and EPMC and also I have read about advanced search in EPMC and reading its articles too.
 * I read wikidata and learned to update the dictionary.
 * Also updated the Dictionary with the help of Wikidata Query Service with the ICD-10 codes.
 * So far I have manually classified some articles as True and False Positives.
-* Created a SPARQL query for multilingual `disease` dictionary.
+* Created a SPARQL query for multilingual(six languages) `disease` dictionary.
 
 ### My goal   ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+)
 * As said that if diseases are known, then we can give medicines accordingly.  Therefore, our main goal will be to find out the names of diseases that co-occur during viral epidemics and work accordingly.
