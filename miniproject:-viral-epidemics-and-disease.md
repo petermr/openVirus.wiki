@@ -93,7 +93,7 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 * The query service by wikidata. It has everything included from Wikipedia and even more.
 * In this mini project we needed ICD-10 code for Diseases and wanted the result in different languages.
 * We obtained primarily the following result.
-(https://w.wiki/csN) results in for languages.
+[CLICK HERE](https://w.wiki/csN) results in four languages.
 
 ### Work done ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+) 
 * I have read about getpapers and EPMC and also I have read about advanced search in EPMC and reading its articles too.
