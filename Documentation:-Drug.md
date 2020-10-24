@@ -163,7 +163,7 @@ Collected freely available papers from EUROPMC. Once getpapers command executive
 
 
 
- ``FIGURE 1: OUTPUT OF GETPAPERS`` 
+ ``FIGURE 1: OUTPUT OF GETPAPERS`` [FULL RESULTS](https://github.com/petermr/openVirus/tree/master/miniproject/drug)
 
 # AMI section:
 
@@ -190,12 +190,12 @@ Results are in the form of table , histogram and in the each folder results. #Ti
 
 
 
-``FIGURE 4: OUTPUT OF AMI SEARCH IN TABLE WITH FREQUENCY``
+``FIGURE 4: OUTPUT OF AMI SEARCH IN TABLE WITH FREQUENCY`` [FULL RESULTS](https://github.com/petermr/openVirus/blob/master/miniproject/drug/full.dataTables.html)
 
 ![allplots](https://user-images.githubusercontent.com/66299927/97083838-9476ff80-1630-11eb-8199-4e167ce809bc.png)
 
 
-``FIGURE 5: ALL PLOTS OF .SVG FILE``
+``FIGURE 5: ALL PLOTS OF .SVG FILE`` [FULL RESULTS](https://github.com/petermr/openVirus/blob/master/miniproject/drug/__cooccurrence/allPlots.svg)
 
 
 # SPARQL:
@@ -215,9 +215,7 @@ After end sparql point from links and save the file in.xml extension at local ma
 ![SPARQL.XML](https://user-images.githubusercontent.com/66299927/96860189-14aa3300-1480-11eb-9127-d9e2a3f7a13d.png)
 
 
-``FIGURE 6: SPARQL.XML OUTPUT``
-
-[RESULTS UPLOADED TO GIT](https://github.com/petermr/openVirus/blob/master/dictionaries/drug/sparql_drug9.xml) 
+``FIGURE 6: SPARQL.XML OUTPUT``[FULL RESULTS](https://github.com/petermr/openVirus/blob/master/dictionaries/drug/sparql_drug9.xml) 
 
 
 # AMI DICT: 
@@ -226,9 +224,7 @@ Refines the sparql out. Output looks like. #Time taken 1:00 mins.
 
 ![SPARQL MAPPING](https://user-images.githubusercontent.com/66299927/96860405-59ce6500-1480-11eb-84d2-8d4d25972406.png)
 
-``FIGURE 7: ami dict OUTPUT``
-
-[RESULTS UPLOADED TO GIT](https://github.com/petermr/openVirus/tree/master/dictionaries/drug/dic_drug9_final)
+``FIGURE 7: ami dict OUTPUT`` [FULL RESULTS](https://github.com/petermr/openVirus/tree/master/dictionaries/drug/dic_drug9_final)
 
 
 ***# DISCLAMIER TIME TAKEN DEPENDS ON THE NETWORK***
