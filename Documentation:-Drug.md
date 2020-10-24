@@ -27,10 +27,10 @@ general code: ````getpapers -q <"project  title "> -o <file name> -x -p -k <numb
 
 **project code**:
 
-                 getpapers -q "viral epidemics and antiviral drugs" -o drug_corpus -x -p -k 1000
+                 getpapers -q "viral epidemics and antiviral drugs" -o drug -x -p -k 800
 
 
-**Project code helps to build corpus of 950+ research articles with full text and xml file**
+**Project code helps to build corpus of 750+ research articles with full text and xml file**
 
 # ami: 
 ami is freely available software which is used to scrap and annotate research papers.
@@ -44,21 +44,21 @@ General code:`ami -p <cproject> section`
 
 **Project code**:
 
-                ami –p drug_corpus section
+                ami –p drug section
 
 
 # ami search: 
 Ami search which search and analysis the terms in your project repository and gives the frequency is terms and the histogram of your corpus.
 
-General code:`ami –p <cprooject> search –dictionary <term>`
+General code:`ami –p <cprooject> search –dictionary <path>`
 
 **Project code**:
                 
-                 ami -p drug_corpus search --dictionary drug 
+                 ami -p drug search --dictionary dict/drug
 
 (this code finds the drug mentioned in the  research papers)
 
-                 ami -p drug_corpus search --dictionary country,disease,drug,virus,funder
+                 ami -p drug search --dictionary dict/country dict/disease dict/drug dict/virus dict/funder dict/testTrace dict/npi dict/zoonosis
 
 (this code finds the country,disease,drug,virus,funder mentioned in the  research papers)
 
