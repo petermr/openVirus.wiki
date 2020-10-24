@@ -53,14 +53,10 @@ Ami search which search and analysis the terms in your project repository and gi
 General code:`ami –p <cprooject> search –dictionary <path>`
 
 **Project code**:
-                
-                 ami -p drug search --dictionary dict/drug
-
-(this code finds the drug mentioned in the  research papers)
 
                  ami -p drug search --dictionary dict/country dict/disease dict/drug dict/virus dict/funder dict/testTrace dict/npi dict/zoonosis
 
-(this code finds the country,disease,drug,virus,funder mentioned in the  research papers)
+(this code finds the country,disease,drug,virus,funder,test and traces,non pharmaceutical intervention,zoonosis mentioned in the  research papers)
 
 
 # SPARQL:
@@ -163,7 +159,8 @@ Sparql mapping is used to validate in ami formate using ami dict.
 
 Collected freely available papers from EUROPMC. Once getpapers command executive, #Time taken 2:00 mins.
 
-![getpapers](https://user-images.githubusercontent.com/66299927/96823232-a9de0500-1449-11eb-8df4-96d17e9be4c6.png)
+![getpapers](https://user-images.githubusercontent.com/66299927/97083656-2aaa2600-162f-11eb-98cc-14d6c74f83b5.png)
+
 
 
  ``FIGURE 1: OUTPUT OF GETPAPERS`` 
@@ -173,7 +170,8 @@ Collected freely available papers from EUROPMC. Once getpapers command executive
 
 Results of ami section. It sections the papers in the directory.#Time taken 1:30 mins.
 
-![amisection](https://user-images.githubusercontent.com/66299927/96823505-486a6600-144a-11eb-9170-c6797852663c.png)
+![amisection](https://user-images.githubusercontent.com/66299927/97083682-6e9d2b00-162f-11eb-9289-3962727d0ce3.png)
+
 
 
 ``FIGURE 2: OUTPUT OF AMI SECTION`` 
@@ -183,17 +181,22 @@ Results of ami section. It sections the papers in the directory.#Time taken 1:30
 
 Results are in the form of table , histogram and in the each folder results. #Time taken 1:00 mins.
 
-![amisearch](https://user-images.githubusercontent.com/66299927/96823690-a139fe80-144a-11eb-9c16-fef288408c20.png)
+![amisearchfolder](https://user-images.githubusercontent.com/66299927/97083716-ad32e580-162f-11eb-9cf3-5f0f9d0800ff.png)
 
 
 ``FIGURE 3: OUTPUT OF AMI SEARCH IN FOLDER``
 
-![amisearchtable](https://user-images.githubusercontent.com/66299927/96823693-a434ef00-144a-11eb-9b11-4fe7cb266ba5.png)
+![amifullsearchtable](https://user-images.githubusercontent.com/66299927/97083772-0b5fc880-1630-11eb-9134-91969dc5546f.png)
+
 
 
 ``FIGURE 4: OUTPUT OF AMI SEARCH IN TABLE WITH FREQUENCY``
 
-HISTOGRAM RESULTS WILL BE UPDATED SOON 
+![allplots](https://user-images.githubusercontent.com/66299927/97083838-9476ff80-1630-11eb-8199-4e167ce809bc.png)
+
+
+``FIGURE 5: ALL PLOTS OF .SVG FILE``
+
 
 # SPARQL:
 
