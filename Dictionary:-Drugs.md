@@ -80,6 +80,9 @@ Dictionary contains:
 * Wikipedia link  
 * Language : English,தமிழ்,हिन्दी,اردو,spanish,sanskrit 
 
+***
+### SPANISH DRUG DICTIONARY FROM SPARQL
+
 ````
 SELECT ?wikidata ?wikidataLabel ?wikipedia ?wikidataAltLabel ?wikidataDescription ?wikidataformule ?wikidatapicture ?spanish ?spanishLabel ?spanishaltLabel ?spanishwikipedia WHERE {
   ?wikidata wdt:P31 wd:Q12140;
