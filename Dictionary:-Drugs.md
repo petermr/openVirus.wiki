@@ -79,5 +79,22 @@ Dictionary contains:
 * Molecular description
 * Wikipedia link  
 * Language : English,தமிழ்,हिन्दी,اردو,spanish,sanskrit 
+
+````
+SELECT ?wikidata ?wikidataLabel ?wikipedia ?wikidataAltLabel ?wikidataDescription ?wikidataformule ?wikidatapicture ?spanish ?spanishLabel ?spanishaltLabel ?spanishwikipedia WHERE {
+  ?wikidata wdt:P31 wd:Q12140;
+    wdt:P274 ?wikidataformule;
+    wdt:P117 ?wikidatapicture.
+  OPTIONAL { ?spanishwikipedia schema:about ?wikidata; schema:isPartOf <https://es.wikipedia.org/> }
+  SERVICE wikibase:label {
+    bd:serviceParam wikibase:language "es".
+## Selecting the prefered label
+    ?wikidata skos:altLabel ?spanishaltlabel .
+    ?wikidata rdfs:label ?spanishLabel .
+    ?wikidata schema:description ?spanish ;
+  } 
+  }
+
+````
 ***
 
