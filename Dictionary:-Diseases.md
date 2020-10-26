@@ -11,7 +11,7 @@ From `Wikidata` using Wikidata Query Service (SPARQL).
 
 The `latest` and `multilingual` dictionary - From `ICD-10` and `SPARQL`.
 ### Creation : 
-The creation of these 4 `disease` dictionaries are mentioned at
+The creation of these 5 `disease` dictionaries are mentioned at
 
 https://github.com/petermr/openVirus/tree/master/dictionaries/diseases/disease_dict.md
 ### Find here :
@@ -24,11 +24,16 @@ Created dictionary derived from SPARQL as
 
 i) `synonym` dictionary - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_synonym.xml
 
-ii) `latest` dictionary with `ICD-10 codes` - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_icd10.xml
+ii) `latest` dictionary with `ICD-10 codes` - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease.xml
 
-iii) `multilingual` dictionary of 3 languages - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_lang.xml
+iii) `multilingual` dictionary of 6 languages - https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_snh16Oct.xml
+
+* `Spanish dictionary` : https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/enfermedad.xml
+
 ### Need to be done : 
 To **iterate synonyms** in the `disease` dictionaries for getting accurate results for `ami search`.
+
+* * *
 
 * * *
 
