@@ -5,6 +5,8 @@ Priya
 ## collaborators:
 Dheeraj Kumar
 
+Aishwarya
+
 ## miniproject summary
 Please read the [INITIAL SUMMARY](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-disease#initial-summary) section first, if you have any difficulties in this section.
 #### proposed activities
@@ -26,19 +28,21 @@ Please read the [INITIAL SUMMARY](https://github.com/petermr/openVirus/wiki/mini
 * Annotated map with the obtained data.  ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) `NOT STARTED`
 
 ## corpora ![#f0b215](https://via.placeholder.com/15/FFFF00/000000?text=+) `CREATED`
+1. English
 * Initially the communal corpus `epidemic50noCov` will be used. (A small test corpus for using the large corpus `disease`)
 * Later a corpus of 950 articles created in `disease` corpus, using the syntax `getpapers -q "viral epidemics AND human NOT COVID NOT corona virus NOT SARS-Cov-2" -o disease -f disease/log.txt -k 950 -x -p`, will be used.
+2. Spanish
+* For testing the `Spanish disease` dictionary (in order to create further other language dictionaries), it was created from [Redalyc](https://www.redalyc.org/)
 
 ## dictionaries
 * Disease [[Details](https://github.com/petermr/openVirus/wiki/Dictionary:-Diseases)]
-* [Valid Disease Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/disease.xml) [[Details](https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_dict.md#valid-dictionary)- Please refer the previous sections for better understanding.]
+* [Valid Disease Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/disease.xml) [[Details](https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/disease_dict.md#valid-dictionary)]
 
 ## software
 * `getpapers` to create the corpus of 950 articles by downloading from `EPMC`.
 * `AMI` for creating DataTables, creating and using dictionaries, sectioning.
-* `SPARQL` for creating dictionaries.
-* `KNIME` for workflow and analytics. 
-* `keras`, `Jupyter Notebook` [*Python*] for binary classification.
+* `SPARQL` for creating dictionaries. 
+* `Jupyter Notebook` [*Python*] for binary classification & display.
 
 ## constraints
 
@@ -62,6 +66,8 @@ Please read the [INITIAL SUMMARY](https://github.com/petermr/openVirus/wiki/mini
 9. for `SPARQL` - https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL
 
 10. for ML technique `jupyter notebook` is used - https://github.com/petermr/openVirus/wiki/Jupyter-Notebooks#data-preparation-for-ml
+
+11. the Spanish corpus is at - https://github.com/petermr/openVirus/tree/master/miniproject/disease/spanish
 
 * * *
 
@@ -111,22 +117,21 @@ This is a Pub Med Central website with a lot of scientific research knowledge ar
 * * *
 
 ## Challenging ![#F03C15](https://via.placeholder.com/15/f03c15/000000?text=+) 
-1. Learning `KNIME` for workflow and analytics.
-2. Learning `Keras` and Python code in `Jupyter Notebook` to use in binary classification.
+1. Learning Python code in `Jupyter Notebook` to use in binary classification.
 
 ## Issue Rectification ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+)
-### Splitting 950 corpus for `ami search`
+## Splitting 950 corpus for `ami search`
 1. The 950 article corpus was large in size and hence using `ami search` popped the [OutOfMemoryError](https://github.com/petermr/openVirus/issues/73).
 2. Hence, the `disease` corpus (Cproject) was split into 4-parts consisting of 200-250 Ctrees.
 3. Then, `ami search` was used in each parts successfully, which created DataTables.
 4. The test details at https://github.com/petermr/openVirus/wiki/ami-search#running-ami-search-in-disease-dictionary
-### `_cooccurence` folder
+## `_cooccurence` folder
 1. Primarily in Windows `amisearch` created an empty `_cooccurence` folder.
 2. After debugging, AMI was [updated](https://github.com/petermr/openVirus/wiki/Tools:-ami3#updating-ami3) which gave the desired result in `_cooccurence` folder.
 3. Thus the error was rectified.
 
 ## Update  ![#C5F015](https://via.placeholder.com/15/c5f015/000000?text=+)
-### Uploading corpus to GitHub
+## Uploading corpus to GitHub
 (Reference from [Ambreen's update](https://github.com/petermr/openVirus/wiki/miniproject:-viral-epidemics-and-country#-update-2) )
 1. Download VS code and clone the openVirus repository into your system.
 2. Open the `openVirus` folder in VS code (don't close it).
@@ -137,10 +142,13 @@ See [this video](https://www.youtube.com/watch?v=Fk12ELJ9Bww) for other clarific
 
 _NOTE_ : If already had cloned the repository, first **pull** the repo and then push the changes.
 
-### Using Valid dictionary for `ami search`
+## Using Valid dictionary for `ami search`
 1. The syntax used in above [ami search](https://github.com/petermr/openVirus/wiki/ami-search#running-ami-search-in-disease-dictionary) used the `in-build disease` dictionary.
 2. To use the [Valid Disease Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/disease.xml), the whole path must be specified in the syntax as follows:
 ```
 ami -p <Cproject> search --dictionary openVirus/cambiohack2020/dictionaries/disease.xml
 ```
 *NOTE* : `<Cproject>` must be **replaced** by the **name of your Cproject**, the one that contain `Ctrees`.
+
+## Spanish corpus RESULTS
+1. The [Spanish dictionary](https://github.com/petermr/openVirus/blob/master/dictionaries/diseases/enfermedad.xml) created, gave the results [[here](https://github.com/petermr/openVirus/blob/master/miniproject/disease/spanish)] on using the `ami search`.
