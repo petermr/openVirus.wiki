@@ -46,3 +46,7 @@ Oct. 7th 2020
 
 [Barcamp](https://www.open-science-conference.eu/barcamp/oscigeneme/) was a one-day event in which
 Dr. Peter Murray-Rust, Shweata Hegde, Dr. Ambreen Hamadani, and Simon Worthington jointly gave a 15-minute presentation on Open Notebook Science, OpenVirus and Open Climate Knowledge. Slides for the presentation can be found, [here](https://doi.org/10.5281/zenodo.4071623). Throughout the day, we held various sessions on the crisis of science, demonstrating our tools, machine learning using Jupyter Notebook, and so on.
+
+7. **Wikicite 2020**
+
+LINK: https://www.youtube.com/watch?v=4kQnT5Yra1U
