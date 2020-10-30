@@ -15,7 +15,7 @@ Wrapping complex programs and environment for distribution. Currently aimed at
 * bundling resources (e.g. articles, derived material, etc.)
 
 ## installation of Docker
-* ?Follow instructions on: https://www.docker.com/?
+* Follow instructions on: https://docs.docker.com/docker-for-windows/install/
 
 ## Platform problems
 ### Windows Home
@@ -39,12 +39,34 @@ If the system doesn't meet the said requirements, the workaround is to install [
 * how to distribute gigabyte files
 
 ## projects
+Make sure the `hello-world` example of docker works in your shell/command prompt.
 
 ### getpapers
 
-Bundle:
-* Node / or installation script?
-* getpapers.js or installation script?
+Primary instructions from : https://github.com/bauhuasbadguy/getpapers
+
+#### For Windows:
+#### Installation : 
+1. Create a `Dockerfile` without `.txt` extension using [notepad++](https://notepad-plus-plus.org/downloads/) named as `Dockerfile`.
+2. Write the following commands in the `Dockerfile`
+```
+FROM node:slim
+WORKDIR /usr/src/app
+RUN npm install --global getpapers
+```
+3. Now, give the command `docker build -t paper_getter .`
+
+_SECURITY WARNING (may be shown) : Means that the get papers JavaScript library is using outdated tools but its only a problem if you're using those tools for a public facing server._
+
+#### Usage : 
+
+To download PMCs from EPMC, use the command
+```
+docker run -it --rm --name get-papers -v <path>/<Cproject>:/<Cproject>  paper_getter getpapers -k <limit> -p -x -o /<Cproject> --query 'viral epidemics'
+```
+_`<path>` - path of the directory of the `Dockerfile`._
+_`<limit>` - number of entries needed.
+_`<Cproject>` - directory name of the files to be stored._ 
 
 ### ami
 AMI was Dockerised for the `forest-plot` subset. Cannot find code ATM
