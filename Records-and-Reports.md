@@ -791,5 +791,29 @@ PMR, Rajan, Vanisha, Shweata, Ambreen, Anugrah, Ayush, Mukul, Dheeraj
 - Enhance the dashboard to include links to Wikidata, and make it multilingual. 
 - Discussed the rough outline for Wikicite presentation. More information can be found [here](https://docs.google.com/spreadsheets/d/13SRBY-MmTswUTmQW9boskUHfdIJsNq2eaKiAEHqMbF8/edit?usp=sharing)
 
+## Meeting Record 
 
+### Date: 2nd November 2020
 
+### Participants:
+ PMR, GY, Shweata, Aishwarya, Ambreen, Ayush, Vanisha, Vaishali, Dheeraj, Kareena, Rajan, Anugrah
+ 
+### Key Points:
+1. Discussed on the new and exciting directions to the project. The mini-projects would continue to be worked upon. Along with that, we would also have the Plant Science component to the project, in the future.
+
+2. We will also have new software projects:
+* `getpapers` in Python 
+* `ami-search` in Python
+* `ami-words` in Python
+* display in Python
+* containerisation using Docker 
+* Dictionary testing
+
+Each of these software projects will have an issue, and it will have to:
+* collect mini teams
+* specify goals in detail
+* propose an architecture
+* build proof-of-concept (PoC)
+* Test-driven development (TDD)
+
+3. Briefly went over the test Jupyter Notebook, PMR had written. We then reviewed various libraries useful for our purposes of text mining. Link to the notebook discussed can be found, [here](https://github.com/petermr/ami3/blob/master/src/ipynb/text.ipynb)
