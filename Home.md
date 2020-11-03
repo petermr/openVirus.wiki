@@ -36,7 +36,7 @@ We have 8 mini-projects. The details about each one of these can be found below:
 |Vanisha Arora, Om Prakash|[[Miniproject:Testing and tracing in viral epidemics]] (Who reports Test and Trace strategies)|[Testing and Tracing Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/testTrace.xml)|
 
 ## 2. Jupyter Notebooks
-We have done a lot of work in Jupyter Notebook Follow the links below to find out more.  
+We have done a lot of work in Jupyter Notebook. Follow the links below to find out more.  
 https://github.com/petermr/openVirus/tree/master/jupyter
 https://github.com/petermr/openVirus/blob/master/Wikicite%20Presentations%20of%20presenters/Wikimedia_Hamadani_1.ipynb
 https://github.com/petermr/openVirus/blob/master/Wikicite%20Presentations%20of%20presenters/Wikimedia_Hamadani_2.ipynb
@@ -44,7 +44,7 @@ https://github.com/petermr/openVirus/blob/master/Wikicite%20Presentations%20of%2
 # Future Directions
 ### 1. The 8 projects are roughly split into:
 
--  **Country, Disease, Drug, Organization** . These are generic to  almost any biomedical project. We should continue to clear them up and maintain them and offer them to the world. They are clearly based directly on Wikidata. The next are specific to viruses and epidemics and less well developed. They probably need more cleaning
+-  **Country, Disease, Drug, Organization** These are generic to almost any biomedical project. We should continue to clear them up and maintain them and offer them to the world. They are clearly based directly on Wikidata. The next is specific to viruses and epidemics and less well developed. They probably need more cleaning
 -  **Human Virus, TestTrace, NPI, Zoonosis.**  
 _Action_: Create a (meta-)dictionary project with a specification, testing/validation so that we know dictionaries are fit for purpose. 
 
@@ -66,7 +66,7 @@ b.  `ami-words` so we can do word frequencies from CProjects
 c. `ami-search` for better search and more tools such as regex, abbreviations, etc.  
 
 (b. and c. will possibly be multilingual).  
-ALL software development should be testable (Python unittest and be test-driven-development TDD).
+ALL software development should be testable (Python unit test and be test-driven-development TDD).
 
 **We expect there to be 4-5 software miniprojects*.*
 * dictionaries/validation/maintenance
@@ -78,4 +78,4 @@ ALL software development should be testable (Python unittest and be test-driven-
 Every project must have:
 * an Issue
 * at least 2 people, one of whom should represent the users
-* Every project should be reviewed/crossvalidated by non-project members.
+* Every project should be reviewed/cross-validated by non-project members.
