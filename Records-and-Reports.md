@@ -817,3 +817,25 @@ Each of these software projects will have an issue, and it will have to:
 * Test-driven development (TDD)
 
 3. Briefly went over the test Jupyter Notebook, PMR had written. We then reviewed various libraries useful for our purposes of text mining. Link to the notebook discussed can be found, [here](https://github.com/petermr/ami3/blob/master/src/ipynb/text.ipynb)
+
+
+## Meeting Record
+
+### Participants
+PMR, Ayush, Dheeraj, Vanisha, Ayush, Shweata, Mukul, Rajan
+
+### Key Points
+- Getting to know each other's computational backgrounds.  
+- New Repository for development purposes 
+
+### Technical Discussion
+- Algorithms + Data Structure(**`ami` dictionaries, CProject**, in our case) = Programs
+- JATS(Journal Archiving and Interchange Tag Set) https://jats.nlm.nih.gov/archiving/tag-library/1.3d1/element/arc-elem-sec-intro.html 
+- What are the problems that we run into when we use terms(given by the dictionary) to search the papers?
+  - Synonyms- That's where Wikidata is helpful
+  - Not knowing the context in which the terms are used
+  - General concepts(like 'illness' or anything that can't be represented in a term) can't be retrieved from papers easily
+- EPMC(where you get data from, in JATS) -> clean, classify -> text mining  
+Text mining tools in python- `nltk` `textblob` , `glob`
+
+- Went over PMR's Jupyter Notebook. https://github.com/petermr/ami3/blob/master/src/ipynb/text.ipynb
