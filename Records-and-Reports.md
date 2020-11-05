@@ -764,7 +764,7 @@ PMR,priya,kareena,rajan,ambreen,vaishali,vanisha,charles, dheeraj, anugrah, shwe
 - Changes made in COAR ppt
 - Debugging people's problems and resolving issues
 
-### Meeting Record
+### Meeting Record 
 
 ### Date: 12th Oct. 2020
 
@@ -778,7 +778,7 @@ PMR, Rajan, Vanisha, Shweata, Ambreen, Anugrah, Ayush, Mukul, Dheeraj
 - New members were allocated mini-projects. Ayush to work with Ambreen on Countries, and Mukul to work with Kareena on Virus.
 - openVirus repository is becoming very huge. New GitHub repository specially dedicated to Dictionaries and Mini-corpora. 
 
-### Meeting Record
+### Meeting Record 28
 
 ### Date: 19th Oct. 2020
 
@@ -819,7 +819,8 @@ Each of these software projects will have an issue, and it will have to:
 3. Briefly went over the test Jupyter Notebook, PMR had written. We then reviewed various libraries useful for our purposes of text mining. Link to the notebook discussed can be found, [here](https://github.com/petermr/ami3/blob/master/src/ipynb/text.ipynb)
 
 
-## Meeting Record
+## Meeting Record 
+### Date: 5th Nov. 2020
 
 ### Participants
 PMR, Ayush, Dheeraj, Vanisha, Ayush, Shweata, Mukul, Rajan
