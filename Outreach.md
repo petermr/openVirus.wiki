@@ -47,6 +47,18 @@ Oct. 7th 2020
 [Barcamp](https://www.open-science-conference.eu/barcamp/oscigeneme/) was a one-day event in which
 Dr. Peter Murray-Rust, Shweata Hegde, Dr. Ambreen Hamadani, and Simon Worthington jointly gave a 15-minute presentation on Open Notebook Science, OpenVirus and Open Climate Knowledge. Slides for the presentation can be found, [here](https://doi.org/10.5281/zenodo.4071623). Throughout the day, we held various sessions on the crisis of science, demonstrating our tools, machine learning using Jupyter Notebook, and so on.
 
-7. **Wikicite 2020**
+7. **Wikicite 2020**  
+
+Oct. 28th 2020  
+
+The whole openVirus team, along with Dr Peter Murray-Rust, Arianna Becerril García (from Redaylyc), Dasapta Erwin Irawan (Indonesian Pre-Print Server) and Daniel Mietchen(Scholia) presented at Wikicite. We had presenters speaking in different languages like Hindi, Spanish (in the spirit of multilingualism). Our discussion of an hour and 40 min included:
+- Our History with Wikimedia
+- Community Building, Overview of openVirus and multilingualism 
+- Showcasing our progress and results using **Jupyter Notebook**
+- Redalyc and Open Access (Arianna)
+- Indonesian Pre-Print Server (Dasapta)
+- Scholia and other Wikimedia tools (Daniel)
+- Several Demonstrations on how we use Wikidata, running a search on Spanish corpus, and so on. 
+- Q&A (https://etherpad.wikimedia.org/p/OpenVirus_WikiCite_Conference)
 
 LINK: https://www.youtube.com/watch?v=4kQnT5Yra1U
