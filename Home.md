@@ -34,7 +34,9 @@ We have 8 mini-projects. The details about each one of these can be found below:
 |Kareena Singh, Jitu Ram Bhargav   |[[miniproject: viral epidemics and viruses]] (What are the main viruses causing epidemics)|[Virus Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/virus.xml)|
 |Sana Saifi     |[[miniproject: viral epidemics and zoonoses ]] (what is the role of zoonosis i.e.,animal hosts?)|[Zoonosis Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/zoonosis.xml)            |
 |Vanisha Arora, Om Prakash|[[Miniproject:Testing and tracing in viral epidemics]] (Who reports Test and Trace strategies)|[Testing and Tracing Dictionary](https://github.com/petermr/openVirus/blob/master/cambiohack2020/dictionaries/testTrace.xml)|  
-All the dictionaries are made available on our [Dictionary](https://github.com/petermr/dictionary) GitHub page. 
+
+
+- **All the dictionaries are made available on our [Dictionary](https://github.com/petermr/dictionary) GitHub page.** 
 
 ## 2. Jupyter Notebooks
 We have done a lot of work in Jupyter Notebook. Follow the links below to find out more.  
@@ -81,6 +83,6 @@ Every project must have:
 * at least 2 people, one of whom should represent the users
 * Every project should be reviewed/cross-validated by non-project members.  
 
-New repo for the developmental purpose has been created to better manage our work. Link to openvirusdev GitHub page can be found [here](https://github.com/petermr/openvirusdev).
+**New repo for the developmental purpose has been created to better manage our work. Link to openvirusdev GitHub page can be found [here](https://github.com/petermr/openvirusdev).**
 
  
