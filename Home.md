@@ -83,6 +83,6 @@ Every project must have:
 * at least 2 people, one of whom should represent the users
 * Every project should be reviewed/cross-validated by non-project members.  
 
-**New repo for the developmental purpose has been created to better manage our work. Link to openvirusdev GitHub page can be found [here](https://github.com/petermr/openvirusdev).**
+**New repo for the developmental purpose has been created to better manage our work. Link to `openvirusdev` GitHub page can be found [here](https://github.com/petermr/openvirusdev).**
 
  
