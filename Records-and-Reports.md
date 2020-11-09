@@ -840,3 +840,19 @@ PMR, Ayush, Dheeraj, Vanisha, Ayush, Shweata, Mukul, Rajan
 Text mining tools in python- `nltk` `textblob` , `glob`
 
 - Went over PMR's Jupyter Notebook. https://github.com/petermr/ami3/blob/master/src/ipynb/text.ipynb
+
+## Meeting Record
+
+## Date: 09th Nov. 2020
+
+## Participants: PMR, GY, Anugrah, Ayush, Dheeraj, Shweata
+
+
+## Key Points
+- Presentation on Wednesday
+- Discussed the current status of each member's project
+- https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/ 
+- https://docs.python.org/3/howto/unicode.html
+
+## Technical Discussions
+- Have classes. Classes have attributes and methods. 
