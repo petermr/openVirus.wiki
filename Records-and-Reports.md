@@ -849,10 +849,10 @@ Text mining tools in python- `nltk` `textblob` , `glob`
 
 
 ## Key Points
-- Presentation on Wednesday
+- Presentation(MPhil Computational Biology Seminar Series) on Wednesday. PMR, Ambreen and Shweata to present. 
 - Discussed the current status of each member's project
-- https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/ 
-- https://docs.python.org/3/howto/unicode.html
 
 ## Technical Discussions
-- Have classes. Classes have attributes and methods. 
+- https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/ 
+- https://docs.python.org/3/howto/unicode.html
+- Have classes in Python. Classes have attributes and methods. 
