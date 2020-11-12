@@ -856,3 +856,30 @@ Text mining tools in python- `nltk` `textblob` , `glob`
 - https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/ 
 - https://docs.python.org/3/howto/unicode.html
 - Have classes in Python. Classes have attributes and methods. 
+
+## Meeting Record:
+#### Date: 12th Nov. 2020
+#### Participants: PMR, Aishwarya, Ayush, Dheeraj, Mukul, Rajan, Shweata
+### Key Points:
+- Everybody shared their ideas for new software tools. 
+The following are the ideas that came up.
+#### New Softwares:
+- Words tool (Keywords and Stopwords)
+- Dictionary Editor
+- Sections Search
+- Summarizer
+- Wikipedia links  
+
+Dictionary Editor, Sections Search and Words tool would be the most relevant term. 
+
+- Dictionary Editor
+  - Remove unnecessary terms
+  - Duplicate terms
+  - Heteronyms 
+  - Collaborative editor
+  - Context
+  - Versioning system
+
+Tasks:
+- Ayush: To find more about Version Control in GitHub
+- 
