@@ -870,7 +870,7 @@ The following are the ideas that came up.
 - Summarizer
 - Wikipedia links  
 
-Dictionary Editor, Sections Search and Words tool would be the most relevant term. 
+Dictionary Editor, Sections Search and Words tool would be the most relevant. 
 
 - Dictionary Editor
   - Remove unnecessary terms
