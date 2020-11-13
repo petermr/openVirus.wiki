@@ -861,18 +861,19 @@ Text mining tools in python- `nltk` `textblob` , `glob`
 #### Date: 12th Nov. 2020
 #### Participants: PMR, Aishwarya, Ayush, Dheeraj, Mukul, Rajan, Shweata
 ### Key Points:
-- Everybody shared their ideas for new software tools. 
+- Everybody shared their ideas for new software tools, and describe it in a sentence. 
 The following are the ideas that came up.
-#### New Softwares:
-- Words tool (Keywords and Stopwords)
-- Dictionary Editor
-- Sections Search
-- Summarizer
-- Wikipedia links  
+#### New Softwares by each member:
+- Words tool (Keywords and Stopwords) - Ayush and Aishwarya
+- Dictionary Editor - Shweata
+- Sections Search - PMR
+- Summarizer - Mukul
+- Wikipedia links - Rajan
+- Enhanced Display - Dheeraj 
 
-Dictionary Editor, Sections Search and Words tool would be the most relevant. 
-
-- Dictionary Editor
+Dictionary Editor, Sections Search and Words tool would be the most relevant pertaining to the current requirements of the project.   
+We first decided to work on Dictionary Editor.
+- Dictionary Editor: Each of the members present in the meeting came up with the below list of items which the Dictionary Editor needs to encompass. 
   - Remove unnecessary terms
   - Duplicate terms
   - Heteronyms 
