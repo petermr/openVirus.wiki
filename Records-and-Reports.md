@@ -884,3 +884,18 @@ We first decided to work on Dictionary Editor.
 Tasks:
 - Ayush: To find more about Version Control in GitHub
 - Unit Test
+
+## Meeting Record
+
+### Date: 16th Nov. 2020
+
+### Participants: PMR, Ayush, Aishwarya, Anugrah, Dheeraj, Shweata
+
+### Key Points
+- Dictionary Editor- Opened an issue
+- Review of what a Dictionary is
+  - Dictionaries are in .XML format
+  - Root element is Dictionary, and it must have a title. And it's got a number of entry elements. Entry element has a large number of attributes. 
+  - Synonyms are child elements under entry
+- `update.ipynb` A Jupyter Notebook to validate the dictionaries.
+- What we hope to do is to validate our dictionary against the openvirus schema in Jupyter Notebook
