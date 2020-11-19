@@ -899,3 +899,9 @@ Tasks:
   - Synonyms are child elements under entry
 - `update.ipynb` A Jupyter Notebook to validate the dictionaries.
 - What we hope to do is to validate our dictionary against the openvirus schema in Jupyter Notebook
+
+## Meeting Record 
+### Participants: PMR, Shweata, Rajan, Ambreen, Vanisha, Dheeraj, Anugrah
+### Key Points
+- Find out where the latest dictionaries are. Moved the latest ones to `dictionary` repository. Moved the new ones to Dictionary repository. 
+- We then checked and validated those dictionaries using the Jupyter Notebook Peter had written (available on our dictionary repository.  
