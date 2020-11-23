@@ -823,7 +823,7 @@ Each of these software projects will have an issue, and it will have to:
 ### Date: 5th Nov. 2020
 
 ### Participants
-PMR, Ayush, Dheeraj, Vanisha, Ayush, Shweata, Mukul, Rajan
+PMR, Ayush, Dheeraj, Vanisha, Vaishali, Ayush, Shweata, Mukul, Rajan
 
 ### Key Points
 - Getting to know each other's computational backgrounds.  
@@ -905,4 +905,17 @@ Tasks:
 ### Date: 19th Nov. 2020
 ### Key Points
 - Find out where the latest dictionaries are. Moved the latest ones to `dictionary` repository. Moved the new ones to Dictionary repository. 
-- We then checked and validated those dictionaries using the Jupyter Notebook Peter had written (available on our dictionary repository.  
+- We then checked and validated those dictionaries using the Jupyter Notebook Peter had written (available on our dictionary repository. 
+
+ ## Meeting Record 
+### Participants: PMR, Ayush, Vanisha, Dheeraj, Anugrah, Aishwarya
+### Date: 23rd Nov. 2020
+### Key Points:
+- Dictionary specification: PMR created an issue https://github.com/petermr/dictionary/issues/2
+- What a dictionary contains- Dictionary elements: Attributes, child elements, entry, etc.
+- How software is developed in practice- How "Customers" provide formal requirements and the implementer creates and test the code.
+- A brief discussion on Regular expressions (RegExp)
+- Miniprojects updates: 
+    - Aishwarya to work with Dheeraj on the miniproject: "Diseases".
+    - Ayush to work with Vanisha on "Test and trace".
+    - Anugrah to work on " Non-pharmaceutical interventions".
