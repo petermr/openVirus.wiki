@@ -934,7 +934,7 @@ Tasks:
   -  Retrieve entries for the list of Q Ids to add synonyms, language equivalents, etc.
 -  Ambreen to draft a list of ancillary files for creating and maintaining dictionaries. 
 - Examples:
-  -Jupyter Notebook
-  -MD for explaining the files, names and purposes. (Converge on a communal naming scheme),
-  -SPARQL query,
-  -SPARQL-XML output
+  - Jupyter Notebook
+  - MD for explaining the files, names and purposes. (Converge on a communal naming scheme),
+  - SPARQL query,
+  - SPARQL-XML output
