@@ -919,3 +919,22 @@ Tasks:
     - Aishwarya to work with Dheeraj on the miniproject: "Diseases".
     - Ayush to work with Vanisha on "Test and trace".
     - Anugrah to work on " Non-pharmaceutical interventions".
+
+## Meeting Record
+### Participants: PMR, Ambreen, Dheeraj, Shweata, Vanisha, Anugrah
+### Date: 30th Nov. 2020
+### Key points:
+- Discussed the recent problem that we encountered with SPARQL query, as reported by Dheeraj. More info, here(https://www.wikidata.org/wiki/Wikidata:Request_a_query#Re-running_queries_on_earlier_versions_of_Wikidata)
+- We should record our Wikidata Queries so that we don't encounter similar problems. 
+- Reviewed Test and Trace dictionary created by Vanisha. Synonyms and language equivalents need to be added.
+- Reviewed Country, Organisation and Disease dictionary as well.
+- Related items need to be added in the organisation dictionary.
+- PMR raised several questions about Wikidata, here.  
+- Communal Tasks:
+  -  Retrieve entries for the list of Q Ids to add synonyms, language equivalents, etc.
+-  Ambreen to draft a list of ancillary files for creating and maintaining dictionaries. 
+- Examples:
+  -Jupyter Notebook
+  -MD for explaining the files, names and purposes. (Converge on a communal naming scheme),
+  -SPARQL query,
+  -SPARQL-XML output
