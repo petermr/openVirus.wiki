@@ -947,3 +947,4 @@ Tasks:
 - People were added to the dictionary repository. 
 - github.com/petermr/dictionary/issues/3 We now have a way to save all our queries (with the help of RESTful URL) in the dictionary itself. Look at the comment of this issue to know more.
 -  We were joined by Matthew Dunstan, today. Peter demonstrated the progress on the battery project so far.
+- We are starting to come up with a unified Dictionary Naming Scheme. Follow the link to know more. https://github.com/petermr/dictionary/wiki/Dictionary:-Naming-Scheme
