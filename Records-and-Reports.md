@@ -940,7 +940,8 @@ Tasks:
   - SPARQL-XML output
 
 ## Meeting Record
-### Participants: PMR, Shweata, Dheeraj, Vanisha, Matthew Dunstan
+### Participants: PMR, Shweata, Dheeraj, Vanisha, Matthew Dunstan, Ambreen
+
 ### Date: 3rd Dec. 2020
 ### Key points: 
 - We had a chat about the importance of AI in Science. We are building some of the foundations of this revolution. We also discussed about DeepMind, a recent breakthrough that came about in the field of protein folding problem.
