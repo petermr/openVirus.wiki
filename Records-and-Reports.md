@@ -929,7 +929,7 @@ Tasks:
 - Reviewed Test and Trace dictionary created by Vanisha. Synonyms and language equivalents need to be added.
 - Reviewed Country, Organisation and Disease dictionary as well.
 - Related items need to be added in the organisation dictionary.
-- PMR raised several questions about Wikidata, here.  
+- PMR raised several questions about Wikidata to the Wikimedia community.  
 - Communal Tasks:
   -  Retrieve entries for the list of Q Ids to add synonyms, language equivalents, etc.
 -  Ambreen to draft a list of ancillary files for creating and maintaining dictionaries. 
@@ -938,3 +938,12 @@ Tasks:
   - MD for explaining the files, names and purposes. (Converge on a communal naming scheme),
   - SPARQL query,
   - SPARQL-XML output
+
+## Meeting Record
+### Participants: PMR, Shweata, Dheeraj, Vanisha, Matthew Dunstan
+### Date: 3rd Dec. 2020
+### Key points: 
+- We had a chat about the importance of AI in Science. We are building some of the foundations of this revolution. We also discussed about DeepMind, a recent breakthrough that came about in the field of protein folding problem.
+- People were added to the dictionary repository. 
+- github.com/petermr/dictionary/issues/3 We now have a way to save all our queries (with the help of RESTful URL) in the dictionary itself. Look at the comment of this issue to know more.
+-  We were joined by Matthew Dunstan, today. Peter demonstrated the progress on the battery project so far.
