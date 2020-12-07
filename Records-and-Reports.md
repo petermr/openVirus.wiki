@@ -968,8 +968,8 @@ Tasks:
 | Rajan                  | Vanisha                 |
 | New PlantScience Intern| Vaishali                |  
 
-- Ayush: Tech-Lead 
-- Aishwarya: Project Manager ( Record, Keeping things up to date. Are the unit test* passings? Tutorials? Where people are at, right now? and so on)  
+- Ayush, Ambreen: Tech-Lead 
+- Aishwarya, Shweata: Project Manager ( Record, Keeping things up to date. Are the unit test* passings? Tutorials? Where people are at, right now? and so on)  
 - *Unit test is important. Automated tests on an application to ensure that the application meets the intended design.
 - alpha testing  -> Preliminary tests for software. 
 - beta testing -> Find and report errors. The errors could be Keyboards, Character, Time Zones, date, File system.   
@@ -977,4 +977,7 @@ Tasks:
 - Wiki pages for each of the two our tech projects 
   - https://github.com/petermr/dictionary/wiki/Project:-update-dictionary
   - https://github.com/petermr/dictionary/wiki/Project:-dictionary-based-search
+- Requirments for Search Mini-Project:
+  - a way of determining the type of an article (scientific article, review, comment, editorial ...).
+  - a way of identifying and (re)naming sections
 
