@@ -949,3 +949,32 @@ Tasks:
 - github.com/petermr/dictionary/issues/3 We now have a way to save all our queries (with the help of RESTful URL) in the dictionary itself. Look at the comment of this issue to know more.
 -  We were joined by Matthew Dunstan, today. Peter demonstrated the progress on the battery project so far.
 - We are starting to come up with a unified Dictionary Naming Scheme. Follow the link to know more. https://github.com/petermr/dictionary/wiki/Dictionary:-Naming-Scheme
+
+### Meeting Record
+### Date: 7th Dec. 2020
+### Participants: PMR, Ambreen, Aishwarya, Dheeraj, Shweata
+### Key Points:
+- One person running a project is always fragile. Communal projects are the way to go.
+- Mini-Tech Project:
+  - Dictionary-based search
+  - Updating dictionaries
+- Divide ourselves into groups to work on the mini-tech project.   
+
+| Updating Dictionary | Dictionary-Based Search | 
+| --- | --- |
+| Shweata                | Aishwarya               |
+| Dheeraj                | Ayush                   |
+| Ambreen                | Anugrah                 |
+| Rajan                  | Vanisha                 |
+| New PlantScience Intern| Vaishali                |  
+
+- Ayush: Tech-Lead 
+- Aishwarya: Project Manager ( Record, Keeping things up to date. Are the unit test* passings? Tutorials? Where people are at, right now? and so on)  
+- *Unit test is important. Automated tests on an application to ensure that the application meets the intended design.
+- alpha testing  -> Preliminary tests for software. 
+- beta testing -> Find and report errors. The errors could be Keyboards, Character, Time Zones, date, File system.   
+- REPORT PROBLEM. Don't try to fix it yourself. 
+- Wikipages for each of the two our tech projects 
+  - https://github.com/petermr/dictionary/wiki/Project:-update-dictionary
+  - https://github.com/petermr/dictionary/wiki/Project:-dictionary-based-search
+- 
