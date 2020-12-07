@@ -952,7 +952,7 @@ Tasks:
 
 ### Meeting Record
 ### Date: 7th Dec. 2020
-### Participants: PMR, Ambreen, Aishwarya, Dheeraj, Shweata
+### Participants: PMR, Ambreen, Aishwarya, Dheeraj, Shweata, Ayush
 ### Key Points:
 - One person running a project is always fragile. Communal projects are the way to go.
 - Mini-Tech Project:
@@ -974,7 +974,7 @@ Tasks:
 - alpha testing  -> Preliminary tests for software. 
 - beta testing -> Find and report errors. The errors could be Keyboards, Character, Time Zones, date, File system.   
 - REPORT PROBLEM. Don't try to fix it yourself. 
-- Wikipages for each of the two our tech projects 
+- Wiki pages for each of the two our tech projects 
   - https://github.com/petermr/dictionary/wiki/Project:-update-dictionary
   - https://github.com/petermr/dictionary/wiki/Project:-dictionary-based-search
-- 
+
