@@ -981,3 +981,12 @@ Tasks:
   - a way of determining the type of an article (scientific article, review, comment, editorial ...).
   - a way of identifying and (re)naming sections
 
+## Meeting Record
+### Date: 10th Dec. 2020
+### Participants: PMR, Ambreen, Anugrah, Aishwarya, Dheeraj, Shweata
+### Key Points:
+- PMR: We need to agree on data and not the code. 
+- PMR suggested the use of PyCharm for writing code
+- Ambreen demonstrated Smart Sheep Breeder (Decision Support System developed by her), received feedback.
+- All new topics will be discussed in discussions rather than slack. 
+- Discussed the use of unittests and PMR demonstrated with an example (test code)
