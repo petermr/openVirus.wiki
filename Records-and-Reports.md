@@ -990,3 +990,13 @@ Tasks:
 - Ambreen demonstrated Smart Sheep Breeder (Decision Support System developed by her), received feedback.
 - All new topics will be discussed in discussions rather than slack. 
 - Discussed the use of unittests and PMR demonstrated with an example (test code)
+
+## Meeting Record
+### Date: 14th Dec. 2020
+### Participants: PMR, Ayush, Dheeraj, Shweata, Anugrah, Ambreen
+### Key Points:
+- Jupyter Notebook, though useful in several fronts, isn't scalable. 
+- https://dev.to/codemouse92/series/290 -> We will follow the structures given in this series. 
+- Structuring projects is really important and often not talked. 
+- PMR created a new project in dictionary repository. 
+- unittest
