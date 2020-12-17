@@ -1000,3 +1000,7 @@ Tasks:
 - Structuring projects is really important and often not talked. 
 - PMR created a new project in dictionary repository. 
 - unittest
+
+
+Records for the meetings are now moved to https://github.com/petermr/dictionary/wiki/Records-of-Meetings  
+All further meetings are recorded in the dictionary repository. 
