@@ -1,4 +1,4 @@
-`getpapers` (https://github.com/petermr/openVirus/wiki/getpapers), the primary scrapper that we've been using so far, is written in Java and requires `node` to run. Driven by the problems of maintaining and extending the Node-based `getpapers`, we've decided to re-write the whole thing in Python and call it `pygetpapers`. 
+`getpapers` (https://github.com/petermr/openVirus/wiki/getpapers), the primary scraper that we've been using so far, is written in Java and requires `Node.js` to run. Driven by the problems of maintaining and extending the Node-based `getpapers`, we've decided to re-write the whole thing in Python and call it `pygetpapers`. 
 
 ### People
 1. PMR
@@ -9,3 +9,4 @@
 ### Our Initial Plans
 PMR: This project is well suited to a modular approach, both in content and functionality. For example, each target repo is a subproject and as long as the framework is well designed it should be possible to add repos independently. An important aspect (missing at the moment) is "how to add a new repo" for example.
 ### Requirements and Bugs to Fix
+
