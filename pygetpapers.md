@@ -9,4 +9,7 @@
 ### Our Initial Plans
 PMR: This project is well suited to a modular approach, both in content and functionality. For example, each target repo is a subproject and as long as the framework is well designed it should be possible to add repos independently. An important aspect (missing at the moment) is "how to add a new repo" for example.
 ### Requirements and Bugs to Fix
+- General API
+- Sort the Date
+- Specifically, download only the Review, Research etc.
 
