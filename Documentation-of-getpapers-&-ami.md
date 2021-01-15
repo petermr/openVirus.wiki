@@ -48,7 +48,7 @@ ami is a framework for gathering, searching, transforming scholarly publications
 
 #### 1. Install Java 
 - You can download and install java using https://java.com/en/download/
-- Make sure you have the latest version, in my case version 1.8 
+- Make sure you have the latest version, in my case version java 13.0.2 
 - Test the installation by giving the command `java -version` in command prompt 
 
 #### 2. Install latest JDK
