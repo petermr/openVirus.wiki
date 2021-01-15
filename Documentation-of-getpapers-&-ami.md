@@ -41,6 +41,44 @@ The tool was used to retrieve 200 papers on the topic, 'embelia ribes' with the 
 1. 0 error messages.
 2. 2 warnings (`warn: This version of getpapers wasn't built with this version of the EuPMC api in mind; warn: getpapers EuPMCVersion: 5.3.2 vs. 6.5 reported by api`).
 
+# ami
+ami is a framework for gathering, searching, transforming scholarly publications, oriented towards STEMM (Science, technology, Engineering, Medicine, Maths).
+
+### Installation of `ami`
+
+#### 1. Install Java 
+- You can download and install java using https://java.com/en/download/
+- Make sure you have the latest version, in my case version 1.8 
+- Test the installation by giving the command `java -version` in command prompt 
+
+#### 2. Install latest JDK
+- Download and install the latest jdk for your OS from https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html
+- Set path of contentmine directory and jdk using the following link 
+https://github.com/petermr/tigr2ess/blob/master/installation/windows/set_path/set_path.md
+
+#### 3. Install git
+- Download and install latest git using https://git-scm.com/downloads
+- Launch git bash 
+- Test the installation by giving the command `git -version` in command prompt
+
+#### 4. Install maven
+- Download and install maven using https://maven.apache.org/install.html
+- Extract all files
+- Set path variable 
+- Test installation using `mvn -version` and get `apache maven version 3.6.3` 
+
+* Open your command prompt and enter the following commands
+
+```
+git clone https://github.com/petermr/ami3.git
+cd ami3
+mvn install -Dmaven.test.skip=true 
+```
+This will let you install and build `ami`
+
+- Test your installation using `ami --help` and if `ami` is installed the commands to be used for `ami` are listed.
+
+
 
 
 
