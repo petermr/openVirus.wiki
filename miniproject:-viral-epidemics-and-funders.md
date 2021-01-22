@@ -103,6 +103,7 @@ Simranleen Singh + Shweata Hegde
  }
  LIMIT 20000000
 ```
+
 * **SPARQL output**: https://github.com/petermr/openVirus/blob/master/dictionaries/funders/sparql2ami/funder.sparql.xml
 
 * **SPARQL output refined using ami SPARQL mapping:**
@@ -113,6 +114,8 @@ Simranleen Singh + Shweata Hegde
 amidict -vv --dictionary funders --directory mydictionaries --input funder.sparql.xml create --informat wikisparqlxml --sparqlmap wikidataURL=Funder,term=FunderLabel,name=FunderLabel,country=CountryLabel,crossrefid=crossrefid,description=FunderDescription,wikipediaURL=wikipedia,wikidataURL=Funder --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*)) --synonyms=wikidataAltLabel
 ```
 Final dictionary: https://github.com/petermr/openVirus/blob/master/dictionaries/funders/sparql2ami/funder.xml
+#### Refined sparql query 
+Click,[here](https://query.wikidata.org/#%23%20Organization%0ASELECT%20DISTINCT%20%3FOrganizationLabel%20%3FOrganization%20%3FCountry%20%3FCountryLabel%20%28GROUP_CONCAT%28DISTINCT%20%3FcrossrefidLabel%3Bseparator%3D%22%2C%22%29%20as%20%3FcrossrefIds%29%20%28GROUP_CONCAT%28DISTINCT%20%3FinstanceofLabel%3Bseparator%3D%22%2C%22%29%20as%20%3Fds%29%20%0A%0AWHERE%20%7B%0A%20%20%3FOrganization%20wdt%3AP3153%20%3Fcrossrefid%20.%0A%20%20%3FOrganization%20wdt%3AP31%20%3Finstanceof%20.%0A%20%20%3FOrganization%20wdt%3AP17%20%3FCountry%20.%0A%20%20%0A%20%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22.%20%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Fcrossrefid%20rdfs%3Alabel%20%3FcrossrefidLabel%20.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3FCountry%20rdfs%3Alabel%20%3FCountryLabel%20.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Finstanceof%20rdfs%3Alabel%20%3FinstanceofLabel%20.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3FOrganization%20rdfs%3Alabel%20%3FOrganizationLabel%20.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%0A%0A%7D%20%7D%0AGROUP%20BY%20%3FOrganization%20%3FOrganizationLabel%20%3FCountry%20%3FCountryLabel) and it will take you to wikidata sparql query service. 
 #### Updated syntax to create the dictionary
 ```
 amidict -vv --dictionary organization --directory _sparlendpoint  --input sparql_organization.xml create --informat wikisparqlxml --sparqlmap wikidataURL=Organization,term=OrganizationLabel,name=OrganizationLabel,country=CountryLabel,crossrefIDs=crossrefIds,description=description,wikidataURL=Organization --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*))
