@@ -35,4 +35,20 @@ Why? This is not part of getpapers. It is already done by `ami`
 Out of scope. This is ami-search.
 
 ### Requirements from PMR (not exhaustive)
+
 #### default number of hits
+
+##### motivation
+`getpapers` had no default for number of hits (`-k` option). This often resulted in downloading the whole database. High priority
+
+#### choice of cursor size
+##### motivation
+User should be able to set number of hits per page. This wasn't explicit in `getpapers`. May also be able to restart failed searches. Low priority.
+
+#### query builder
+##### motivation
+The use of brackets and quotes can be confusing and lead to errors. It will also be useful when querying using a list of terms. Medium priority
+
+
+
+
