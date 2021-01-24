@@ -1,13 +1,29 @@
-`getpapers` (https://github.com/petermr/openVirus/wiki/getpapers), the primary scraper that we've been using so far, is written in Java and requires `Node.js` to run. Driven by the problems of maintaining and extending the Node-based `getpapers`, we've decided to re-write the whole thing in Python and call it `pygetpapers`. 
+## Background
+`getpapers` (https://github.com/petermr/openVirus/wiki/getpapers), the primary scraper that we've been using so far, is written in Javascript and requires `Node.js` to run. Driven by the problems of maintaining and extending the Node-based `getpapers`, we've decided to re-write it in Python and call it `pygetpapers`. 
+
+`getpapers` has been used for EPMC and occasionally for other repos. At present these have different APIs and functions. It's unclear whether we need a general abstraction or whether each API must have its own architecture.
+
+
+
+
+## Priority
+This is medium priority as we already have a working `getpapers`. The 
 
 ## People
 1. PMR
 2. Ayush
 3. Dheeraj
 4. Shweata
+and input from the community which uses `getpapers`.
 
-## Our Initial Plans
+## Initial Plans
 PMR: This project is well suited to a modular approach, both in content and functionality. For example, each target repo is a subproject and as long as the framework is well designed it should be possible to add repos independently. An important aspect (missing at the moment) is "how to add a new repo" for example.
+
+## architecture
+Any revision of getpapers should start with the current architecture. 
+
+### action
+Need an architecture diagram of `getpapers` with explanations.
 
 ## Repos
 ### EPMC
