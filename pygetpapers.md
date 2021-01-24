@@ -8,7 +8,39 @@
 
 ### Our Initial Plans
 PMR: This project is well suited to a modular approach, both in content and functionality. For example, each target repo is a subproject and as long as the framework is well designed it should be possible to add repos independently. An important aspect (missing at the moment) is "how to add a new repo" for example.
-### Requirements and Bugs to Fix
+
+### Repos
+#### EPMC
+This is essential.
+
+##### comment
+The EPMC API is fairly typical. Does it correspond to a known standard? 
+
+##### action
+Identify which API functionality is 
+* MUST be included
+* MAY be useful
+* should NOT be included (there are many bibliographic fields we don't need.)
+
+#### crossref
+This is metadata from publishers. It's very variable. It may include abstracts but often does not.
+
+##### action 
+What fields do we wish to retrieve?
+
+Analyze the query. How much (a) semantic (b) syntactic overlap with EPMC
+
+#### arXiv
+Physics, maths, compsci preprints. 
+non-semantic fulltext as PDF, word, TeX. No XML.
+
+#### comments 
+Low priority for biosciences
+
+
+### Requirements and Bugs to Fix (@ayush)
+=====
+
 These are much too general. 
 Who contributed them?
 Please expand:
@@ -53,9 +85,22 @@ The use of brackets and quotes can be confusing and lead to errors. It will also
 
 #### Segregation of papers based on whether they are full text or not 
 ##### motivation
+Many of our tools require fulltext and it may be useful to exclude others.
+
+##### comment
 This might be done by simply sorting the papers based on their size (there might be a better way). This shall ensure the user knows which folder to open and what to expect. 
 
-#### Download the dataset if available (PMR's brilliant idea)  
+It may be possible to exclude non-fulltext in the search.
+
+#### Download supplemental datasets if available 
+
 ##### motivation
-Datasets are the foundation of almost all research. 
+Some papers have data mounted on the publisher's server ("supplemental data", "supporting information"). 
+
+##### comment
+`getpapers` has a `--supp` option. Does this do what we want?
+
+Many papers reference data through links in the fulltext. This would require HTTP-request to download. They could vary a lot in size or number. 
+
+Should this be automatic or an interactive facility after the text downloads (e.g. in a dashboard).
 
