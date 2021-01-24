@@ -49,6 +49,13 @@ User should be able to set number of hits per page. This wasn't explicit in `get
 ##### motivation
 The use of brackets and quotes can be confusing and lead to errors. It will also be useful when querying using a list of terms. Medium priority
 
+### Requirements from Ambreen H 
 
+#### Segregation of papers based on whether they are full text or not 
+##### motivation
+This might be done by simply sorting the papers based on their size (there might be a better way). This shall ensure the user knows which folder to open and what to expect. 
 
+#### Download the dataset if available (PMR's brilliant idea)  
+##### motivation
+Datasets are the foundation of almost all research. 
 
