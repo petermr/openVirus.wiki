@@ -7,14 +7,15 @@
 
 
 ## Priority
-This is medium priority as we already have a working `getpapers`. The 
+This is medium priority as we already have a working `getpapers`.
 
 ## People
 1. PMR
 2. Ayush
 3. Dheeraj
-4. Shweata
-and input from the community which uses `getpapers`.
+4. Shweata   
+
+And input from the community which uses `getpapers`.
 
 ## Initial Plans
 PMR: This project is well suited to a modular approach, both in content and functionality. For example, each target repo is a subproject and as long as the framework is well designed it should be possible to add repos independently. An important aspect (missing at the moment) is "how to add a new repo" for example.
@@ -94,25 +95,8 @@ Has anyone used this? What does it do.
 
 is it documented?
 
-## Requirements and Bugs to Fix (@ayush)
-=====
 
-These are much too general. 
-Who contributed them?
-Please expand:
-
-### General API
-What does this mean?
-
-### Sort the Date
-Which date? 
-
-### Specifically, download only the Review, Research etc.
-This is an EPMC option (I think). What is the current query format? We will need to customise this for the user.
-
-### Add attributes for repository specific functions
-This is too general
-
+## Requirements: 
 ### Add option to get raw files as well as files in format such as xml and pdfs
 Which raw files? Does EPMC have an interface? Do we want these files? Why? What are they used for?
 
@@ -159,6 +143,29 @@ Some papers have data mounted on the publisher's server ("supplemental data", "s
 Many papers reference data through links in the fulltext. This would require HTTP-request to download. They could vary a lot in size or number. 
 
 Should this be automatic or an interactive facility after the text downloads (e.g. in a dashboard).
+
+=====
+## Requirements and Bugs to Fix (@ayush and@ShweataNHegde)
+
+
+These are much too general. 
+Who contributed them?
+Please expand:
+
+### General API
+What does this mean?
+
+### SH and AG: Sort the Articles by Date
+PMR: Which date? 
+
+### SH: Specifically, download only the Review, Research etc.
+#### Motivation
+Having an option to choose the type of article would be a useful feature. An opinion or commentary may not be as useful as Research and Review articles. 
+PMR: This is an EPMC option (I think). What is the current query format? We will need to customise this for the user.
+
+### Add attributes for repository specific functions
+PMR: This is too general
+
 
 =====
 # Manny's Requirements
