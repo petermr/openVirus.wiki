@@ -140,6 +140,9 @@ Some papers have data mounted on the publisher's server ("supplemental data", "s
 #### comment
 `getpapers` has a `--supp` option. Does this do what we want?
 
+### what will the user interface be like. 
+#### it could work on the local browser. 
+
 Many papers reference data through links in the fulltext. This would require HTTP-request to download. They could vary a lot in size or number. 
 
 Should this be automatic or an interactive facility after the text downloads (e.g. in a dashboard).
