@@ -214,3 +214,27 @@ A user-defined **(n)-Term** Proximity query, used in conjunction with a user-def
 ### 4. Allow users to allocate more RAM to both Getpapers and AMI as available and necessary. 
 
 I've got 32Gigs of Ram I'd like to put to good use. If py doesn't automatically adjust to use RAM intelligently, let's have an option to do that manually please.
+
+## Giulia's requirements 
+
+### Only download papers that contain a keyword of interest in a specific section
+
+Even better, being able to have multiple keywords each with its own section specification.
+
+#### motivation
+
+This filters out papers that are not relevant really quickly (e.g. those that only mention a species of interest once in the introduction but actually focus on a different species in the results). Sometimes this is desirable, but often it only bloats the number of results with noise.
+
+#### comment
+
+This is already an option in EPMC's Advanced Search and it looks like `ami` can do it, but being able to filter by section at this step would mean that the downloaded papers are highly relevant.
+
+### Download supplemental datasets if available 
+
+#### motivation
+
+Agree with Ambreen's points above. Some papers have data mounted on the publisher's server ("supplemental data", "supporting information"). This is increasingly the case and very often the data in the supplementary information is useful. It's also often the case that Materials and Methods are published in the supplementary info, which in some cases is now almost 100 pages in length.
+
+#### comment
+
+Again, echoing Ambreen's comment: `getpapers` has a `--supp` option. Does this do what we want?
