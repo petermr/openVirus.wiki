@@ -1,3 +1,8 @@
+# Restful URL of the dictionaries
+- [Country](https://github.com/petermr/openVirus/wiki/openVirus:-SPARQL-queries-of-four-core-dictionaries#country-restful-url)
+- [Disease](https://github.com/petermr/openVirus/wiki/openVirus:-SPARQL-queries-of-four-core-dictionaries#disease-restful-url)
+- [Drug](https://github.com/petermr/openVirus/wiki/openVirus:-SPARQL-queries-of-four-core-dictionaries#drug-restful-url)
+- [Organization](https://github.com/petermr/openVirus/wiki/openVirus:-SPARQL-queries-of-four-core-dictionaries#organization-restful-url) 
 ## Country
 #### Created by Ambreen H.
 SPARQL query:
