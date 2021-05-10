@@ -7,18 +7,18 @@
 
 
 ## Owner: 
-Vaishali Arora
+Vaishali Arora, Shweata N. Hegde
 
 ***
 
 ## Collaborators:
-Simranleen Singh + Shweata Hegde 
+Simranleen Singh
 
 ***
 
-## Miniproject summary:
-* The scientific objective is to find out which are the most active funders to Viral Epidemic research.
-* To retrieve the valuable information about them from the Scientific Literature.  
+## Mini project summary:
+* The scientific objective is to find out which are the most active organization to Viral Epidemic research.
+* To retrieve valuable information about them from the Scientific Literature.  
 
 ***
 
