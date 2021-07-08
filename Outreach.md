@@ -65,3 +65,9 @@ The whole openVirus team, along with Dr Peter Murray-Rust, Arianna Becerril Garc
 - Q&A (https://etherpad.wikimedia.org/p/OpenVirus_WikiCite_Conference)
 
 LINK: https://www.youtube.com/watch?v=4kQnT5Yra1U
+
+8. **Five minute paper search, citizen science, and guides*
+
+A writeup of the above to look at engaging communities, especially Open Energy Modelling Community and interests in Climate and rapid decarbonisation.
+
+About; [Five minute paper search, citizen science, and guides](quick search-citizen-science-guides)
