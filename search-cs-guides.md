@@ -2,8 +2,8 @@
 
 A writeup for sharing with the wider community and the Open Energy Community
 
-Citizen Science Reader
-Today's thoughts on  the overall plan:
+In words of PMR:
+## Citizen Science Reader
 - researcher (includes citizens) formulates a question (selector 1) they are interested in. e.g.
     - invasive plants in 2015-present
     - climate change and nesting sea-birds
