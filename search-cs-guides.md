@@ -21,7 +21,28 @@ In words of PMR:
 
 Note: 1. For CS we'll need to make sure there is a component of active participation for the persons involved as this is a CS prerequisite. 2. SW will look at the idea from the perspective of a Research Library or Public Library providing providing public facing access to academic literature and Open Science resources.
 
-## Reusable module CitiS Project to explore Climate Change in a local context
+## Citizen Science Reader: A Reusable Module 
+
+People must have skills to use research literature. The module learning outcomes are designed to enable the use of modern Open Science infrastructures for finding, using, and sharing scientific literature. 
+
+The module is for researchers using Citizen Science in their project to engage the participants in conversations in formulating research questions and 
+consulting what is know about a topic in existing scientific literature corpus.
+
+### The Activity
+
+The activity will involve using the '5 minute literature search' from CEVOpen with a web browser to search open research literature repositories and sort the results to get up-to-the-minute relevant research to the questions asked.
+
+How its works:
+
+ - The researcher (includes citizens) formulates a question they are interested in, e.g., 
+
+
+
+
+Badges
+
+
+looking to make use of library 
 
 ## Writeup a pitch to Open Energy Community
 
