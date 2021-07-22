@@ -21,7 +21,9 @@ In words of PMR:
 
 Note: 1. For CS we'll need to make sure there is a component of active participation for the persons involved as this is a CS prerequisite. 2. SW will look at the idea from the perspective of a Research Library or Public Library providing providing public facing access to academic literature and Open Science resources.
 
+## Reusable module CitiS Project to explore Climate Change in a local context
+
 ## Writeup a pitch to Open Energy Community
 
-## Writeup as a reusable model CS Project to explore Climate Change in a local context
+
 
