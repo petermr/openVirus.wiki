@@ -23,7 +23,7 @@ Note: 1. For CS we'll need to make sure there is a component of active participa
 
 ## Citizen Science Reader: A Reusable Module 
 
-> Note: We want to be talking to researchers who run Citizen Science projects, and to libaries who would host projects and want to engage the public in their Open Access infrastructures and available research literature.
+> Note: We want to be talking to researchers who run Citizen Science projects, and to libaries who would host projects and want to engage the public in using their Open Access infrastructures and available research literature.
 
 People must have skills to use research literature. The module learning outcomes are designed to enable the use of modern Open Science infrastructures for finding, using, and sharing scientific literature. 
 
@@ -68,12 +68,13 @@ CEVOpen looks to develop guides and badges that can reward participants and demo
 * Github use
 * **please add suggestions**
 
-### The library
+### For the library
 
 * Citizen Science Reader can be carried out remote or in person
 * CEVOpen can be customised to search most open repositories
 * The toolkit can be used in conjunction with other open-infrastructures for example for knowledge graph building, creating custom searches to deal with difficult to manage digital content such as OCR PDFs, as well as integration withmachine learning and AI systems. **Any other ideas appareiated.**
 * The project is in an alpha stage and welcomes engagement and support
+* CEVOpen could be used to provide a 'citizen dashboard' maintained by loacal citizen experts in a variety of tocipcs to show off daily examples of top research related to a given topic.
 
 ***
 
