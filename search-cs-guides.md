@@ -23,16 +23,20 @@ Note: 1. For CS we'll need to make sure there is a component of active participa
 
 ## Citizen Science Reader: A Reusable Module 
 
+> Note: We want to be talking to researchers who run Citizen Science projects, and to libaries who would host projects and want to engage the public in their Open Access infrastructures and available research literature.
+
 People must have skills to use research literature. The module learning outcomes are designed to enable the use of modern Open Science infrastructures for finding, using, and sharing scientific literature. 
+
+CEVOpen is an example of Open Sciece infrastructure and _open search_ software. Having Open Search is important as search engines are the gateway to knowledge as libary indexing systems have been in the past. If these gateway technologies are not transparnt and verifyable then the knowledge they service is in doubt as being reliable and accessible as it is know that commercial providers game such search systems and keep the technology used hidden. No unreliable _closed source_ search software should be allow to be used to access scientific literature if public trust and citizen participation is expect in science.
 
 The module is for researchers using Citizen Science in their project to engage the participants in conversations in formulating research questions and 
 consulting what is know about a topic in existing scientific literature corpus.
 
-### The Activity
+### The activity
 
 The activity will involve using the '5 minute literature search' from CEVOpen with a web browser to search open research literature repositories and sort the results to get up-to-the-minute relevant research to the questions asked.
 
-How its works:
+#### How it works:
 
 CEVOpen carries out two types of search: First, it searches repositories on the web and retreives the papers; Second, it then analysis the local copies of the papers that have been downloaded. The result is a swift and verifable literture search that might have once taken days, weeks, or months.
 
@@ -47,15 +51,32 @@ CEVOpen carries out two types of search: First, it searches repositories on the 
 
 ### CEVOpen: How its works and open-source and Open Notebook Science
 
+CEVOpen is an open-source software that uses Text Data Mining (TDM) to search Open Access literature on open-repositories and to carry out pin-pointed search on the results. For example if it is know that the important part of the downloaded papers is in tables, it can be instructure only to search in tables across multiple documents.
+
+Find out more about CEVOpen on this [GitHub](https://github.com/petermr/CEVOpen) repository.
+
+CEVOpen practices [Open Notebook Science](https://github.com/petermr/CEVOpen/blob/master/OPENNOTEBOOK_Science.md) which mean there is no insider knowledge and all work is open and licenced for the freedom of reuse. 
+
 ### Badges and pathways for learning
 
-Use on different levels: As a service, or dig into the tooling
+CEVOpen can be used on different levels as a web service in the way that a search engine is used or dig into the tooling and aquire further Open Science skills.
+
+CEVOpen looks to develop guides and badges that can reward participants and demonstrate their learning. These badges will include badges for:
+
+* Text Data Minining (TDM)
+* Research literature survey competance
+* Github use
+* **please add suggestions**
 
 ### The library
 
-Remote or in person
+* Citizen Science Reader can be carried out remote or in person
+* CEVOpen can be customised to search most open repositories
+* The toolkit can be used in conjunction with other open-infrastructures for example for knowledge graph building, creating custom searches to deal with difficult to manage digital content such as OCR PDFs, as well as integration withmachine learning and AI systems. **Any other ideas appareiated.**
+* The project is in an alpha stage and welcomes engagement and support
 
-Why CEVOpen - refer to Peter Kraker and open search
+***
+
 
 ## Writeup a pitch to Open Energy Community
 
