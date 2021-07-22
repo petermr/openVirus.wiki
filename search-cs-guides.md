@@ -55,6 +55,8 @@ Use on different levels: As a service, or dig into the tooling
 
 Remote or in person
 
+Why CEVOpen - refer to Peter Kraker and open search
+
 ## Writeup a pitch to Open Energy Community
 
 
