@@ -25,7 +25,7 @@ Note: 1. For CS we'll need to make sure there is a component of active participa
 
 It is of vital importance that people have skills to use research literature. The module learning outcomes are designed to enable the use of modern Open Science infrastructures for finding, using, and sharing scientific literature. 
 
-CEVOpen is an example of _open search_ framework based on text data mining (TDM). Having 'open search' systems is important as search engines are the gateway to scientific knowledge. Search engines cab be _gamed_ to bias certain outcomes or be based on faulty algorithms. CEVOpen is built using Open Science methods so all parts of the system are open and verifyable, even down to a specific 'search results' querie. 
+CEVOpen is an example of _open search_ framework based on text data mining (TDM). Having 'open search' systems is important as search engines are the gateway to scientific knowledge. Search engines cab be _gamed_ to bias certain outcomes or be based on faulty algorithms. CEVOpen is built using Open Science methods so all parts of the system are open and verifyable, even down to a specific 'search results' query. 
 
 The module is for researchers using Citizen Science in their project to engage the participants in conversations in formulating research questions and 
 consulting what is know about a topic in existing scientific literature corpus.
