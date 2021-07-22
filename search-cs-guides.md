@@ -45,14 +45,15 @@ CEVOpen carries out two types of search: First, it searches repositories on the 
 1. Refine and repeat depending on what looks useful
 1. Set on repeat; publish and share
 
-### CEVOpen: How its works and open-source
+### CEVOpen: How its works and open-source and Open Notebook Science
 
-### Badges 
+### Badges and pathways for learning
+
+Use on different levels: As a service, or dig into the tooling
 
 ### The library
 
 Remote or in person
-Share
 
 ## Writeup a pitch to Open Energy Community
 
