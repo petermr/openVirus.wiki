@@ -34,20 +34,25 @@ The activity will involve using the '5 minute literature search' from CEVOpen wi
 
 How its works:
 
+CEVOpen carries out two types of search: First, it searches repositories on the web and retreives the papers; Second, it then analysis the local copies of the papers that have been downloaded. The result is a swift and verifable literture search that might have once taken days, weeks, or months.
+
 1. The researcher (includes citizens) formulates a question they are interested in, 
    1. e.g., What ‘zero-carbon’ plans for rapid 100% decarbonisation and tackling the problem of climate change and are reliable enough for further adoption in cities or regions around the world, for example in: green energy, transport, and housing? Many policies are being implemented and rely on such unverified plans, for example the 'A European Green Deal', but if we want to ensure the public, industry, and governments buy into them - such plans muset be 'Open Science proof' - verifiable, reproducible, and reusable.
    1. e.g.,  A simpler version could be 'What zero-carbon plans can be used for my local schools, city public transport, or municiple buildings, etc.'.
-2. From the 'research questions' a dictionary of terms important to the tocip need to be made. Ten dicionary terms is a good start. These terms are then input input into CEVOpen in the browser and it goes off and collects the top one hundred research papers from you repository of choice - we use Europe PMC as the default as it aggregates many other sources.
-   1. Our example dictionary terms for 'zero-carbon' plans would be: 
- 
+1. From the 'research questions' a dictionary of terms important to the topic need to be made. Ten dicionary terms is a good start. These terms are then input input into CEVOpen in the browser and it goes off and collects the top one hundred research papers from you repository of choice - we use Europe PMC as the default as it aggregates many other sources.
+   1. Our example dictionary terms for 'zero-carbon' plans would be: rapid decarbonisation; zero-carbon; low-carbon; energy planning; decarbonisation; low energy transport; policy and planning; policy; low energy housing; low energy city planning; low energy schools.
+1. CEVOpen local search
+1. Refine and repeat depending on what looks useful
+1. Set on repeat; publish and share
 
+### CEVOpen: How its works and open-source
 
+### Badges 
 
+### The library
 
-Badges
-
-
-looking to make use of library 
+Remote or in person
+Share
 
 ## Writeup a pitch to Open Energy Community
 
