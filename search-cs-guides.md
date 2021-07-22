@@ -21,13 +21,11 @@ In words of PMR:
 
 Note: 1. For CS we'll need to make sure there is a component of active participation for the persons involved as this is a CS prerequisite. 2. SW will look at the idea from the perspective of a Research Library or Public Library providing providing public facing access to academic literature and Open Science resources.
 
-## Citizen Science Reader: A Reusable Module 
+## Citizen Science Reader: A Reusable Module with Open-source Software
 
-> Note: We want to be talking to researchers who run Citizen Science projects, and to libaries who would host projects and want to engage the public in using their Open Access infrastructures and available research literature.
+It is of vital importance that people have skills to use research literature. The module learning outcomes are designed to enable the use of modern Open Science infrastructures for finding, using, and sharing scientific literature. 
 
-People must have skills to use research literature. The module learning outcomes are designed to enable the use of modern Open Science infrastructures for finding, using, and sharing scientific literature. 
-
-CEVOpen is an example of Open Sciece infrastructure and _open search_ software. Having Open Search is important as search engines are the gateway to scientific knowledge as libary indexing systems have been in the past. If these gateway technologies are not transparnt and verifyable then the knowledge they service is in doubt as being reliable and accessible. It is know that commercial providers _game_ such search systems and keep the technology used hidden making them unreliable, for example a search in Google Scholar cannot be saved and replicated and is customized to the individual. No unreliable _closed source_ search software should be allow to be used to access scientific literature if public trust and citizen participation is expect in science.
+CEVOpen is an example of _open search_ framework based on text data mining (TDM). Having 'open search' systems is important as search engines are the gateway to scientific knowledge. Search engines cab be _gamed_ to bias certain outcomes or be based on faulty algorithms. CEVOpen is built using Open Science methods so all parts of the system are open and verifyable, even down to a specific 'search results' querie. 
 
 The module is for researchers using Citizen Science in their project to engage the participants in conversations in formulating research questions and 
 consulting what is know about a topic in existing scientific literature corpus.
@@ -36,9 +34,13 @@ consulting what is know about a topic in existing scientific literature corpus.
 
 The activity will involve using the '5 minute literature search' from CEVOpen with a web browser to search open research literature repositories and sort the results to get up-to-the-minute relevant research to the questions asked.
 
+The activity can be used to share results on a public webpage and update the search as often as is required.
+
 #### How it works:
 
-CEVOpen carries out two types of search: First, it searches repositories on the web and retreives the papers; Second, it then analysis the local copies of the papers that have been downloaded. The result is a swift and verifable literture search that might have once taken days, weeks, or months.
+CEVOpen carries out two types of search: 
+* First, it searches repositories on the web and retreives the papers; 
+* Second, it then analysis the local copies of the papers that have been downloaded. The result is a swift and verifable literture search that might have once taken days, weeks, or months.
 
 1. The researcher (includes citizens) formulates a question they are interested in, 
    1. e.g., What ‘zero-carbon’ plans for rapid 100% decarbonisation and tackling the problem of climate change and are reliable enough for further adoption in cities or regions around the world, for example in: green energy, transport, and housing? Many policies are being implemented and rely on such unverified plans, for example the 'A European Green Deal', but if we want to ensure the public, industry, and governments buy into them - such plans muset be 'Open Science proof' - verifiable, reproducible, and reusable.
