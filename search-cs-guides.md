@@ -61,6 +61,8 @@ CEVOpen practices [Open Notebook Science](https://github.com/petermr/CEVOpen/blo
 
 CEVOpen can be used on different levels as a web service in the way that a search engine is used or dig into the tooling and aquire further Open Science skills.
 
+**Note: Need to get in a part about Wikidata and being multilingual**
+
 CEVOpen looks to develop guides and badges that can reward participants and demonstrate their learning. These badges will include badges for:
 
 * Text Data Minining (TDM)
