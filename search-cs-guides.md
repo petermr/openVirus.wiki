@@ -34,7 +34,12 @@ The activity will involve using the '5 minute literature search' from CEVOpen wi
 
 How its works:
 
- - The researcher (includes citizens) formulates a question they are interested in, e.g., 
+1. The researcher (includes citizens) formulates a question they are interested in, 
+   1. e.g., What ‘zero-carbon’ plans for rapid 100% decarbonisation and tackling the problem of climate change and are reliable enough for further adoption in cities or regions around the world, for example in: green energy, transport, and housing? Many policies are being implemented and rely on such unverified plans, for example the 'A European Green Deal', but if we want to ensure the public, industry, and governments buy into them - such plans muset be 'Open Science proof' - verifiable, reproducible, and reusable.
+   1. e.g.,  A simpler version could be 'What zero-carbon plans can be used for my local schools, city public transport, or municiple buildings, etc.'.
+2. From the 'research questions' a dictionary of terms important to the tocip need to be made. Ten dicionary terms is a good start. These terms are then input input into CEVOpen in the browser and it goes off and collects the top one hundred research papers from you repository of choice - we use Europe PMC as the default as it aggregates many other sources.
+   1. Our example dictionary terms for 'zero-carbon' plans would be: 
+ 
 
 
 
