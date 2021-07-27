@@ -49,11 +49,11 @@ CEVOpen carries out two types of search:
 1. CEVOpen local search on the downloaded papers after giving the papers a scan read. The local searches can be focused on paper setions - introductions, findings, etc., or on content types illustrations or tables - informed by what is though to be the most yielding in the papers.
 1. Refine and repeat depending on what looks useful. The dictionary of initial search terms should be updated as well as reviewing the local full-text search.
 1. CEVOpen downloads the full-text of the papers, as well as PDF copies. It also makes a summary of the results of the frequency of the terms. The who _search results_ package can then be published and shared online.
-1. In addition Wikidata can be used in relationship to the dictionary terms being used and this allows for more advanced semantic querys to be carried out as well as being able to retreive multilingual Wikipedia pages of say English terms used in papers.
+1. In addition Wikidata can be used in relationship to the dictionary terms being used and this allows for more advanced semantic querys to be carried out as well as being able to retrieve multilingual Wikipedia pages of say English terms used in papers.
 
 ### CEVOpen: How its works and open-source and Open Notebook Science
 
-CEVOpen is an open-source software that uses Text Data Mining (TDM) to search Open Access literature on open-repositories and to carry out pin-pointed search on the results. For example if it is know that the important part of the downloaded papers is in tables, it can be instructure only to search in tables across multiple documents.
+CEVOpen is open-source software that uses Text Data Mining (TDM) to search Open Access literature on open-repositories and to carry out pin-pointed searches on the results. For example, if it is known that the important part of the downloaded papers is in tables, it can be instructure only to search in tables across multiple documents.
 
 Find out more about CEVOpen on this [GitHub](https://github.com/petermr/CEVOpen) repository.
 
@@ -61,14 +61,14 @@ CEVOpen practices [Open Notebook Science](https://github.com/petermr/CEVOpen/blo
 
 ### Badges and pathways for learning
 
-CEVOpen can be used on different levels as a web service in the way that a search engine is used or to dig into the tooling and aquire further Open Science skills.
+CEVOpen can be used on different levels as a web service in the way that a search engine is used or to dig into the tooling and acquire further Open Science skills.
 
 **Note: Need to get in a part about Wikidata and being multilingual**
 
 CEVOpen looks to develop guides and badges that can reward participants and demonstrate their learning. These badges will include badges for:
 
-* Text Data Minining (TDM)
-* Research literature survey competance
+* Text Data Mining (TDM)
+* Research literature survey competence
 * Github use
 * **please add suggestions**
 
@@ -76,14 +76,30 @@ CEVOpen looks to develop guides and badges that can reward participants and demo
 
 * Citizen Science Reader can be carried out remote or in person.
 * CEVOpen can be customised to search most open repositories.
-* The toolkit can be used in conjunction with other open-infrastructures for example for knowledge graph building, creating custom searches to deal with difficult to manage digital content such as OCR PDFs, as well as integration withmachine learning and AI systems. **Any other ideas appareiated.**
+* The toolkit can be used in conjunction with other open-infrastructures for example for knowledge graph building, creating custom searches to deal with difficult to manage digital content such as OCR PDFs, as well as integration with machine learning and AI systems. **Any other ideas appreciated.**
 * The project is in an alpha stage and welcomes engagement and support (July 2021)
-* CEVOpen could be used to provide a 'citizen dashboard' maintained by loacal citizen experts in a variety of tocipcs to show off daily examples of top research related to a given topic.
+* CEVOpen could be used to provide a 'citizen dashboard' maintained by local citizen experts in a variety of topics to show off daily examples of top research related to a given topic.
 
 ***
 
 
 ## Writeup a pitch to Open Energy Community
+Climate change is too large a subject for most people to comprehend, so we need to look at particular aspects, where a Citizen scientist is already informed. They know climate change is important, but to measure it they need to see its effect on their discipline. For example, what effect does climate affect the population of insects, the tree cover the rainfall, and so on. What technologies can we muster to help counter the effects - energy production and storage, investment, the built environment? We imagine our citizens who want to ask: "how does climate affect X?", "What can Y do to help in mitigation?".
 
+So we've set up a system, AMI, which can help people find knowledge in the scientific literature. There are several million scientific articles published every year so there will be many examples in every field. For example, we are already working on invasive plant species and would want to ask: "find articles discussing the effect of climate on plant invasions".
 
+We find there are 1600 possible articles in the last 2 years. That's a lot to read, but our pyami system is able to filter it to a readable amount - perhaps by plant type, or geographical region. And it lets us select papers with the most relevant collection of information.
 
+This is much more precise than normal search engines, which normally only give an overview and also don't allow downloading of articles. It's also more friendly since you can select just those parts of the paper you want to read. And there's an overview of a collection of papers in a single table.
+
+The system also allows you to show the data in different ways, for example, plotted on maps or in interactive tables.
+
+And it's extensible, which is where we can help a wide range of disciplines. If you can give AMI a start - a general query - and then select the most promising articles, this selection can be fed back into the system. We call this a "snowball" - start off within a small amount of precise knowledge and re-run the query, The number of relevant answers gets larger - like a snowball. 
+
+This gives the CS a knowledge environment that is constantly improving as you do more searches. It's a human-machine symbiosis.
+
+So what is your interest? Let's explore "climate change and X" together with AMI.
+
+How do we explore? We've found that online workshops - or short hackathons - are very productive.  We install the software - which is open, and takes a minute or two - and start querying. We then collect the initial results, tabulate and display them, and see what the promising next directions are.
+Then we repeat - the snowball process.
+For some citizens, it may be their first encounter with the scientific literature. And they'll find that they can understand a lot of it. And something they can take away and keep working on - as part of an online community.
