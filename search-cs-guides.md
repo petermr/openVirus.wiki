@@ -4,7 +4,7 @@
 - [Citizen Science Reader: A Reusable Module with Open-source Software](#citizen-science-reader--a-reusable-module-with-open-source-software)
 - [Above as article in LIBER CS Guide book](#above-as-article-in-liber-cs-guide-book)
 - [Writeup a pitch to Open Energy Community](#writeup-a-pitch-to-open-energy-community)
-- [Idea! 5 Min Search for GenR](#idea--5-min-search-for-genr)
+- [Idea! 5 Min Search for GenR](#idea-5-min-search-for-genr)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -122,8 +122,18 @@ For some citizens, it may be their first encounter with the scientific literatur
 
 ***
 
-## Idea! 5 Min Search for GenR 
+## Idea 5 Min Search for GenR 
 
 <https://genr.eu/>
+
+For the Open Science blog I edit I am planning to change the blog direction in 2022 to support Open Science coomunities and global knowledge equity. 
+
+To support these communties I am trying to work out the idea of useful content packages for them. Figuring that these communities need users and to profile their servics and programmes I am selecting format to help with those priorities.
+
+I would like to fit the '5 Minute Search' idea into this and get community experts to maintain a lit search that is regularly updated and maybe runs automatically to pull the latest papers.
+
+Adding '5 minute search' would be part of a package including: 1. Blogs; 2. GenR endorsing services and programmes; 3. Lit search; 4. Guides; 5. Barcamps/hacks.
+
+I would then work on getting institutions, funders, startups - to sponsor 'content packages', guides, events.
 
 
