@@ -1,5 +1,12 @@
 # Five Minute Search, Citizen Science, and Guides
 
+- [Citizen Science Reader](#citizen-science-reader)
+- [Citizen Science Reader: A Reusable Module with Open-source Software](#citizen-science-reader--a-reusable-module-with-open-source-software)
+- [Above as article in LIBER CS Guide book](#above-as-article-in-liber-cs-guide-book)
+- [Writeup a pitch to Open Energy Community](#writeup-a-pitch-to-open-energy-community)
+- [Idea! 5 Min Search for GenR](#idea--5-min-search-for-genr)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 A writeup for sharing with the wider community and the Open Energy Community
@@ -115,7 +122,7 @@ For some citizens, it may be their first encounter with the scientific literatur
 
 ***
 
-## 5 Min Search for GenR 
+## Idea! 5 Min Search for GenR 
 
 <https://genr.eu/>
 
