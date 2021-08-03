@@ -1,5 +1,7 @@
 # Five Minute Search, Citizen Science, and Guides
 
+
+
 A writeup for sharing with the wider community and the Open Energy Community
 
 In words of PMR:
@@ -81,9 +83,15 @@ CEVOpen looks to develop guides and badges that can reward participants and demo
 * CEVOpen could be used to provide a 'citizen dashboard' maintained by local citizen experts in a variety of topics to show off daily examples of top research related to a given topic.
 
 ***
+## Above as article in LIBER CS Guide book
 
+SW 2.8.2021
+
+
+***
 
 ## Writeup a pitch to Open Energy Community
+
 Climate change is too large a subject for most people to comprehend, so we need to look at particular aspects, where a Citizen scientist is already informed. They know climate change is important, but to measure it they need to see its effect on their discipline. For example, what effect does climate affect the population of insects, the tree cover the rainfall, and so on. What technologies can we muster to help counter the effects - energy production and storage, investment, the built environment? We imagine our citizens who want to ask: "how does climate affect X?", "What can Y do to help in mitigation?".
 
 So we've set up a system, AMI, which can help people find knowledge in the scientific literature. There are several million scientific articles published every year so there will be many examples in every field. For example, we are already working on invasive plant species and would want to ask: "find articles discussing the effect of climate on plant invasions".
@@ -103,3 +111,12 @@ So what is your interest? Let's explore "climate change and X" together with AMI
 How do we explore? We've found that online workshops - or short hackathons - are very productive.  We install the software - which is open, and takes a minute or two - and start querying. We then collect the initial results, tabulate and display them, and see what the promising next directions are.
 Then we repeat - the snowball process.
 For some citizens, it may be their first encounter with the scientific literature. And they'll find that they can understand a lot of it. And something they can take away and keep working on - as part of an online community.
+
+
+***
+
+## 5 Min Search for GenR 
+
+<https://genr.eu/>
+
+
