@@ -92,8 +92,9 @@ CEVOpen looks to develop guides and badges that can reward participants and demo
 ***
 ## Above as article in LIBER CS Guide book
 
-SW 2.8.2021
+Deadline: 19.8.21
 
+800 words
 
 ***
 
