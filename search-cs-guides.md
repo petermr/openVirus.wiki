@@ -6,6 +6,8 @@
 - [Writeup a pitch to Open Energy Community](#writeup-a-pitch-to-open-energy-community)
 - [Idea! 5 Min Search for GenR](#idea-5-min-search-for-genr)
 
+CEV Blog / https://github.com/petermr/CEVOpen/wiki/CEVOpen-Blog-Ideas
+
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
