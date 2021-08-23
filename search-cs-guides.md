@@ -32,11 +32,15 @@ In words of PMR:
 
 Note: 1. For CS we'll need to make sure there is a component of active participation for the persons involved as this is a CS prerequisite. 2. SW will look at the idea from the perspective of a Research Library or Public Library providing providing public facing access to academic literature and Open Science resources.
 
-## Citizen Science Reader: A Reusable Module with Open-source Software
+## Creating a Citizen Science Reader: An Activity Module
 
-It is of vital importance that people in general have the skills to use research literature. The module learning outcomes are designed to enable the use of modern Open Science - search and Open Access infrastructures - for finding, using, and sharing scientific literature. 
+By Team Open Virus
 
-CEVOpen is an example of _open search_ framework based on text data mining (TDM). Having 'open search' systems is important as search engines are the gateway to scientific knowledge. Search engines can be _gamed_ to bias certain outcomes or be based on faulty algorithms. CEVOpen is built using Open Science methods so all parts of the system are open and verifyable, even down to a specific 'search results' query. 
+It is of vital importance that the public have the skills to use research literature. This activity module is designed to enable the use of modern Open Access infrastructures - for finding, using, and sharing scientific literature - using text data mining (TDM). The activity involves the participants creating a simple ten word dictionary of terms related to their topic, a bot retrieving papers from an Open Access repository - with a few rounds of dictionarz refinement. Once the dictionary is 100 relvant papers can be downloaded and ranked in relevance to question posed.
+
+
+
+OpenVirus is an example of _open search_ framework based on text data mining (TDM). Having 'open search' systems is important as search engines are the gateway to scientific knowledge. Search engines can be _gamed_ to bias certain outcomes or be based on faulty algorithms. OpenVirus is built using Open Science methods so all parts of the system are open and verifyable, even down to a specific 'search results' query. 
 
 The module is for researchers using Citizen Science in their research project to engage the participants in conversations in formulating research questions and consulting what is know about a topic in the existing scientific literature corpus.
 
