@@ -53,7 +53,7 @@ OpenVirus is a project that aims to develop knowledge resources and tools to hel
 
 Despite over $100 Billion being spent on medical research worldwide, much knowledge is behind publisher paywalls. Moreover it is usually badly published, dispersed without coherent knowledge tools. This particularly disadvantages the Global South. The project aims to use modern tools, especially Wikidata (and Wikipedia), text mining, with semantic tools to create a modern integrated resource of all current published information on viruses and their epidemics. It relies on collaboration and gifts of labour and knowledge - to find out more read the [Getting Started Guide](https://github.com/petermr/openVirus/wiki/GETTING-STARTED) or the [How Can I Help](https://github.com/petermr/openVirus/wiki/FAQ#what-help-do-you-want) section.
 
-CEVOpen practices [Open Notebook Science](https://github.com/petermr/CEVOpen/blob/master/OPENNOTEBOOK_Science.md) which mean there is no insider knowledge and all work is open and licenced for the freedom of reuse. 
+OpenVirus practices [Open Notebook Science](https://github.com/petermr/CEVOpen/blob/master/OPENNOTEBOOK_Science.md) which mean there is no insider knowledge and all work is open and licenced for the freedom of reuse. 
 
 Video link: Example short video showing an application of OpenVirus.
 
@@ -82,13 +82,12 @@ OpenVirus carries out two types of search:
 1. CEVOpen downloads the full-text of the papers, as well as PDF copies. It also makes a summary of the results of the frequency of the terms. The who _search results_ package can then be published and shared online.
 1. In addition Wikidata can be used in relationship to the dictionary terms being used and this allows for more advanced semantic querys to be carried out as well as being able to retrieve multilingual Wikipedia pages of say English terms used in papers.
 
-### CEVOpen: How its works and open-source and Open Notebook Science
 
-CEVOpen is open-source software that uses Text Data Mining (TDM) to search Open Access literature on open-repositories and to carry out pin-pointed searches on the results. For example, if it is known that the important part of the downloaded papers is in tables, it can be instructure only to search in tables across multiple documents.
+END of Article
 
-Find out more about CEVOpen on this [GitHub](https://github.com/petermr/CEVOpen) repository.
+***
 
-CEVOpen practices [Open Notebook Science](https://github.com/petermr/CEVOpen/blob/master/OPENNOTEBOOK_Science.md) which mean there is no insider knowledge and all work is open and licenced for the freedom of reuse. 
+# Notes for later use:
 
 ### Badges and pathways for learning
 
