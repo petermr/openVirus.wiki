@@ -71,3 +71,13 @@ LINK: https://www.youtube.com/watch?v=4kQnT5Yra1U
 A writeup of the above to look at engaging communities, especially Open Energy Modelling Community and interests in Climate and rapid decarbonisation.
 
 About: [Five minute paper search, citizen science, and guides](search-cs-guides) 
+
+## INYAS Mid-Year Meeting 2021 - Key Note Presentation
+### PMR's presentation - 
+YouTube Link: https://youtu.be/Vo_RBNBWmQ4?t=496
+8:15 - 
+Slides: https://www.slideshare.net/petermurrayrust/open-science-principles-and-practice
+### Shweata'a and Ayush's Presentation
+YouTube Link: 
+Slides: https://github.com/petermr/CEVOpen/tree/master/INYAS_presentation_2021
+(_Also embedded in PMR's presentation_)
