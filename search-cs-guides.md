@@ -10,7 +10,6 @@ CEV Blog / https://github.com/petermr/CEVOpen/wiki/CEVOpen-Blog-Ideas
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-
 A writeup for sharing with the wider community and the Open Energy Community
 
 In words of PMR:
@@ -40,7 +39,7 @@ Note: 1. For CS we'll need to make sure there is a component of active participa
 
 By Team OpenVirus, GitHub: [OpenVirus](https://github.com/petermr/openVirus)
 
-The activity module is designed to enable the easy use of modern Open Access infrastructures for finding, using, and sharing scientific literature. OpenVirus has developed open-source software to search across multiple research literature repositories such as Europe PMC or biorxiv.org enabling an automated [Literature Survey](https://learnenglish.britishcouncil.org/skills/writing/writing-purpose/literature-surveys-structure-1) within minutes - presenting the user with a summary of findings and allowing the download of the full articles.
+The module is designed to enable a hands-on activity for the easy use of modern Open Access infrastructures involving - finding, using, and sharing scientific literature. OpenVirus has developed open-source software to search across multiple research literature repositories such as Europe PMC or bioRxiv (pronounced "bio-archive") enabling an automated [Literature Survey](https://learnenglish.britishcouncil.org/skills/writing/writing-purpose/literature-surveys-structure-1) within minutes - presenting the user with a summary of findings and allowing the download of the full articles.
 
 OpenVirus is an example of _open search_ framework based on text data mining (TDM). Having 'open search' systems is important as search engines are the gateway to scientific knowledge. Search engines can be _gamed_ to bias certain outcomes or be based on faulty algorithms. OpenVirus is built using Open Science methods so all parts of the system are open and verifyable, even down to a specific 'search results' query. 
 
@@ -58,13 +57,15 @@ Video link: Example short video showing an application of OpenVirus.
 
 ### The activity
 
+Image: A simple one slide image summarising the process? A, B, C, D. Review > Dictionary > Summary > Review (repeat).
+
 The activity will involve using the '5 minute literature search' from OpenVirus with a web browser to search open research literature repositories and sort the results to get up-to-the-minute relevant research related to the questions asked.
 
 The activity can be used to share results on a public webpage and to update the search as often as is required - say once a week.
 
 #### How it works:
 
-CEVOpen carries out two types of search: 
+OpenVirus carries out two types of search: 
 * First, it searches repositories on the net and retreives the papers; 
 * Second, it then analysis the local _full text_ copies of the papers that have been downloaded. The result is a swift and verifable literture survey that might have once taken days, weeks, or months to complete if done manually.
 
