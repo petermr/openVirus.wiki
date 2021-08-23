@@ -36,21 +36,21 @@ Note: 1. For CS we'll need to make sure there is a component of active participa
 ***
 
 
-## Creating a Citizen Science Reader: An Activity Module
+## An Activity Module: Creating a Citizen Science Reader 
 
 By Team OpenVirus, GitHub: https://github.com/petermr/openVirus
 
-This activity module is designed to enable the easy use of modern Open Access infrastructures for finding, using, and sharing scientific literature. OpenVirus has developed open-source software to search across multiple research literature repositories such as Europe PMC or OpenAIRE enabling an automated (Literature Survey)[https://learnenglish.britishcouncil.org/skills/writing/writing-purpose/literature-surveys-structure-1] within minutes - presenting the user with a summary of findings and allowing the download of the full articles.
+The activity module is designed to enable the easy use of modern Open Access infrastructures for finding, using, and sharing scientific literature. OpenVirus has developed open-source software to search across multiple research literature repositories such as Europe PMC or OpenAIRE enabling an automated (Literature Survey)[https://learnenglish.britishcouncil.org/skills/writing/writing-purpose/literature-surveys-structure-1] within minutes - presenting the user with a summary of findings and allowing the download of the full articles.
 
 OpenVirus is an example of _open search_ framework based on text data mining (TDM). Having 'open search' systems is important as search engines are the gateway to scientific knowledge. Search engines can be _gamed_ to bias certain outcomes or be based on faulty algorithms. OpenVirus is built using Open Science methods so all parts of the system are open and verifyable, even down to a specific 'search results' query. 
 
 ## Who is the activity module for?
 
-The module is for researchers using Citizen Science in their research project to engage the participants in conversations in formulating research questions and consulting what is know about a topic in the existing scientific literature corpus. The activity starts with the participants creating a simple ten word dictionary of terms related to their topic and a bot retrieving a sample 100 papers from an Open Access repositories.
+The module is for researchers using Citizen Science in their research project to add a module to engage the participants in conversations in formulating research questions and consulting what is know about a topic in the existing scientific literature corpus. The activity starts with the participants creating a simple ten word dictionary of terms related to their topic and a bot retrieving a sample 100 papers from an Open Access repositories.
 
-It is of vital importance that the public have the skills to use research literature. 
+## About OpenVirus open-source software
 
-using text data mining (TDM) 
+
 
 ### The activity
 
