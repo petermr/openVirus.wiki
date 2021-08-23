@@ -53,6 +53,8 @@ OpenVirus is a project that aims to develop knowledge resources and tools to hel
 
 Despite over $100 Billion being spent on medical research worldwide, much knowledge is behind publisher paywalls. Moreover it is usually badly published, dispersed without coherent knowledge tools. This particularly disadvantages the Global South. The project aims to use modern tools, especially Wikidata (and Wikipedia), text mining, with semantic tools to create a modern integrated resource of all current published information on viruses and their epidemics. It relies on collaboration and gifts of labour and knowledge - to find out more read the [Getting Started Guide](https://github.com/petermr/openVirus/wiki/GETTING-STARTED) or the [How Can I Help](https://github.com/petermr/openVirus/wiki/FAQ#what-help-do-you-want) section.
 
+CEVOpen practices [Open Notebook Science](https://github.com/petermr/CEVOpen/blob/master/OPENNOTEBOOK_Science.md) which mean there is no insider knowledge and all work is open and licenced for the freedom of reuse. 
+
 Video link: Example short video showing an application of OpenVirus.
 
 ### The activity
