@@ -38,9 +38,9 @@ Note: 1. For CS we'll need to make sure there is a component of active participa
 
 ## An Activity Module: Creating a Citizen Science Reader 
 
-By Team OpenVirus, GitHub: https://github.com/petermr/openVirus
+By Team OpenVirus, GitHub: [OpenVirus](https://github.com/petermr/openVirus)
 
-The activity module is designed to enable the easy use of modern Open Access infrastructures for finding, using, and sharing scientific literature. OpenVirus has developed open-source software to search across multiple research literature repositories such as Europe PMC or OpenAIRE enabling an automated (Literature Survey)[https://learnenglish.britishcouncil.org/skills/writing/writing-purpose/literature-surveys-structure-1] within minutes - presenting the user with a summary of findings and allowing the download of the full articles.
+The activity module is designed to enable the easy use of modern Open Access infrastructures for finding, using, and sharing scientific literature. OpenVirus has developed open-source software to search across multiple research literature repositories such as Europe PMC or OpenAIRE enabling an automated [Literature Survey](https://learnenglish.britishcouncil.org/skills/writing/writing-purpose/literature-surveys-structure-1) within minutes - presenting the user with a summary of findings and allowing the download of the full articles.
 
 OpenVirus is an example of _open search_ framework based on text data mining (TDM). Having 'open search' systems is important as search engines are the gateway to scientific knowledge. Search engines can be _gamed_ to bias certain outcomes or be based on faulty algorithms. OpenVirus is built using Open Science methods so all parts of the system are open and verifyable, even down to a specific 'search results' query. 
 
@@ -50,7 +50,7 @@ The module is for researchers using Citizen Science in their research project to
 
 ## About OpenVirus open-source software
 
-
+OpenVirus is an open research project who have developed the software framework over ten years brought together by a mission to put research in the hands of the public. 
 
 ### The activity
 
