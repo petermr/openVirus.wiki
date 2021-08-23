@@ -81,6 +81,7 @@ About: [Five minute paper search, citizen science, and guides](search-cs-guides)
 ### Shweata'a and Ayush's Presentation - Open Source and Open Science Along with Experiences at CEVOpen
 (_Also embedded in PMR's presentation_)
 - YouTube Link - https://www.youtube.com/watch?v=JlXEGyP8bks
-- Slides: https://github.com/petermr/CEVOpen/tree/master/INYAS_presentation_2021 
+- Slides: https://github.com/petermr/CEVOpen/tree/master/INYAS_presentation_2021   
+
 Ayush Garg and Shweata Hegde talk about their experiences at CEVOpen and promote open source and open science. 
 
