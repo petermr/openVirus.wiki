@@ -73,12 +73,14 @@ A writeup of the above to look at engaging communities, especially Open Energy M
 About: [Five minute paper search, citizen science, and guides](search-cs-guides) 
 
 ## INYAS Mid-Year Meeting 2021 - Key Note Presentation
-### PMR's presentation - 
+### PMR's presentation - Open Science Principles and Practice
 - YouTube Link: https://youtu.be/Vo_RBNBWmQ4?t=496
-8:15 - 
+8:15 - 1:02:20 
 - Slides: https://www.slideshare.net/petermurrayrust/open-science-principles-and-practice
-### Shweata'a and Ayush's Presentation
+- Abstract: https://github.com/petermr/CEVOpen/wiki/Outreach:-Open-Science-Values-and-Practice#submitted-abstract
+### Shweata'a and Ayush's Presentation - Open Source and Open Science Along with Experiences at CEVOpen
 (_Also embedded in PMR's presentation_)
-- YouTube Link: 
-- Slides: https://github.com/petermr/CEVOpen/tree/master/INYAS_presentation_2021  
+- YouTube Link - https://www.youtube.com/watch?v=JlXEGyP8bks
+- Slides: https://github.com/petermr/CEVOpen/tree/master/INYAS_presentation_2021 
+Ayush Garg and Shweata Hegde talk about their experiences at CEVOpen and promote open source and open science. 
 
