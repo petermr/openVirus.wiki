@@ -63,11 +63,12 @@ The activity will involve using the '5 minute literature search' from OpenVirus 
 
 The activity can be used to share results on a public webpage and to update the search as often as is required - say once a week.
 
-#### How it works:
+#### A Step-by-Step Guide
 
 OpenVirus carries out two types of search: 
-* First, it searches repositories on the net and retreives the papers; 
-* Second, it then analysis the local _full text_ copies of the papers that have been downloaded. The result is a swift and verifable literture survey that might have once taken days, weeks, or months to complete if done manually.
+
+* Firstly, it searches repositories on the net and retreives the papers; 
+* Secondly, it then analysis the local _full text_ copies of the papers that have been downloaded. The result is a swift and verifable literture survey that might have once taken days, weeks, or months to complete if done manually.
 
 1. The researcher (includes citizens) formulates a question they are interested in, 
    1. e.g., What ‘zero-carbon’ plans for tackling the problem of climate change are reliable enough for further adoption in cities or regions around the world, for example in: green energy, transport, and housing? Many policies are being implemented and rely on such unverified plans, for example the EU's '[A European Green Deal](https://ec.europa.eu/info/strategy/priorities-2019-2024/european-green-deal_en)' but if we want to ensure the public, industry, and governments buy into them - such plans must be 'Open Science proof' AKA open and available for scrutiny - verifiable, reproducible, and reusable.
