@@ -67,6 +67,10 @@ The activity can be used to share results on a public webpage and to update the 
 
 #### A Step-by-Step Guide
 
+In this example the Citizen Science project is looking at the topic of 'zero-carbon plans'. 
+
+_Note: Can we create and host this example search? or have a list of other searches already done?_
+
 OpenVirus carries out two types of search: 
 
 * Firstly, it searches repositories on the net and retreives the papers; 
@@ -75,12 +79,18 @@ OpenVirus carries out two types of search:
 1. The researcher (includes citizens) formulates a question they are interested in, 
    1. e.g., What ‘zero-carbon’ plans for tackling the problem of climate change are reliable enough for further adoption in cities or regions around the world, for example in: green energy, transport, and housing? Many policies are being implemented and rely on such unverified plans, for example the EU's '[A European Green Deal](https://ec.europa.eu/info/strategy/priorities-2019-2024/european-green-deal_en)' but if we want to ensure the public, industry, and governments buy into them - such plans must be 'Open Science proof' AKA open and available for scrutiny - verifiable, reproducible, and reusable.
    1. e.g.,  A simpler version of the same question could be 'What zero-carbon plans can be used for the future of my local schools, city public transport, or municiple buildings, etc.'?
-1. From the 'research questions' a dictionary of terms important to the topic need to be made. Ten dicionary terms is a good start. These terms are then input input into CEVOpen in the browser and it goes off and collects the top one hundred research papers from you repository of choice - we use [Europe Pubmed Central](https://europepmc.org/) as the default as it aggregates many other sources.
+1. From the 'research questions' a dictionary of terms important to the topic need to be made. Ten dicionary terms is a good start. These terms are then input input into OpenVirus in the browser and it goes off and collects the top one hundred research papers from you repository of choice - we use [Europe Pubmed Central](https://europepmc.org/) as the default as it aggregates many other sources, but many other literature repositories could be used.
    1. Our example dictionary terms for 'zero-carbon' plans would be: rapid decarbonisation; zero-carbon; low-carbon; energy planning; decarbonisation; low energy transport; policy and planning; policy; low energy housing; low energy city planning; low energy schools.
-1. CEVOpen local search on the downloaded papers after giving the papers a scan read. The local searches can be focused on paper setions - introductions, findings, etc., or on content types illustrations or tables - informed by what is though to be the most yielding in the papers.
+1. OpenVirus local search on the downloaded papers after giving the papers a scan read. The local searches can be focused on paper setions - introductions, findings, etc., or on content types illustrations or tables - informed by what is though to be the most yielding in the papers.
 1. Refine and repeat depending on what looks useful. The dictionary of initial search terms should be updated as well as reviewing the local full-text search.
-1. CEVOpen downloads the full-text of the papers, as well as PDF copies. It also makes a summary of the results of the frequency of the terms. The who _search results_ package can then be published and shared online.
+1. OpenVirus downloads the full-text of the papers, as well as PDF copies. It also makes a summary of the results of the frequency of the terms. The who _search results_ package can then be published and shared online.
 1. In addition Wikidata can be used in relationship to the dictionary terms being used and this allows for more advanced semantic querys to be carried out as well as being able to retrieve multilingual Wikipedia pages of say English terms used in papers.
+
+## Acknowledgements
+
+## References
+
+Two max.
 
 
 END of Article
