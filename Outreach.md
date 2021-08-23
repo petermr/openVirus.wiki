@@ -1,14 +1,14 @@
-## OUTREACH PROGRAMS
+# OUTREACH PROGRAMS
 
-1. **Article : #openVirus – Knowledge in the Hands of Citizens**
+## **Article : #openVirus – Knowledge in the Hands of Citizens**
 
-jun 23,2020.
+Jun 23,2020.
 
 Generation-R published an article on openVirus – Knowledge in the Hands of Citizens explaining and making people aware about the new project.
 
 LINK : https://genr.eu/wp/openvirus-knowledge-in-the-hands-of-citizens/
 
-2.  **LIVE YOUTUBE SESSION**
+## **LIVE YOUTUBE SESSION**
 
 Aug 12,2020.
 
@@ -16,7 +16,7 @@ The group live streamed weekly online Lab Meetings on the INYAS You Tube Channel
 
 LINK : https://www.youtube.com/watch?v=XiTngk-POm8 
 
-3. **SHORT SCI-MOVIE CLIP**
+## **SHORT SCI-MOVIE CLIP**
 
 Sep 7,2020.
 
@@ -24,7 +24,7 @@ The video clip entitled "Knowledge Extraction From Literature" was uploaded to y
 
 LINK : https://www.youtube.com/watch?v=AXmqMMGiZUw
 
-4. **COAR PRESENTATION**
+## **COAR PRESENTATION**
 
 Sep 11,2020.
 
@@ -32,7 +32,7 @@ The coar forum showcased several collaborative initiatives from around the world
 
 LINK : https://www.youtube.com/watch?v=EaAlt-ukknI
 
-5. **Cambridge Bioinformatics Hackathon 2020**
+## **Cambridge Bioinformatics Hackathon 2020**
 
 Sep 21 - Sep 23, 2020
 
@@ -40,7 +40,7 @@ openVirus participated in a 3-day virtual [Hackathon Event](https://cambiohack.u
 
 We also made a video recording as a part of the Hackathon. The link to the video can be found, [here](https://drive.google.com/file/d/1TLn0RUNqQmVUNEr3o1BVMJZenVoipVJc/view).
 
-6. **Barcamp Open Science @GeNeMe 2020**
+## **Barcamp Open Science @GeNeMe 2020**
 
 Oct. 7th 2020
 
@@ -49,7 +49,7 @@ Dr. Peter Murray-Rust, Shweata Hegde, Dr. Ambreen Hamadani, and Simon Worthingto
 
 **Update(2020-12-19)**: Barcamp organizers recently published a blog post titled "Barcamp@GeNeMe'2020" curating all our experiences in organizing sessions. You can read the article, here(https://www.zbw-mediatalk.eu/2020/12/barcampgeneme2020-open-science-in-times-of-crisis/)
 
-7. **Wikicite 2020**   
+## **Wikicite 2020**   
 **openVirus and Scholia Interfaces**  
 
 Oct. 28th 2020  
@@ -66,7 +66,7 @@ The whole openVirus team, along with Dr Peter Murray-Rust, Arianna Becerril Garc
 
 LINK: https://www.youtube.com/watch?v=4kQnT5Yra1U
 
-8. **Five minute paper search, citizen science, and guides*
+## **Five minute paper search, citizen science, and guides*
 
 A writeup of the above to look at engaging communities, especially Open Energy Modelling Community and interests in Climate and rapid decarbonisation.
 
