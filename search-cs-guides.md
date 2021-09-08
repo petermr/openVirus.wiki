@@ -34,7 +34,9 @@ Note: 1. For CS we'll need to make sure there is a component of active participa
 
 ***
 
-# IMPORTANT! Article now moved to Google docs (24 Aug 2021, SW) https://docs.google.com/document/d/19dhwzMHhVJqF_Z3DaZc8gNsOnqbLh31_p8aSuzuKhp8/edit?usp=sharing
+# IMPORTANT! Article now moved 
+
+to Google docs (24 Aug 2021, SW) https://docs.google.com/document/d/19dhwzMHhVJqF_Z3DaZc8gNsOnqbLh31_p8aSuzuKhp8/edit?usp=sharing
 
 ## An Activity Module: Creating a Citizen Science Reader 
 
