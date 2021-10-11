@@ -1,4 +1,4 @@
-# Five Minute Search, Citizen Science, and Guides
+Note: Moved to CEVOpen 11 Oct 21, https://github.com/petermr/CEVOpen/wiki/Five-Minute-Search,-Citizen-Science,-and-Guides
 
 - [Citizen Science Reader](#citizen-science-reader)
 - [Citizen Science Reader: A Reusable Module with Open-source Software](#citizen-science-reader--a-reusable-module-with-open-source-software)
