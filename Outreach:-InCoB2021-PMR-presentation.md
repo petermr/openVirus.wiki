@@ -6,17 +6,26 @@ ContentMining involves a number of rapid heuristic steps: downloading from Open 
 The tools (Python3) are accessible for everyone, especially early career researchers, and include support for multiple languages through Wikidata synonyms. We work as an Open Notebook team, develop collaboratively, and welcome volunteers.
 
 
+* Discover:
+* Refine:
+* Re-use
+
 Presentations
-@Ayush
+
+
+* @Ayush
+
 Pygetpapers. Include example of query generation from dictionaries
 
-@Shweata
+* @Shweata
+
 Docanalysis
 
-@Anuv
+* @Anuv
+
 pyamiimage
 
 Notes:
 @mbeisen
-
+https://twitter.com/mbeisen/status/1451233646761824284
 The current science publishing system is the worst form of science publishing system. That's it. There's no except.
