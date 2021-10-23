@@ -6,6 +6,15 @@ ContentMining involves a number of rapid heuristic steps: downloading from Open 
 The tools (Python3) are accessible for everyone, especially early career researchers, and include support for multiple languages through Wikidata synonyms. We work as an Open Notebook team, develop collaboratively, and welcome volunteers.
 
 
+Presentations
+@Ayush
+Pygetpapers. Include example of query generation from dictionaries
+
+@Shweata
+Docanalysis
+
+@Anuv
+pyamiimage
 
 Notes:
 @mbeisen
