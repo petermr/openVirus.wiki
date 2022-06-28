@@ -1,8 +1,8 @@
 # What countries do viral epidemics occur in?
 
-## owner:  
+## owner (mentor):  
 Ambreen H
-## collaborators:
+## collaborators (mentee):
 Pooja Pareek   
 
 ## miniproject summary
